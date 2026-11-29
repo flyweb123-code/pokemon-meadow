@@ -7,7 +7,7 @@
  */
 /*EV26:BEGIN*/
 /* v29.08 경완 '됐어 이제 다 본게임에 배포해주고 출석체크는 이번달 1일부터 시작한걸로 해서 이미 지난거는 다 출석한걸로, 보상은 보상 알림창으로 한번에' (2026-11-29)
-   소식 창(출석·일정·공지) · 이벤트 시작 알림창 · 향로 주간 · 탑 쌓기 골드 2배 · 딜리버드 선물 배달 · 크리스마스 트리 소품과 상호작용 5가지.
+   소식 창(출석·일정·공지) · 이벤트 시작 알림창 · 향로 이벤트 · 탑 쌓기 골드 2배 · 딜리버드 선물 배달 · 크리스마스 트리 소품과 상호작용 5가지.
    원본 = tools/ev/ev26.js (tools/ev/inject.py 가 index.html·beta.html 에 똑같이 넣음 — 여기 말고 원본을 고칠 것).
    게임 앞쪽(켤 때 도는 코드)이 부르는 함수는 function 선언·var 만 쓴다 (이 덩어리는 맨 끝이라 const 는 그 전엔 못 씀) */
 var EV_C = null, EV_ON = 0, EV_CL = 0, XM_RUN = null, DLB_RUN = 0, CAL_TAB = 'att', CAL_SEL = 0, XM_CD = 0;
@@ -16,12 +16,12 @@ function evT(d, end) { return Date.parse(d + 'T00:00:00+09:00') + (end ? 864e5 -
 function evMd(s) { const [, m, d] = s.split('-'); return +m + '/' + +d; }
 /* 이벤트 일정 (config/cal.json 이 있으면 그걸로 — 앱 배포 없이 바뀜). fx: inc = 향로 켠 것처럼 · g2:<게임> = 그 미니게임 골드 2배 · dlb = 딜리버드 선물 */
 function evDefs() { return [
-  { id: 'inc-2026-11-30', ty: 'inc', n: '향로 주간', sh: '향로 주간', from: '2026-11-30', to: '2026-12-06', fx: 'inc', s: '일주일 동안 걸으며 줍는 알이 좋은 등급으로 더 잘 나와요. 향로를 켜 둔 것처럼!', pt: '일주일 동안 걸으며 줍는 알이<br><em>좋은 등급</em>으로 더 잘 나와요!' },
+  { id: 'inc-2026-11-30', ty: 'inc', n: '향로 이벤트', sh: '향로 이벤트', from: '2026-11-30', to: '2026-12-01', fx: 'inc', s: '이틀 동안 향로를 켜면 좋은 등급 알이 평소보다 훨씬 더 잘 나와요.', pt: '향로를 켜면 <em>좋은 등급</em> 알이<br>평소보다 훨씬 더 잘 나와요!' },
   { id: 'g2stack-2026-12-12', ty: 'mg', n: '탑 쌓기 골드 2배 주말', sh: '탑 쌓기 2배', from: '2026-12-12', to: '2026-12-13', fx: 'g2:stack', s: '주말 이틀 동안 탑 쌓기에서 버는 골드가 2배!', pt: '주말 이틀 동안 탑 쌓기에서<br>버는 골드가 <em>2배</em>!' },
   { id: 'xmas-2026', ty: 'xm', n: '딜리버드의 선물 배달', sh: '딜리버드 선물', from: '2026-12-24', to: '2026-12-25', fx: 'dlb', s: '크리스마스 이틀 동안 딜리버드가 필드에 선물을 놓고 가요!', pt: '크리스마스 이틀 동안 딜리버드가<br>필드에 <em>선물</em>을 놓고 가요!' }]; }
 function evList() { return EV_C || evDefs(); }
 function evActive(fx, t) { t = t == null ? Date.now() : t; return evList().filter(e => e.fx === fx && t >= evT(e.from) && t <= evT(e.to, 1)); }
-function evFrac(fx, t0, t1) { let best = 0; try { for (const e of evList()) { if (e.fx !== fx) continue; const a = evT(e.from), b = evT(e.to, 1); if (t1 - t0 < 1000) { if (t1 >= a && t1 <= b) return 1; continue; } best = Math.max(best, Math.max(0, Math.min(b, t1) - Math.max(a, t0)) / (t1 - t0)); } } catch (e) {} return best; }   /* 향로 주간 = 그 동안 향로 켠 것과 같게 (collectEggs) */
+function evFrac(fx, t0, t1) { let best = 0; try { for (const e of evList()) { if (e.fx !== fx) continue; const a = evT(e.from), b = evT(e.to, 1); if (t1 - t0 < 1000) { if (t1 >= a && t1 <= b) return 1; continue; } best = Math.max(best, Math.max(0, Math.min(b, t1) - Math.max(a, t0)) / (t1 - t0)); } } catch (e) {} return best; }   /* 향로 이벤트 기간 비율: collectEggs 가 향로 켠 동안만 EV_INC_M 배율로 (경완 '향로 이벤트는 향로 켰을 때 좋은 등급 확률이 높아지는거고 기간 너무 길어. 이틀 정도로만' 11-29) */
 function evGoldX(g) { try { return evActive('g2:' + g).length ? 2 : 1; } catch (e) { return 1; } }   /* 탑 쌓기 골드 2배 (ST_GPP 를 나눔) */
 function evLoad() { fetch('config/cal.json?t=' + Math.floor(Date.now() / 3600e3), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => { if (!d || !Array.isArray(d.ev)) return; const L = d.ev.filter(e => e && e.id && e.ty && e.n && /^\d{4}-\d\d-\d\d$/.test(e.from || '') && /^\d{4}-\d\d-\d\d$/.test(e.to || '')).map(e => ({ ...e, id: String(e.id) })); if (L.length) EV_C = L; }).catch(() => {}); }
 
@@ -118,7 +118,7 @@ function calOpen(tab, auto) { if (document.getElementById('calPop')) return; con
     const ac = e.target.closest('.at-c'); if (ac) { sfx('tap'); return atInfo(+ac.dataset.n); }
     const tb = e.target.closest('.cal-tb'); if (tb) { sfx('tap'); CAL_TAB = tb.dataset.t; p.querySelector('.cal-body').scrollTop = 0; return calDraw(); }
     const nt = e.target.closest('[data-nt]'); if (nt) { sfx('tap'); return calNote(CAL_NT.find(n => n.k === nt.dataset.nt)); }
-    const ev = e.target.closest('[data-ev]'); if (ev) { const E = AU_EV.find(x => x.id === ev.dataset.ev); if (E) { sfx('tap'); auEvPop(E, null, 1); } } };
+    const ev = e.target.closest('[data-ev]'); if (ev) { const E = AU_EV.find(x => x.id === ev.dataset.ev); if (E) auEvPop(E, null, 1).catch(() => {}); } };
   void A; }
 function calClose() { const p = $('#calPop'), au = p?.classList.contains('cal-auto'); p?.remove(); calDot(); if (au) notiSoon(400); }
 function calDraw(stamp) { const p = $('#calPop'); if (!p) return; if (CAL_TAB === 'nt' && (S.calNt || '') !== (calNts()[0]?.k || '')) { S.calNt = calNts()[0]?.k || ''; save(); }

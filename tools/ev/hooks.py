@@ -15,7 +15,7 @@ H = [
  ("function campBgm(on) { try {", "function campBgm(on, id) { try {   /* id = 틀 곡 (트리 캐롤 'jingle') */"),
  ("bgmSrcStop(); campMus.start(campPick()); return campMus.on; }", "bgmSrcStop(); campMus.start(id || campPick()); return campMus.on; }"),
  ("chipSeq({ ...CAMP_MORE, camp:", "chipSeq({ ...CAMP_MORE, jingle: xmJingle(), camp:"),
- ("fI = fxFrac('incense', t0, t1),", "fI = Math.max(fxFrac('incense', t0, t1), evFrac('inc', t0, t1)),"),
+ ("fI = fxFrac('incense', t0, t1),", "fI = fxFrac('incense', t0, t1), fE = evFrac('inc', t0, t1),"),
  ("gpp: ST_GPP(),", "gpp: ST_GPP() / evGoldX('stack'),"),
  ("Math.floor(sc / ST_GPP() * mgGoldX('stack', sc))", "Math.floor(sc / (ST_GPP() / evGoldX('stack')) * mgGoldX('stack', sc))"),
  ("retRw: S.retRw || undefined,", "retRw: S.retRw || undefined, att: S.att || undefined, evSn: S.evSn?.length ? S.evSn : undefined, dlb: S.dlb || undefined, calNt: S.calNt || undefined,"),
