@@ -1,6 +1,909 @@
 {
  "days": [
   {
+   "at": 1795992438632,
+   "theme": "숲속 꼬마 포장마차 거리",
+   "note": "오늘은 숲속에 밤 포장마차 거리를 차려 봤어요! 라멘 포장마차를 중심으로 어묵·타코야키·꼬치·빙수·경단 노점을 모았고, 꼬치 숯불 화로는 밤에 둘레를 따뜻하게 밝혀요. 먹는 동작이 많아서 어떤 포켓몬이든 한 군데는 놀 수 있게 골랐어요.",
+   "items": [
+    {
+     "id": "yatai-ramen-cart",
+     "n": "라멘 포장마차",
+     "k": "포장마차 거리",
+     "d": "빨강·하양 줄무늬 차양 아래 남색 휘장을 드리운 나무 포장마차예요. 카운터엔 김이 오르는 국물 냄비와 노란 면이 담긴 그릇이 놓였고, 바퀴가 달려 끌고 다닐 수 있어요.",
+     "px": [
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      ".kAAAAAAAAAAAAAAAAAAAAAAAAAAk.",
+      "kAaaaaaaaaaaaaaaaaaaaaaaaaaaak",
+      "kWWrrrWWWrrrWWWrrrWWWrrrWWWrrk",
+      "kWWrrrWWWrrrWWWrrrWWWrrrWWWrrk",
+      "kwwqqqwwwqqqwwwqqqwwwqqqwwwqqk",
+      "kwkqqkwwkqqkwwkqqkwwkqqkwwkqqk",
+      ".kkbBkONNNokONNNokONNNokkabkk.",
+      "..kbBkONWNokONWNokONWNokkablLk",
+      "..kbBkONwNokONwNokONwNokkabLLk",
+      "..kbBkONNNokONNNokONNNokkabLqk",
+      "..kbBddddssssddddddddddddabkk.",
+      "..kbBDDmmmmmmmmDDYYYYYYYDabk..",
+      "..kbBDDDHMMMMmDDDRRRRRRRDabk..",
+      ".kkbBDDDHMMMMmDDDrrrqrrqDabkk.",
+      "kAAAAAAAAAAAAAAAAAAAAAAAAAAAAk",
+      "kaaaaaaaaaaaaaaaaaaaaaaaaaaaak",
+      "kBBBBBBBBBBBBBBBBBBBBBBBBBBBBk",
+      ".kkAaaabbbBbbbbbbbbBbbbbbbbkk.",
+      "..kAaaabbbBbbbYYbbbBbbbbbbbk..",
+      "..kABBBBBBBBBBBBBBBBBBBBBBbk..",
+      "..kAaammnbBbbbbbbbbBmmnbbbbk..",
+      "..kAammnnnBbbbbbbbbmmnnnbbbk..",
+      "..kbmmnnnnnBBBBBBBmmnnnnnBBk..",
+      "...kmmnMHnnkkkkkkkmmnMHnnkk...",
+      "...kmnnmnnnk.....kmnnmnnnk....",
+      "....knnnnnk.......knnnnnk.....",
+      ".....knnnk.........knnnk......"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "A": "#e0b078",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "B": "#663e28",
+      "R": "#f0866e",
+      "r": "#d0564a",
+      "q": "#a03c38",
+      "W": "#fbf7ee",
+      "w": "#e4dcd4",
+      "H": "#eef0f6",
+      "M": "#9a9ca8",
+      "m": "#6a6c7a",
+      "n": "#44465a",
+      "Y": "#f8e070",
+      "N": "#3e4a78",
+      "O": "#56649a",
+      "o": "#2e3660",
+      "D": "#5a3e34",
+      "d": "#7a5444",
+      "s": "#f4f0ea",
+      "L": "#f8a860",
+      "l": "#fbd8a0"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "카운터 앞에 앉아 라멘 그릇에 얼굴을 묻고 후루룩 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "라멘 포장마차 카운터 앞에 앉아 라멘을 후루룩 먹었다.",
+        "라멘 포장마차에서 국물까지 싹 비우고 배를 두드렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "휘장 사이로 얼굴을 쏙 내밀어 밖을 내다봐요",
+       "x": {
+        "m": "win",
+        "at": [
+         0.5,
+         0.32
+        ]
+       },
+       "l": [
+        "라멘 포장마차 휘장 사이로 얼굴을 쏙 내밀었다.",
+        "포장마차 휘장 틈으로 고개를 내밀고 손님을 기다렸다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "서 있던 자리에서 날아올라 차양 지붕 위에 앉아요",
+       "x": {
+        "m": "fly",
+        "at": "top"
+       },
+       "l": [
+        "라멘 포장마차 지붕 위로 날아올라 앉았다.",
+        "포장마차 차양 위에 앉아 국물 냄새를 맡았다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "냄비 밑에 불을 뿜어 국물을 보글보글 끓여요",
+       "x": {
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "라멘 포장마차 냄비에 불을 뿜어 국물을 보글보글 끓였다.",
+        "불을 살살 조절해 포장마차 국물을 따끈하게 데웠다."
+       ]
+      }
+     ],
+     "fit": "필드 가장자리 길가, 저녁"
+    },
+    {
+     "id": "yatai-giant-bowl",
+     "n": "왕 라멘 그릇",
+     "k": "포장마차 거리",
+     "d": "포켓몬이 통째로 들어갈 만큼 커다란 빨간 라멘 그릇이에요. 노란 면 위에 나루토 어묵·김·파·반숙 달걀을 얹었고, 나무젓가락이 꽂혀 있어요.",
+     "px": [
+      "....................kAak",
+      "..............kkkk.kAak.",
+      "....kkkkkkkkkkggggkAak..",
+      "...kYWWwWYYEYYGGGGfFk...",
+      "..kYyWRWWYeYEYGGGGFFyk..",
+      ".kuuuuuuuuuuuuuuuuuuuuk.",
+      "kWWWWWWWWWWWWWWWWWWWWwwk",
+      "kRRRRrrrrrrrrrrqqqqqqqqk",
+      ".kRRWrrrWrrrWrrqWqqqqqk.",
+      ".kRRRwrrrwrrrwrqqwqqqqk.",
+      "..kRwRrrwrrrwrrqwqqqqk..",
+      "..kRRRrrrrrrrrrqqqqqqk..",
+      "...kQQQQQQQQQQQQQQQQk...",
+      "....kkkrqqqqqqqqqkkk....",
+      ".......kkkkkkkkkk......."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "A": "#e0b078",
+      "a": "#b88250",
+      "R": "#f0866e",
+      "r": "#d0564a",
+      "q": "#a03c38",
+      "Q": "#702a30",
+      "W": "#fbf7ee",
+      "w": "#e4dcd4",
+      "Y": "#f8e070",
+      "y": "#d8a838",
+      "u": "#f4d8a0",
+      "G": "#3a4a3e",
+      "g": "#56685a",
+      "E": "#8ccc84",
+      "e": "#4f9a5a",
+      "F": "#f8b040",
+      "f": "#fbd870"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "그릇 가장자리에 올라가 앉아 면발을 한 가닥 쭉 빨아들여요",
+       "x": {
+        "at": "top",
+        "an": "Eat"
+       },
+       "l": [
+        "왕 라멘 그릇 가장자리에 앉아 면발을 쭉 빨아들였다.",
+        "왕 라멘 그릇 위에 앉아 나루토 어묵을 냠냠 먹었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "그릇 옆에 앉아 김 냄새를 킁킁 맡아요",
+       "x": {
+        "at": "side"
+       },
+       "l": [
+        "왕 라멘 그릇 옆에 앉아 국물 냄새를 킁킁 맡았다.",
+        "왕 라멘 그릇을 들여다보며 침을 꼴깍 삼켰다."
+       ]
+      },
+      {
+       "w": "큰 포켓몬",
+       "a": "그릇에 등을 기대고 배부르게 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "왕 라멘 그릇에 등을 기대고 배부르게 낮잠을 잤다.",
+        "왕 라멘 그릇 옆에 기대어 새근새근 잠들었다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "그릇을 툭 밀어 보다가 국물이 출렁여 얼른 붙잡아요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "왕 라멘 그릇을 툭 밀었다가 국물이 출렁여 얼른 붙잡았다.",
+        "왕 라멘 그릇을 살짝 밀어 면발을 출렁출렁하게 했다."
+       ]
+      }
+     ],
+     "fit": "라멘 포장마차 옆, 풀밭 가운데"
+    },
+    {
+     "id": "yatai-takoyaki-grill",
+     "n": "타코야키 철판",
+     "k": "포장마차 거리",
+     "d": "동그란 홈이 줄지어 파인 무쇠 철판에 노릇한 타코야키가 구워지는 노점대예요. 앞에는 빨간 글씨가 적힌 종이 간판이 붙어 있고 옆에 뒤집개 꼬챙이가 꽂혀 있어요.",
+     "px": [
+      "...................kWk",
+      "...................kvk",
+      ".kkkkkkkkkkkkkkkkkkkvk",
+      "kmmmmmmmmmmmmmmmmmmmvk",
+      "knUTnUVnUTnUVnUTnUVnnk",
+      "knTtnTtnTtnTtnTtnTtnnk",
+      "knUTnUTnUTnUTnUTnUTnnk",
+      "knTtnTtnTtnTtnTtnTtnnk",
+      "knnnnnnnnnnnnnnnnnnnnk",
+      "kmmmmmmmmmmmmmmmmmmmmk",
+      "knnnnnnnnnnnnnnnnnnnnk",
+      ".kAAAaaaaaaaabbbbbbbk.",
+      ".kAAAaWWWWWWWWWwbbbbk.",
+      ".kAAAaWWrrWWrWWwbbbbk.",
+      ".kAAAaWWWrWWrrWwbbbbk.",
+      ".kAAAavvvvvvvvvvbbbbk.",
+      ".kAAAaaaaaaaabbbbbbbk.",
+      ".kbbbBBBBBBBBBBBBBBBk.",
+      "..kbBkkkkkkkkkkkkbBk..",
+      "...kk............kk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "A": "#e0b078",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "B": "#663e28",
+      "r": "#d0564a",
+      "W": "#fbf7ee",
+      "w": "#e4dcd4",
+      "v": "#bcb0a8",
+      "m": "#6a6c7a",
+      "n": "#44465a",
+      "T": "#e8a858",
+      "t": "#a8683a",
+      "U": "#f8d8a0",
+      "V": "#6a4a30"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "철판 앞에 쪼그려 앉아 타코야키를 하나 받아 호호 불며 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "타코야키 철판 앞에서 타코야키를 받아 호호 불며 먹었다.",
+        "뜨거운 타코야키를 한입에 넣었다가 눈물을 찔끔 흘렸다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "철판 밑에 불을 뿜어 타코야키를 노릇하게 구워요",
+       "x": {
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "타코야키 철판에 불을 뿜어 노릇노릇하게 구웠다.",
+        "불길을 살살 조절해 타코야키를 동글동글 굴려 구웠다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "철판 둘레를 빙 돌며 고소한 냄새를 따라다녀요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "타코야키 철판 둘레를 빙빙 돌며 냄새를 따라다녔다.",
+        "타코야키 철판을 한 바퀴 돌며 어느 게 제일 큰지 골랐다."
+       ]
+      }
+     ],
+     "fit": "포장마차 옆, 길가"
+    },
+    {
+     "id": "yatai-oden-pot",
+     "n": "어묵 냄비",
+     "k": "포장마차 거리",
+     "d": "칸칸이 나뉜 네모난 양은 냄비에 꼬치 어묵·달걀·곤약이 보글보글 끓고 있어요. 꼬치 끝이 냄비 위로 삐죽삐죽 솟아 있어요.",
+     "px": [
+      "...kck.k..kck.k.....",
+      "...kPkkck.kckkck....",
+      "...kPpkck.kxXkck....",
+      "...kckkeEkkXXkOPk...",
+      "...kckkEEkkckkPPk...",
+      ".kkkckkckkkckkckkkk.",
+      "kHHHHHHHHHHHHHHHHHHk",
+      "kMuuuuuuuuuuuuuuuumk",
+      "kHHHMMMmMMMMmmmmmmmk",
+      "kHHHMMMmMMMMmmmmmmmk",
+      "kHmmmmmmmmmmmmmmmmmk",
+      "kHHHMMMmMMMMmmmmmmmk",
+      "kHHHMMMmMMMMmmmmmmmk",
+      "kHHHMMMmMMMMmmmmmmmk",
+      "kmmmnnnnnnnnnnnnnnnk",
+      ".kkBBBBBBBBBBBBBBkk.",
+      "...kbbbkkkkkkbbbk...",
+      "....kkk......kkk...."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "b": "#8e5e38",
+      "B": "#663e28",
+      "H": "#eef0f6",
+      "M": "#9a9ca8",
+      "m": "#6a6c7a",
+      "n": "#44465a",
+      "c": "#e8d0a0",
+      "P": "#f0c888",
+      "p": "#c89458",
+      "O": "#f8e0b0",
+      "E": "#fbf7ee",
+      "e": "#f8e070",
+      "X": "#8a8478",
+      "x": "#aaa498",
+      "u": "#e0b070"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "냄비 앞에 앉아 꼬치 어묵을 하나 집어 오물오물 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "어묵 냄비에서 꼬치 어묵을 하나 집어 오물오물 먹었다.",
+        "어묵 냄비 앞에 앉아 국물을 호로록 마셨다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "김이 모락모락 나는 냄비에 다가갔다가 뜨거워서 얼른 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "어묵 냄비에 다가갔다가 뜨거운 김에 깜짝 놀라 물러났다.",
+        "어묵 냄비 김을 피해 슬금슬금 돌아서 갔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "냄비 뒤에 숨었다가 꼬치 사이로 고개를 쏙 내밀어요",
+       "x": {
+        "m": "hide peek"
+       },
+       "l": [
+        "어묵 냄비 뒤에 숨었다가 꼬치 사이로 고개를 쏙 내밀었다.",
+        "어묵 꼬치 사이로 빼꼼 얼굴을 내밀었다."
+       ]
+      }
+     ],
+     "fit": "포장마차 옆, 추운 날"
+    },
+    {
+     "id": "yatai-noodle-rack",
+     "n": "국수 말리는 대",
+     "k": "포장마차 거리",
+     "d": "나무 틀 두 단에 하얀 소면과 갈색 메밀면을 가지런히 걸어 말리는 건조대예요. 면발이 바람에 살랑살랑 흔들려요.",
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kAAAAAAAAAAAAAAAAAAAAAAAAk",
+      "kBBBBBBBBBBBBBBBBBBBBBBBBk",
+      ".kabkWwWwWwWwWwWwWwWwkabk.",
+      ".kabkWwWwWwWwWwWwWwWwkabk.",
+      ".kabkWwWwWwWwWwWwWwWwkabk.",
+      ".kabkWwWwWwWwWwWwWwWwkabk.",
+      ".kabkWwWwWwWwWwWwWwWwkabk.",
+      ".kabkWwWwWwWwWwWwWwWwkabk.",
+      ".kabkWwWwvwWwWwvwWwWwkabk.",
+      ".kabavavwawvavwawvavwaabk.",
+      ".kabBBBBBBBBBBBBBBBBBBabk.",
+      ".kabkSsSsSsSsSsSsSsSskabk.",
+      ".kabkSsSsSsSsSsSsSsSskabk.",
+      ".kabkSsSsSsSsSsSsSsSskabk.",
+      ".kabkSsSsSsSsSsSsSsSskabk.",
+      ".kabkSsSsSsSsSsSsSsSskabk.",
+      ".kabkSkSkSkSkSkSkSkSkkabk.",
+      ".kabkk.k.k.k.k.k.k.k.kabk.",
+      "kkabkk..............kkabkk",
+      "babbbbk............kbabbbb",
+      "BBBBBBk............kBBBBBB",
+      "kkkkkk..............kkkkkk"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "A": "#e0b078",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "B": "#663e28",
+      "W": "#fbf7ee",
+      "w": "#e4dcd4",
+      "v": "#bcb0a8",
+      "S": "#c8a878",
+      "s": "#a8885c"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "걸린 면발 사이를 헤치고 반대쪽으로 지나가요",
+       "x": {
+        "m": "through"
+       },
+       "l": [
+        "국수 말리는 대의 면발 사이를 헤치고 지나갔다.",
+        "면발 커튼을 헤치고 나오다 머리에 소면이 걸렸다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "서 있던 자리에서 날아올라 꼭대기 가로대에 앉아요",
+       "x": {
+        "m": "fly",
+        "at": "top"
+       },
+       "l": [
+        "국수 말리는 대 꼭대기 가로대에 날아와 앉았다.",
+        "국수 말리는 대 위에 앉아 면발이 마르는 걸 지켜봤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "면발 뒤에 숨었다가 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek"
+       },
+       "l": [
+        "국수 면발 뒤에 숨었다가 옆으로 고개를 쏙 내밀었다.",
+        "국수 커튼 뒤에서 까꿍 하고 얼굴을 내밀었다."
+       ]
+      },
+      {
+       "w": "비행·풀 타입",
+       "a": "날개나 잎을 펄럭여 바람을 일으켜 면발을 말려 줘요",
+       "x": {
+        "m": "skill",
+        "fx": "swing"
+       },
+       "l": [
+        "바람을 일으켜 국수 면발을 살랑살랑 말려 주었다.",
+        "국수 말리는 대에 바람을 불어 면발이 춤추게 했다."
+       ]
+      }
+     ],
+     "fit": "햇볕 잘 드는 곳, 바람 부는 날"
+    },
+    {
+     "id": "yatai-skewer-grill",
+     "n": "꼬치 숯불 화로",
+     "k": "포장마차 거리",
+     "d": "길쭉한 무쇠 화로 위 석쇠에 닭꼬치가 줄줄이 구워지는 노점 화로예요. 빨간 숯이 이글거리고 작은 불꽃이 날름날름 올라와 밤에도 둘레가 따뜻하게 밝아요.",
+     "px": [
+      ".....kk......kk.........",
+      "....kFYk.kk.kFYk.kk.....",
+      "....kfk.kFYkkfk.kFYkkk..",
+      ".kkkkffkkffkkffkkffkFYk.",
+      "kccczZcczZcczZcczZccccck",
+      ".kCYCCYCCYCCYCCYCCYCCYk.",
+      "kccczZcczZcczZcczZccccck",
+      ".kDCDCDCDCDCDCDCDCDCDCk.",
+      "kHHHHHHHHHHHHHHHHHHHHHHk",
+      "kMMMMmmmmmmmmmmnnnnnnnnk",
+      "kMMMMDCmmmmmmmmnnDCnnnnk",
+      "kMMMMmmmmmmmmmmnnnnnnnnk",
+      "knnnnnnnnnnnnnnnnnnnnnnk",
+      ".kknnkkkkkkkkkkkkkknnkk.",
+      "...kk..............kk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "H": "#eef0f6",
+      "M": "#9a9ca8",
+      "m": "#6a6c7a",
+      "n": "#44465a",
+      "Y": "#f8e070",
+      "F": "#f8d860",
+      "f": "#f08838",
+      "c": "#e8d0a0",
+      "Z": "#c0703c",
+      "z": "#e09858",
+      "C": "#e05a3a",
+      "D": "#a03c30"
+     },
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "화로 옆에 서서 불꽃을 쬐며 숯불을 후후 살려요",
+       "x": {
+        "at": "side",
+        "fx": "glow"
+       },
+       "l": [
+        "꼬치 숯불 화로 옆에서 불을 쬐며 숯을 후후 살렸다.",
+        "꼬치 화로 불꽃이 커지자 신이 나서 꼬리를 흔들었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "화로 앞에 앉아 다 구워진 꼬치를 하나 받아 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "꼬치 숯불 화로 앞에서 닭꼬치를 하나 받아 냠냠 먹었다.",
+        "노릇한 꼬치를 받아 들고 호호 불어 먹었다."
+       ]
+      },
+      {
+       "w": "물·얼음 타입",
+       "a": "화로에 다가갔다가 열기에 놀라 슬금슬금 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "꼬치 숯불 화로 열기에 놀라 슬금슬금 피해 갔다.",
+        "꼬치 화로 가까이 갔다가 뜨거워서 얼른 돌아섰다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "화로 위에서 날갯짓해 숯불에 바람을 불어 넣어요",
+       "x": {
+        "m": "flap",
+        "fx": "glow"
+       },
+       "l": [
+        "꼬치 숯불 화로 위에서 날갯짓해 숯불에 바람을 넣었다.",
+        "날갯짓으로 바람을 일으켜 숯불을 활활 살렸다."
+       ]
+      }
+     ],
+     "fit": "포장마차 옆, 밤",
+     "glow": 1
+    },
+    {
+     "id": "yatai-soy-barrel",
+     "n": "간장 통",
+     "k": "포장마차 거리",
+     "d": "새끼줄을 두 번 감은 커다란 나무 간장 통이에요. 배 쪽에 붓글씨 이름표가 붙어 있고 뚜껑 위엔 국자가 걸쳐 있어요.",
+     "px": [
+      "...kkkkkkkkkWvk...",
+      "..kAAAAAAAAAAvAk..",
+      ".kaaaaaaaaaaaaaak.",
+      ".kbbbbbbbbbbbbbbk.",
+      "..kAAbaaabbbbBBk..",
+      ".krRrRrRrRrRrRrRk.",
+      ".kAAAbaaabbbbBBBk.",
+      "kAAAabaaabbbbBbBBk",
+      "kAAAabaaabbbbBbBBk",
+      "kAAAabWWWWWwbBbBBk",
+      "kAAAabWWkkWwbBbBBk",
+      "kAAAabWkkWWwbBbBBk",
+      "kAAAabWWkkWwbBbBBk",
+      "kAAAabWWkWWwbBbBBk",
+      "kAAAabvvvvvvbBbBBk",
+      "kAAAabaaabbbbBbBBk",
+      "kAAAabaaabbbbBbBBk",
+      ".krRrRrRrRrRrRrRk.",
+      ".kAAAbaaabbbbBBBk.",
+      "..kAAbaaabbbbBBk..",
+      "..kBBBBBBBBBBBBk..",
+      "...kkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "A": "#e0b078",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "B": "#663e28",
+      "W": "#fbf7ee",
+      "w": "#e4dcd4",
+      "v": "#bcb0a8",
+      "R": "#d8c090",
+      "r": "#b09868"
+     },
+     "acts": [
+      {
+       "w": "큰 포켓몬",
+       "a": "통에 등을 기대고 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "간장 통에 등을 기대고 꾸벅꾸벅 졸았다.",
+        "간장 통 옆에 기대어 짭짤한 냄새를 맡으며 잠들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "통을 타고 뚜껑 위로 올라가 국자 옆에 앉아요",
+       "x": {
+        "m": "climb",
+        "at": "top"
+       },
+       "l": [
+        "간장 통을 영차영차 타고 올라가 뚜껑 위에 앉았다.",
+        "간장 통 뚜껑 위에 앉아 국자를 만지작거렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "통을 톡톡 두드려 안에 간장이 얼마나 있나 소리를 들어 봐요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "간장 통을 톡톡 두드려 보고 귀를 기울였다.",
+        "간장 통을 두드리다 출렁 소리에 깜짝 놀랐다."
+       ]
+      }
+     ],
+     "fit": "포장마차 뒤, 그늘"
+    },
+    {
+     "id": "yatai-shaved-ice",
+     "n": "빙수 기계",
+     "k": "포장마차 거리",
+     "d": "빨간 손잡이 바퀴를 빙글빙글 돌리면 얼음덩이가 사각사각 갈려 나오는 옛날 빙수 기계예요. 유리 그릇엔 딸기 시럽을 뿌린 빙수가 소복이 쌓였어요.",
+     "px": [
+      ".....kkkRkkk.kWk..",
+      "....kRRRrqrrkWk...",
+      "....kRRrrqrqkk....",
+      "...kRRkkrqkqqk....",
+      "...kRrrrHMrrrk....",
+      "....krrkrqkkk.....",
+      "....krrrrqQQk.....",
+      "...kkkkkrqkkkkk...",
+      "..kRRRRRMmRRRRRk..",
+      "..kqqqqqMmqqqqqk..",
+      "..kRrkkkMmkkkrqk..",
+      "..kRrkJJJJJikrqk..",
+      "..kRrkIJIIIikrqk..",
+      "..kRrkIIIIIikrqk..",
+      "..kRrkkJJIkkkrqk..",
+      "..kRrJJSSIIikrqk..",
+      "..kRrJsIIsSikrqk..",
+      "..kRrJIIIiiikrqk..",
+      "...kkggggggggkk...",
+      ".kkkkGGGGGGGhkkkk.",
+      "kAAAaaaaaaabbbbbbk",
+      "kAAAaaaaaaabbbbbbk",
+      "kAAAaaaaaaabbbbbbk",
+      "kbbbBBBBBBBBBBBBBk",
+      ".kkbkkkkkkkkkkbkk.",
+      "...k..........k..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "A": "#e0b078",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "B": "#663e28",
+      "R": "#f0866e",
+      "r": "#d0564a",
+      "q": "#a03c38",
+      "Q": "#702a30",
+      "W": "#fbf7ee",
+      "H": "#eef0f6",
+      "M": "#9a9ca8",
+      "m": "#6a6c7a",
+      "I": "#cfeaf4",
+      "J": "#f4fbff",
+      "i": "#9cc8dc",
+      "S": "#f06a7a",
+      "s": "#c84860",
+      "G": "#a8d8e8",
+      "g": "#e0f4fa",
+      "h": "#78a8bc"
+     },
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "손잡이 바퀴를 힘껏 빙글빙글 돌려 얼음을 갈아요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "an": "Attack",
+        "fx": "spin"
+       },
+       "l": [
+        "빙수 기계 손잡이를 힘껏 돌려 얼음을 사각사각 갈았다.",
+        "빙수 기계 바퀴를 너무 세게 돌려 얼음이 사방으로 튀었다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "기계에 냉기를 불어 넣어 얼음덩이를 새로 얼려 줘요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "빙수 기계에 냉기를 불어 넣어 얼음덩이를 새로 얼렸다.",
+        "차가운 숨을 후 불어 빙수 기계 얼음을 꽁꽁 얼려 주었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "기계 앞에 앉아 딸기 빙수를 한 숟갈 떠먹고 머리가 띵해요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "빙수 기계 앞에서 딸기 빙수를 떠먹다 머리가 띵해졌다.",
+        "빙수를 한입 크게 먹고 몸을 부르르 떨었다."
+       ]
+      }
+     ],
+     "fit": "포장마차 옆, 더운 날"
+    },
+    {
+     "id": "yatai-goldfish-tub",
+     "n": "금붕어 건지기 통",
+     "k": "포장마차 거리",
+     "d": "넓적한 파란 물통에 빨강·주황 금붕어와 검은 금붕어가 헤엄치는 축제 놀이 통이에요. 낮게 깔려 있어 포켓몬이 둘레에 쪼그려 앉아 들여다보기 좋아요.",
+     "px": [
+      "..kkkkkkkkkkkkkkkkkkkkkkkk..",
+      ".kWWWWWWWWWWWWWWWWWWWWWWWWk.",
+      "kzZZZZZZZZZZZZZZZZZZZZZZZZZk",
+      ".kooooooooooooooooooooooook.",
+      ".kOOPOOOOPOFFfPOOOOPOFFfOOk.",
+      ".kOOOFFfOOOOOOOOOffFOOOOOOk.",
+      ".kOOOOOOOOOOOODDFOOOOOOOOOk.",
+      "kzzzzzzzzzzzzzzzzzzzzzzzzzzk",
+      "kxxxxxxxxxxxxxxxxxxxxxxxxxXk",
+      ".kxxxxxxxxxxxxxxxxxxxxxxxxk.",
+      ".kXXXXXXXXXXXXXXXXXXXXXXXXk.",
+      "..kkkkkkkkkkkkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "W": "#fbf7ee",
+      "Z": "#7cb8e8",
+      "z": "#5a98d0",
+      "x": "#4078b0",
+      "X": "#2e5a8a",
+      "O": "#78c8e8",
+      "o": "#a8e0f4",
+      "P": "#d8f4fc",
+      "F": "#f07a4a",
+      "f": "#f8c070",
+      "D": "#3a3a48"
+     },
+     "acts": [
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "통 물에 몸을 담그고 금붕어들과 같이 헤엄쳐요",
+       "x": {
+        "at": "in",
+        "m": "walk"
+       },
+       "l": [
+        "금붕어 건지기 통에 들어가 금붕어들과 같이 헤엄쳤다.",
+        "금붕어 건지기 통 물속에서 금붕어를 졸졸 따라다녔다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "통 가장자리에 쪼그려 앉아 헤엄치는 금붕어를 들여다봐요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "금붕어 건지기 통 앞에 쪼그려 앉아 금붕어를 들여다봤다.",
+        "금붕어 건지기 통을 들여다보다 꼬리를 살랑 흔들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "앞발로 물을 휘저어 금붕어를 건지려다 첨벙 물을 뒤집어써요",
+       "x": {
+        "at": "front",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "금붕어를 건지려다 첨벙 물을 뒤집어썼다.",
+        "앞발로 물을 휘저어 금붕어를 쫓다 놓쳐 버렸다."
+       ]
+      }
+     ],
+     "fit": "포장마차 앞, 연못 근처"
+    },
+    {
+     "id": "yatai-dango-stand",
+     "n": "삼색 경단 꽂이",
+     "k": "포장마차 거리",
+     "d": "분홍·하양·초록 삼색 경단 꼬치를 나무 꽂이 통에 꽂아 세워 둔 노점 진열대예요. 통 앞엔 빨간 천 덮개를 둘렀어요.",
+     "px": [
+      "......kck.....",
+      "...k.kKppk.k..",
+      "..kckkppjkkck.",
+      ".kKppkkckkKppk",
+      ".kppjkWwwkppjk",
+      "..kckkwwvkkck.",
+      ".kWwwkkckkWwwk",
+      ".kwwvkEeekwwvk",
+      "..kckkeedkkck.",
+      ".kEeekkckkEeek",
+      ".keedkkckkeedk",
+      "..kck.kck.kck.",
+      "..kck.kck.kck.",
+      ".kkckkkckkkck.",
+      "kAAAAAAAAAAAAk",
+      "kBBBBBBBBBBBBk",
+      "kAAaSSSSSSbbbk",
+      "kAAaRRWRRqbbbk",
+      "kAAaRRRWRqbbbk",
+      "kAAaRRRRRqbbbk",
+      "kbbBBBBBBBBBBk",
+      ".kBBBBBBBBBBk.",
+      "..kbbkkkkbbk..",
+      "...kk....kk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "A": "#e0b078",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "B": "#663e28",
+      "R": "#f0866e",
+      "q": "#a03c38",
+      "W": "#fbf7ee",
+      "w": "#e4dcd4",
+      "v": "#bcb0a8",
+      "c": "#e8d0a0",
+      "K": "#fcd0dc",
+      "p": "#f4a0b8",
+      "j": "#d07890",
+      "E": "#c8e8a0",
+      "e": "#9cc878",
+      "d": "#6a9a58",
+      "S": "#f8b0a0"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "진열대 앞에 앉아 경단 꼬치를 하나 뽑아 오물오물 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "삼색 경단 꽂이에서 꼬치를 하나 뽑아 오물오물 먹었다.",
+        "경단을 한 알씩 빼 먹다가 초록 경단만 남겼다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "서 있던 자리에서 날아올라 가운데 꼬치 위에 살짝 앉아요",
+       "x": {
+        "m": "fly",
+        "at": "top"
+       },
+       "l": [
+        "삼색 경단 꽂이 가운데 꼬치 위에 날아와 앉았다.",
+        "경단 꼬치 끝에 앉아 분홍 경단을 콕콕 쪼았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "진열대 뒤에 숨었다가 경단 사이로 고개를 내밀어요",
+       "x": {
+        "m": "hide peek"
+       },
+       "l": [
+        "삼색 경단 꽂이 뒤에 숨었다가 경단 사이로 고개를 내밀었다.",
+        "경단 꽂이 뒤에서 빼꼼 얼굴을 내밀고 웃었다."
+       ]
+      }
+     ],
+     "fit": "포장마차 옆, 꽃밭 근처"
+    }
+   ]
+  },
+  {
    "at": 1795905990782,
    "theme": "숲속 꼬마 크리스마스 공방",
    "note": "곧 12월이라 산타의 공방을 숲속에 차려 봤어요! 선물 상자 탑·과자집·벽난로처럼 크리스마스 트리 옆에 두면 딱 어울리는 것들로 골랐고, 벽난로는 밤에 둘레를 밝혀요.",
