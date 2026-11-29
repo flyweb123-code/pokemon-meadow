@@ -53,8 +53,25 @@ function atRv() { if (!bootOk || S.attRv || !S.att) return; const A = S.att; if 
 
 /* ── 이벤트 시작 알림창: 이벤트 기간에 처음 켜면 한 번 (저절로 뜨는 창 = 확인으로만 닫힘·팝업 모션·효과음) ── */
 function evStartDue() { const t = Date.now(), sn = S.evSn || []; return evList().find(e => e.ty !== 'ev' && !e.nopop && t >= evT(e.from) && t <= evT(e.to, 1) && !sn.includes(e.id)) || null; }
-function evDue() { return !EV_ON && !!evStartDue(); }
-function evQ() { if (EV_ON || DLB_RUN) return true;   /* 딜리버드 연출 동안엔 다른 알림창 안 띄움 */ if (frMaxOpen || notiOpen || document.querySelector('.ev26w')) return false; const e = evStartDue(); if (e) { evStartShow(e); return true; } return false; }
+/* 출석 시작 알림창: 12월부터 처음 켤 때 한 번 (S.attSn), 저절로 뜨는 창 = 버튼으로만 닫힘·팝업 모션·효과음 (경완 'ㅇㅋ 본 게임 배포해' 11-29 v29.13) */
+function atStartDue() { return atOn() && !S.attSn; }
+function atStartShow() { const ym = atSt().m, T = atTab(ym), mo = +ym.slice(5); EV_ON = 1; frMaxOpen = true; const fm = $('#frMax');
+  fm.classList.remove('gyop', 'trm'); fm.classList.add('trup'); $('#frMaxT').textContent = '출석체크 시작!'; fm.querySelector('.win').setAttribute('aria-label', '출석체크 시작');
+  const big = T.map((r, i) => [i + 1, r]).filter(([, r]) => r.big).map(([d, r]) => `<div class="ats-c${d === T.length ? ' last' : ''}"><span class="ats-d">${d}일</span><span class="ats-i">${rwIco(r)}</span><span class="ats-q">${rwQ(r)}</span></div>`).join('');
+  $('#frMaxBody').innerHTML = `<div class="ats"><div class="ats-ic">${CAL_ICO}</div><p class="ats-t">${mo}월 출석체크가 시작됐어요!</p><p class="ats-s">하루 한 번 출석하면 매일 선물을 받아요.</p><div class="ats-h">큰 보상</div><div class="ats-g">${big}</div></div>`;
+  const ok = $('#frMaxOk'); ok.textContent = '출석하러 가기'; ok.disabled = true; ok.classList.add('trw-lock'); trFmPop(); setTimeout(() => { ok.disabled = false; ok.classList.remove('trw-lock'); }, 800);
+  ok.onclick = () => { if (ok.disabled) return; ok.onclick = null; S.attSn = 1; S.attAo = evKst(); save(); fm.hidden = true; ok.textContent = '확인'; frMaxOpen = false; EV_ON = 0; sfx('tap'); setTimeout(() => calOpen('att', 1), 250); }; }
+/* 경완 '출석체크 안했으면 앱 켰을 때 뜨게 해주고' (11-29 v29.13): 시작 알림창을 본 뒤로는 그날 출석 안 했으면 켤 때 하루 한 번 출석 탭을 저절로 (S.attAo = 띄운 날) */
+function atAutoDue() { return atOn() && !!S.attSn && atCanGo() && S.attAo !== evKst(); }
+function atAutoShow() { S.attAo = evKst(); save(); calOpen('att', 1); }
+/* 경완 '하루 지나가기 전까지 출석체크 안했으면 푸시 알림 좀 띄워줘': 서버에 마지막 출석 날·다음 보상을 알려 두면 서버가 21:00 KST 에 그날 출석 안 한 사람에게 푸시 (server push.js attCron) */
+function atRep(force) { try { if (typeof frH === 'undefined' || !frH || !atOn()) return; const N = S.noti || {}, on = N.on !== false && N.att !== false, A = atSt(), r = atTab(A.m)[A.n];
+  const nx = r ? (r.k === 'g' ? r.q.toLocaleString() + 'G' : `${RW_N[r.k]}${r.q > 1 ? ' ' + r.q + (r.k === 'tk' ? '장' : '개') : ''}`) : '', o = { op: 'attSt', d: A.d || '', n: A.n, nx, on }, sig = JSON.stringify(o);
+  let L = {}; try { L = JSON.parse(localStorage.getItem('pk-attrep') || '{}'); } catch (e) {} if (!force && L.s === sig && Date.now() - (L.t || 0) < 12 * 3600e3) return;
+  frH.postMessage(o).then(r => { if (r && r.ok === false) return; try { localStorage.setItem('pk-attrep', JSON.stringify({ s: sig, t: Date.now() })); } catch (e) {} }).catch(() => {}); } catch (e) {} }
+setTimeout(() => atRep(), 17000); document.addEventListener('visibilitychange', () => { if (document.hidden) atRep(); });
+function evDue() { return !EV_ON && (atStartDue() || atAutoDue() || !!evStartDue()); }
+function evQ() { if (EV_ON || DLB_RUN) return true;   /* 딜리버드 연출 동안엔 다른 알림창 안 띄움 */ if (frMaxOpen || notiOpen || document.querySelector('.ev26w')) return false; if ($('#calPop.cal-auto')) return true; if (atStartDue()) { atStartShow(); return true; } const e = evStartDue(); if (e) { evStartShow(e); return true; } if (atAutoDue()) { atAutoShow(); return true; } return false; }
 const EV_TY = { ev: ['지역 이벤트', '#2a7fc0'], inc: ['향로 이벤트', '#d89a10'], mg: ['미니게임', '#8a52c8'], xm: ['특별 이벤트', '#c8304a'], egg: ['알 이벤트', '#e0702a'] };
 const EV_MGI = '<svg viewBox="0 0 12 12" shape-rendering="crispEdges" width="70" height="70"><path fill="#20202c" d="M1 3h10v1h1v5h-1v1H1V9H0V4h1z"/><path fill="#fff" d="M1 4h10v5H1z"/><path fill="#20202c" d="M3 5h1v1h1v1H4v1H3V7H2V6h1zM8 5h1v1H8zM9 7h1v1H9z"/></svg>';
 function evStartShow(e) { EV_ON = 1; (S.evSn ||= []).push(e.id); if (S.evSn.length > 40) S.evSn = S.evSn.slice(-40); save();
@@ -92,18 +109,18 @@ function calMk() { if ($('#btnCal')) return; const gb = $('#goldbar'); if (!gb) 
 const RW_N = { g: '골드', inc: '향로', rc: '이상한사탕', tk: '알 뽑기권', ch: '빛나는 부적' }, RW_A = { inc: 'incense', rc: 'rcandy', tk: 'tkp', ch: 'charm' };
 const RW_D = { g: '게임 상점에서 쓰는 골드예요.', inc: '쓰면 30분 동안 걸으며 줍는 알이 좋은 등급으로 더 잘 나와요.', rc: '포켓몬에게 주면 진화 거리를 1km 채워 주는 신기한 사탕. 몇 개든 먹을 수 있어요.', tk: '알 뽑기에서 쓰면 그 타입 알 가운데 하나가 나와요. 타입은 받을 때 정해져요.', ch: '쓰면 30분 동안 걸으며 줍는 알에 색이 다른 포켓몬이 훨씬 잘 들어 있어요.' };
 const rwIco = (r, t) => r.k === 'g' ? '<i class="coin at-coin"></i>' : `<img src="${r.k === 'tk' && t ? ITEM_ART['tk' + t] : ITEM_ART[RW_A[r.k]]}" alt="">`, rwQ = r => r.k === 'g' ? r.q.toLocaleString() + 'G' : '×' + r.q;
-function calOpen(tab) { if (document.getElementById('calPop')) return; const A = atSt(); CAL_TAB = tab || (atCanGo() ? 'att' : CAL_TAB || 'att');
+function calOpen(tab, auto) { if (document.getElementById('calPop')) return; const A = atSt(); CAL_TAB = tab || (atCanGo() ? 'att' : CAL_TAB || 'att');
   const p = document.createElement('div'); p.className = 'noti cal-pop'; p.id = 'calPop';
   p.innerHTML = `<div class="win" role="dialog" aria-label="소식"><h3><i class="st s1"></i>소식<i class="st s2"></i></h3><div class="cal-tabs"><button class="cal-tb" data-t="att" type="button">출석<i class="cal-n att-n"></i></button><button class="cal-tb" data-t="cal" type="button">일정</button><button class="cal-tb" data-t="nt" type="button">공지<i class="cal-n nt-n"></i></button></div><div class="cal-body"></div><button class="cal-x" type="button">닫기</button></div>`;
-  document.body.appendChild(p); calDraw();
-  p.onclick = e => { if (e.target === p || e.target.closest('.cal-x')) { sfx('tap'); return calClose(); }   /* 직접 연 창: 바깥 눌러도 닫힘 */
+  document.body.appendChild(p); calDraw(); if (auto) { p.classList.add('np', 'cal-auto'); sfx('newdex'); haptic(1); }   /* 저절로 뜬 소식 창: 팝업 모션·효과음·진동, 닫기 버튼으로만 */
+  p.onclick = e => { if ((e.target === p && !auto) || e.target.closest('.cal-x')) { sfx('tap'); return calClose(); }   /* 직접 연 창: 바깥 눌러도 닫힘 */
     if (e.target.closest('.at-go')) return atGo();
     const ac = e.target.closest('.at-c'); if (ac) { sfx('tap'); return atInfo(+ac.dataset.n); }
     const tb = e.target.closest('.cal-tb'); if (tb) { sfx('tap'); CAL_TAB = tb.dataset.t; p.querySelector('.cal-body').scrollTop = 0; return calDraw(); }
     const nt = e.target.closest('[data-nt]'); if (nt) { sfx('tap'); return calNote(CAL_NT.find(n => n.k === nt.dataset.nt)); }
     const ev = e.target.closest('[data-ev]'); if (ev) { const E = AU_EV.find(x => x.id === ev.dataset.ev); if (E) { sfx('tap'); auEvPop(E, null, 1); } } };
   void A; }
-function calClose() { $('#calPop')?.remove(); calDot(); }
+function calClose() { const p = $('#calPop'), au = p?.classList.contains('cal-auto'); p?.remove(); calDot(); if (au) notiSoon(400); }
 function calDraw(stamp) { const p = $('#calPop'); if (!p) return; if (CAL_TAB === 'nt' && (S.calNt || '') !== (calNts()[0]?.k || '')) { S.calNt = calNts()[0]?.k || ''; save(); }
   p.querySelector('.cal-body').innerHTML = CAL_TAB === 'att' ? atBody(stamp) : CAL_TAB === 'cal' ? calBody() : ntBody(); p.querySelectorAll('.cal-tb').forEach(b => b.classList.toggle('on', b.dataset.t === CAL_TAB));
   p.querySelector('.att-n').hidden = !atCanGo(); p.querySelector('.nt-n').hidden = (S.calNt || '') === (calNts()[0]?.k || ''); calDot(); }
@@ -115,7 +132,7 @@ function atInfo(n) { const on = atOn(), A = on ? atSt() : { m: AT_FROM, n: 0, d:
   const [cl, tx] = got ? ['got', '받았어요'] : td ? ['td', '오늘 출석하면 받아요'] : ['fu', `${n}번째 출석하면 받아요`];
   const w = document.createElement('div'); w.className = 'noti at-inf'; w.innerHTML = `<div class="win"><p class="at-ifd">${n}번째 출석${r.big ? '<em>큰 보상</em>' : ''}</p><div class="at-ifb${r.big ? ' big' : ''}"><span class="at-gi">${rwIco(r)}</span></div><p class="at-gn"><b>${RW_N[r.k]}</b> ${rwQ(r)}</p><p class="at-ifs">${RW_D[r.k]}</p><p class="at-ift ${cl}">${tx}</p><button class="cal-x" type="button">확인</button></div>`;
   document.body.appendChild(w); w.onclick = e => { if (e.target === w || e.target.closest('.cal-x')) { sfx('tap'); w.remove(); } }; }
-function atGo() { if (!atCanGo()) return; const A = atSt(), r = atTab(A.m)[A.n]; A.n++; A.d = evKst(); const R = atSum([r]); if (r.k === 'tk') R.tk = R.tk.map(() => R.tk[0]);   /* 한 칸에서 받는 뽑기권은 같은 타입 (×2 칸) */
+function atGo() { if (!atCanGo()) return; const A = atSt(), r = atTab(A.m)[A.n]; A.n++; A.d = evKst(); setTimeout(() => atRep(), 3000); const R = atSum([r]); if (r.k === 'tk') R.tk = R.tk.map(() => R.tk[0]);   /* 한 칸에서 받는 뽑기권은 같은 타입 (×2 칸) */
   atPay(R, `${A.n}번째 출석 보상으로`); calDraw(1);
   const w = $('#calPop .win'); if (w) { w.classList.remove('at-shk'); void w.offsetWidth; w.classList.add('at-shk'); } sfx('stomp'); haptic(1);
   setTimeout(() => { const g = document.createElement('div'); g.className = 'noti at-get'; const t = R.tk[0], nm = r.k === 'tk' && t ? `${RW_N.tk} <small>${TYPE_KO[t]}</small>` : RW_N[r.k];

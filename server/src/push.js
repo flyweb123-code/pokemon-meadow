@@ -114,3 +114,19 @@ export async function pedCron(env) {
   }
   console.log('pedCron', (results || []).length, 'sent', sent); return sent;
 }
+
+// v29.13 출석 알림 (경완 2026-11-29 '하루 지나가기 전까지 출석체크 안했으면 푸시 알림 좀 띄워줘'): 매일 21:00 KST.
+// 게임이 attSt 로 맡긴 kv 'att:<코드>' = {d 마지막 출석 날(KST), n, nx 다음 보상, on, at 마지막으로 알려 온 때}. 오늘 출석 안 했고, 알림 켰고, 7일 안에 앱을 켠 사람만
+export const kstDay = (t = Date.now()) => new Date(t + 9 * 3600e3).toISOString().slice(0, 10);
+export function attDue(v, now = Date.now()) { return !!v && v.on !== 0 && v.d !== kstDay(now) && now - (+v.at || 0) < 7 * DAY && kstDay(now) >= '2026-12-01'; }
+export function attMsg(v) { return { title: '오늘 출석체크를 아직 안 했어요', body: v.nx ? `자정 전에 출석하고 ${v.n + 1}번째 보상 ${v.nx} 받아 가세요!` : '자정 전에 소식 창에서 출석하고 오늘 보상 받아 가세요!' }; }
+export async function attCron(env) {
+  if (!env.DB) return 0; const now = Date.now(); let sent = 0;
+  const { results } = await env.DB.prepare("SELECT k, v FROM kv WHERE k LIKE 'att:%'").all();
+  for (const r of results || []) {
+    let v = null; try { v = JSON.parse(r.v); } catch (e) {} if (!attDue(v, now)) continue;
+    const m = attMsg(v), k = await pushTo(env, r.k.slice(4), { kind: 'att', any: true, title: m.title, body: m.body, collapse: 'att', thread: 'att' });
+    if (k > 0) sent++;
+  }
+  console.log('attCron', (results || []).length, 'sent', sent); return sent;
+}
