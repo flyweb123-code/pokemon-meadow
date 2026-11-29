@@ -27,7 +27,7 @@ function evLoad() { fetch('config/cal.json?t=' + Math.floor(Date.now() / 3600e3)
 
 /* ── 출석: 30칸(2월 28칸) 누적 도장판, 하루 한 번 다음 칸, 매달 1일 새 판. 6·12·18·24 큰 보상, 마지막 칸 빛나는 부적 ── */
 function atND(ym) { return +ym.slice(5, 7) === 2 ? 28 : 30; }
-function atTab(ym) { const B = [['g', 100], ['rc', 2], ['g', 150], ['tk', 1], ['g', 100], ['rc', 1], ['g', 100], ['rc', 2], ['g', 150], ['tk', 1], ['inc', 1], ['rc', 1]], BG = [['tk', 1], ['g', 500], ['tk', 1], ['g', 500], ['tk', 1]], ND = atND(ym), o = []; let bi = 0, ni = 0;   /* 경완 '골드 양을 좀 줄여줘봐' (11-29) */
+function atTab(ym, old) { const B = [['g', 100], ['rc', 2], ['g', 150], ['tk', 1], ['g', 100], ['rc', 1], ['g', 100], ['rc', 2], ['g', 150], ['tk', 1], ['inc', 1], ['rc', 1]], BG = [['tk', old ? 1 : 2], ['g', 500], ['tk', old ? 1 : 2], ['g', 500], ['tk', 1]], ND = atND(ym), o = []; let bi = 0, ni = 0;   /* 경완 '골드 양을 좀 줄여줘봐' (11-29) · 경완 '6일 18일 알 뽑기권 2개로' (11-29 v29.11, old = 그 전 표: 11월 몰아받은 걸 되돌릴 때만) */
   for (let d = 1; d <= ND; d++) { const big = d % 6 === 0, [k, q] = d === ND ? ['ch', 1] : big ? BG[bi++] : B[ni++ % B.length]; o.push({ k, q, big: d === ND || big }); } return o; }
 function atSt() { const ym = evKst().slice(0, 7); if (!S.att || S.att.m !== ym) S.att = { m: ym, n: 0, d: '', bf: S.att?.bf || undefined }; return S.att; }
 function atToday() { return S.att?.d === evKst(); }
@@ -44,7 +44,7 @@ function atPay(R, what) { const I = itemsOf(), add = (k, n) => { if (n > 0) I[k]
    받은 저장은 받은 만큼 한 번 되돌린다(깃발 S.attRv). 이미 쓴 만큼은 0 아래로 내리지 않음. 버그 정리라 일지엔 남기지 않고 받은 줄도 지움 */
 function atBackDue() { return false; }
 function atRv() { if (!bootOk || S.attRv || !S.att) return; const A = S.att; if (A.m !== '2026-11' || !A.bf || !(A.n > 0)) return;
-  const R = atSum(atTab('2026-11').slice(0, A.n)), I = itemsOf(), sub = (k, n) => { const v = Math.min(I[k] || 0, n); if (v > 0) { I[k] -= v; if (!I[k]) delete I[k]; } return n - v; };
+  const R = atSum(atTab('2026-11', 1).slice(0, A.n)), I = itemsOf(), sub = (k, n) => { const v = Math.min(I[k] || 0, n); if (v > 0) { I[k] -= v; if (!I[k]) delete I[k]; } return n - v; };
   const g = Math.min(S.gold, R.g); if (g > 0) { S.gold -= g; window.pkGold?.('rv', g, 'att'); }
   sub('incense', R.inc); sub('rcandy', R.cdy); sub('charm', R.chm);
   let tk = R.tk.length; for (const t of R.tk) if (!sub('tk' + t, 1)) tk--; for (const k of Object.keys(I)) { if (tk <= 0) break; if (/^tk\d+$/.test(k)) tk = sub(k, tk); }
@@ -115,7 +115,8 @@ function atInfo(n) { const on = atOn(), A = on ? atSt() : { m: AT_FROM, n: 0, d:
   const [cl, tx] = got ? ['got', '받았어요'] : td ? ['td', '오늘 출석하면 받아요'] : ['fu', `${n}번째 출석하면 받아요`];
   const w = document.createElement('div'); w.className = 'noti at-inf'; w.innerHTML = `<div class="win"><p class="at-ifd">${n}번째 출석${r.big ? '<em>큰 보상</em>' : ''}</p><div class="at-ifb${r.big ? ' big' : ''}"><span class="at-gi">${rwIco(r)}</span></div><p class="at-gn"><b>${RW_N[r.k]}</b> ${rwQ(r)}</p><p class="at-ifs">${RW_D[r.k]}</p><p class="at-ift ${cl}">${tx}</p><button class="cal-x" type="button">확인</button></div>`;
   document.body.appendChild(w); w.onclick = e => { if (e.target === w || e.target.closest('.cal-x')) { sfx('tap'); w.remove(); } }; }
-function atGo() { if (!atCanGo()) return; const A = atSt(), r = atTab(A.m)[A.n]; A.n++; A.d = evKst(); const R = atSum([r]); atPay(R, `${A.n}번째 출석 보상으로`); calDraw(1);
+function atGo() { if (!atCanGo()) return; const A = atSt(), r = atTab(A.m)[A.n]; A.n++; A.d = evKst(); const R = atSum([r]); if (r.k === 'tk') R.tk = R.tk.map(() => R.tk[0]);   /* 한 칸에서 받는 뽑기권은 같은 타입 (×2 칸) */
+  atPay(R, `${A.n}번째 출석 보상으로`); calDraw(1);
   const w = $('#calPop .win'); if (w) { w.classList.remove('at-shk'); void w.offsetWidth; w.classList.add('at-shk'); } sfx('stomp'); haptic(1);
   setTimeout(() => { const g = document.createElement('div'); g.className = 'noti at-get'; const t = R.tk[0], nm = r.k === 'tk' && t ? `${RW_N.tk} <small>${TYPE_KO[t]}</small>` : RW_N[r.k];
     g.innerHTML = `<div class="win"><h3><i class="st s1"></i>출석 보상!<i class="st s2"></i></h3><div class="at-gb"><i class="at-ray"></i><span class="at-gi">${rwIco(r, t)}</span></div><p class="at-gn"><b>${nm}</b> ${rwQ(r)}</p><p class="at-gs">${A.n}번째 출석 · 내일 또 만나요!</p><button class="cal-x at-ok" type="button">받기</button></div>`;
