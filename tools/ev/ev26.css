@@ -120,7 +120,8 @@ body.gymMode #btnCal,body.visiting #btnCal{display:none}
 body.mapEdit .prop>:is(.xtw,.xtsg){display:none}
 .xsn{position:absolute;left:0;top:0;width:3px;height:3px;background:#fff;box-shadow:0 0 0 1px rgba(200,220,240,.6);pointer-events:none}
 
-/* 딜리버드 · 선물 상자 */
+/* 딜리버드 · 선물 상자 (.xdlk = 연출 동안 화면 잠금, 알림창보다 위) */
+.xdlk{position:fixed;inset:0;z-index:9400;background:transparent;touch-action:none}
 .xdlb{position:absolute;left:0;top:0;width:72px;height:90px;pointer-events:none;image-rendering:pixelated;z-index:3}
 .xdlbs{position:absolute;left:0;top:0;width:26px;height:8px;border-radius:50%;background:rgba(0,0,0,.28);pointer-events:none;z-index:2}
 .xdlbb{position:absolute;left:0;top:0;z-index:4;padding:2px 6px;font-size:14px;color:#20202c;background:#fff;border:2px solid #20202c;pointer-events:none}
