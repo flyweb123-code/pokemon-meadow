@@ -54,7 +54,7 @@ function atRv() { if (!bootOk || S.attRv || !S.att) return; const A = S.att; if 
 /* ── 이벤트 시작 알림창: 이벤트 기간에 처음 켜면 한 번 (저절로 뜨는 창 = 확인으로만 닫힘·팝업 모션·효과음) ── */
 function evStartDue() { const t = Date.now(), sn = S.evSn || []; return evList().find(e => e.ty !== 'ev' && !e.nopop && t >= evT(e.from) && t <= evT(e.to, 1) && !sn.includes(e.id)) || null; }
 function evDue() { return !EV_ON && !!evStartDue(); }
-function evQ() { if (EV_ON) return true; if (frMaxOpen || notiOpen || document.querySelector('.ev26w')) return false; const e = evStartDue(); if (e) { evStartShow(e); return true; } return false; }
+function evQ() { if (EV_ON || DLB_RUN) return true;   /* 딜리버드 연출 동안엔 다른 알림창 안 띄움 */ if (frMaxOpen || notiOpen || document.querySelector('.ev26w')) return false; const e = evStartDue(); if (e) { evStartShow(e); return true; } return false; }
 const EV_TY = { ev: ['지역 이벤트', '#2a7fc0'], inc: ['향로 이벤트', '#d89a10'], mg: ['미니게임', '#8a52c8'], xm: ['특별 이벤트', '#c8304a'], egg: ['알 이벤트', '#e0702a'] };
 const EV_MGI = '<svg viewBox="0 0 12 12" shape-rendering="crispEdges" width="70" height="70"><path fill="#20202c" d="M1 3h10v1h1v5h-1v1H1V9H0V4h1z"/><path fill="#fff" d="M1 4h10v5H1z"/><path fill="#20202c" d="M3 5h1v1h1v1H4v1H3V7H2V6h1zM8 5h1v1H8zM9 7h1v1H9z"/></svg>';
 function evStartShow(e) { EV_ON = 1; (S.evSn ||= []).push(e.id); if (S.evSn.length > 40) S.evSn = S.evSn.slice(-40); save();
@@ -265,7 +265,8 @@ function dlbSpot() { const m0 = S.mons.find(o => T(o).mv === 'walk') || S.mons[0
 function dlbBoxes() { const D = S.dlb; if (!D?.a) return; const items = itemsEl; for (const k of Object.keys(D.a)) { if (D.g?.[k]) continue; if (items.querySelector(`.xgbox[data-k="${k}"]`)) continue; const p = D.a[k];
   const b = document.createElement('button'); b.type = 'button'; b.className = 'xgbox idle'; b.dataset.k = k; b.setAttribute('aria-label', '선물 상자'); b.innerHTML = `<img src="${XG_BOX}" alt=""><i></i><i></i>`; b.style.left = p.x + 'px'; b.style.top = p.y + 'px'; b.style.zIndex = Math.round(p.y);
   for (const ev of ['pointerdown', 'pointerup', 'touchstart']) b.addEventListener(ev, e => e.stopPropagation()); b.addEventListener('click', e => { e.stopPropagation(); xgOpen(k, b); }); items.appendChild(b); } }
-async function dlbFly(day) { if (DLB_RUN) return; DLB_RUN = 1; const k = evKst();
+async function dlbFly(day) { if (DLB_RUN) return; DLB_RUN = 1; const k = evKst();   /* 경완 '딜리버리 연출 나올 땐 끝날 때까지 화면 잠그기' (v29.11): 날아와 상자 놓고 날아갈 때까지 터치를 막는 투명 판 */
+  const lk = document.createElement('div'); lk.className = 'xdlk'; for (const ev of ['pointerdown', 'pointerup', 'touchstart', 'touchend', 'click', 'wheel']) lk.addEventListener(ev, e => { e.preventDefault(); e.stopPropagation(); }, { passive: false }); document.body.appendChild(lk);
   try { await ensureSprite(225); const P = SPRITES[225]; if (!P?.a?.Walk) return; const im = new Image(); await new Promise((ok, no) => { im.onload = ok; im.onerror = no; im.src = P.i; });
     const S2 = 1.5, CW = 72, CH = 90, c = document.createElement('canvas'), sh = document.createElement('i'); c.className = 'xdlb'; c.width = CW; c.height = CH; sh.className = 'xdlbs'; fxEl.append(sh, c); const g = c.getContext('2d'); g.imageSmoothingEnabled = false;
     const draw = (an, t, x, y, z, flip) => { const A = P.a[an] || P.a.Idle, dur = A[6], tot = dur.reduce((a, b) => a + b, 0), tk = Math.floor(t / (1000 / 60)) % tot; let f = 0, acc = 0; for (; f < dur.length; f++) { acc += dur[f]; if (tk < acc) break; } f = Math.min(f, A[3] - 1);
@@ -281,7 +282,7 @@ async function dlbFly(day) { if (DLB_RUN) return; DLB_RUN = 1; const k = evKst()
     const bb = document.createElement('i'); bb.className = 'xdlbb'; bb.textContent = '♪'; bb.style.transform = `translate(${X1}px,${Y1 - 50}px) translate(-50%,-100%)`; fxEl.appendChild(bb);
     await tw(1700, (p, t) => draw('Hop', t, X1, Y1, 0, 0)); bb.remove(); log('<b>딜리버드</b>는 손을 흔들며 날아갔다. 메리 크리스마스!', [], true);
     await tw(1800, (p, t) => { const e = p * p; draw('Walk', t, X1 + (XR + 80 - X1) * e, Y1 + (Y1 - 120 - Y1) * e, 90 * e, 1); }); c.remove(); sh.remove();
-  } catch (e) {} finally { DLB_RUN = 0; } }
+  } catch (e) {} finally { lk.remove(); DLB_RUN = 0; try { notiSoon(400); } catch (e) {} } }
 /* 상자 열기: 화면 어둡게 → 상자가 가운데로 커지며 → 알 뽑기처럼 단계 흔들림(1단계 흔들 → 2단계 색 번쩍) → 뚜껑 팡 → 선물 (받기 버튼으로만 닫힘) */
 async function xgOpen(k, b) { if (document.querySelector('.xgo') || !S.dlb?.a?.[k] || S.dlb.g?.[k]) return; const day = S.dlb.a[k].d || +k.slice(8, 10), G = XG_GIFT[day] || XG_GIFT[25]; sfx('hop'); haptic(0);
   const r = b.getBoundingClientRect(), bx = r.left + r.width / 2, by = r.top + r.height / 2; b.style.visibility = 'hidden';
