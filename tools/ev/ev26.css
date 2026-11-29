@@ -1,5 +1,6 @@
+/* 경완 '랭킹 트로피 아이콘 달력 아이콘이랑 세로 정렬 좀 맞춰줘' (11-29 v29.10): 달력 가운데(x) = 트로피 가운데 — 둘 다 오른쪽 기준이라 margin-right 로 맞춤 (트로피 45px·달력 38px → 9px 에서 3.5px) */
 /* 소식 버튼 (골드 밑 오른쪽 달력) */
-#btnCal{position:relative;flex:none;align-self:flex-end;margin:0 9px 0 0;padding:0;border:0;background:none;cursor:pointer;line-height:0;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.35));-webkit-tap-highlight-color:transparent}
+#btnCal{position:relative;flex:none;align-self:flex-end;margin:0 3.5px 0 0;padding:0;border:0;background:none;cursor:pointer;line-height:0;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.35));-webkit-tap-highlight-color:transparent}
 #btnCal:active{transform:translate(1px,1px)}
 #btnCal svg{width:38px;height:41px}
 #btnCal .cal-dot{position:absolute;top:-3px;right:-3px;width:10px;height:10px;background:#e04838;box-shadow:0 0 0 2px #20202c;animation:calDot 1s steps(2,end) infinite}
