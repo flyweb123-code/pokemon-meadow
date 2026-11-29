@@ -31,25 +31,30 @@ function atTab(ym) { const B = [['g', 100], ['rc', 2], ['g', 150], ['tk', 1], ['
   for (let d = 1; d <= ND; d++) { const big = d % 6 === 0, [k, q] = d === ND ? ['ch', 1] : big ? BG[bi++] : B[ni++ % B.length]; o.push({ k, q, big: d === ND || big }); } return o; }
 function atSt() { const ym = evKst().slice(0, 7); if (!S.att || S.att.m !== ym) S.att = { m: ym, n: 0, d: '', bf: S.att?.bf || undefined }; return S.att; }
 function atToday() { return S.att?.d === evKst(); }
-function atCanGo() { const A = atSt(); return !atToday() && A.n < atND(A.m); }
+const AT_FROM = '2026-12';   /* 경완 '출석체크 12월 1일부터 시작하게 해주고' (11-29) — 그 전 달엔 출석판만 보이고 못 누름 */
+function atOn() { return evKst().slice(0, 7) >= AT_FROM; }
+function atCanGo() { if (!atOn()) return false; const A = atSt(); return !atToday() && A.n < atND(A.m); }
 function atTk(n) { const F = {}, N = {}; for (const k in SPECIES) { const sp = +k; if (!(sp > 0 && sp <= 1025)) continue; for (const t of SPECIES[sp].t || []) { N[t] = (N[t] || 0) + 1; if (S.unlocked.has(sp)) F[t] = (F[t] || 0) + 1; } }   /* 알 뽑기권 타입 = 도감에 덜 모은 타입부터 (게임이 골라 줌) */
   const ord = Object.keys(EGG_TYC).map(Number).filter(t => t > 0 && ITEM['tk' + t]).sort((a, b) => (F[a] || 0) / (N[a] || 1) - (F[b] || 0) / (N[b] || 1) || a - b), L = []; for (let i = 0; i < n; i++) L.push(ord[i % ord.length]); return L; }
 function atSum(list) { const R = { g: 0, inc: 0, cdy: 0, chm: 0, abp: 0, tk: [] }; let tk = 0; for (const r of list) { if (r.k === 'g') R.g += r.q; else if (r.k === 'inc') R.inc += r.q; else if (r.k === 'rc') R.cdy += r.q; else if (r.k === 'ch') R.chm += r.q; else if (r.k === 'tk') tk += r.q; } R.tk = atTk(tk); return R; }
 function atPay(R, what) { const I = itemsOf(), add = (k, n) => { if (n > 0) I[k] = (I[k] || 0) + n; }; if (R.g) addGold(R.g, 'att'); add('incense', R.inc); add('rcandy', R.cdy); add('charm', R.chm); R.tk.forEach(t => add('tk' + t, 1));
   log(`${what} ${[R.g ? R.g.toLocaleString() + 'G' : '', R.inc ? `향로 ${R.inc}개` : '', R.cdy ? `이상한사탕 ${R.cdy}개` : '', R.chm ? `빛나는 부적 ${R.chm}개` : '', R.tk.length ? `알 뽑기권 ${R.tk.length}장` : ''].filter(Boolean).join('·')}을 받았다!`, [], true);
   save(); try { renderBag.sig = ''; renderRun(); menuDots(); renderGold(); } catch (e) {} calDot(); }
-/* 11월은 1일부터 어제까지 출석한 걸로 (경완 2026-11-29), 보상은 등급 보상 창 틀(#frMax)로 한 번에 */
-function atBackDue() { if (S.att?.bf) return false; const k = evKst(); if (k.slice(0, 7) !== '2026-11') { atSt().bf = 1; return false; } return +k.slice(8, 10) > 1; }
-function atBackShow() { const k = evKst(), ym = k.slice(0, 7), ND = atND(ym), n = Math.min(ND, +k.slice(8, 10) - 1), R = atSum(atTab(ym).slice(0, n)); EV_ON = 1; frMaxOpen = true; const fm = $('#frMax');
-  fm.classList.remove('gyop', 'trm'); fm.classList.add('trup'); $('#frMaxT').textContent = '출석 보상 도착!'; fm.querySelector('.win').setAttribute('aria-label', '출석 보상');
-  $('#frMaxBody').innerHTML = `<div class="ns trw-top"><p>${+ym.slice(5)}월 출석체크가 시작됐어요!</p><div class="small" style="word-break:keep-all">${+ym.slice(5)}월 1일부터 어제까지 ${n}일을 출석한 걸로 채워 드려요.</div></div>${trRwHtml(R).replace('>등급 보상<', '>출석 보상<')}`;
-  const ok = $('#frMaxOk'); ok.textContent = '보상 받기'; ok.disabled = true; ok.classList.add('trw-lock'); trFmPop(); setTimeout(() => { ok.disabled = false; ok.classList.remove('trw-lock'); }, 1000);
-  ok.onclick = () => { if (ok.disabled) return; ok.onclick = null; S.att = { m: ym, n, d: evKst(Date.now() - 864e5), bf: 1 }; atPay(R, `${+ym.slice(5)}월 출석 보상(${n}일)으로`); fm.hidden = true; ok.textContent = '확인'; frMaxOpen = false; EV_ON = 0; sfx('tap'); notiSoon(400); }; }
+/* 11월 몰아받기(v29.08)는 없앰 — 경완 '출석체크 12월 1일부터 시작하게 해주고 지금 보상 받은 내꺼 회수해줘' (11-29).
+   받은 저장은 받은 만큼 한 번 되돌린다(깃발 S.attRv). 이미 쓴 만큼은 0 아래로 내리지 않음. 버그 정리라 일지엔 남기지 않고 받은 줄도 지움 */
+function atBackDue() { return false; }
+function atRv() { if (!bootOk || S.attRv || !S.att) return; const A = S.att; if (A.m !== '2026-11' || !A.bf || !(A.n > 0)) return;
+  const R = atSum(atTab('2026-11').slice(0, A.n)), I = itemsOf(), sub = (k, n) => { const v = Math.min(I[k] || 0, n); if (v > 0) { I[k] -= v; if (!I[k]) delete I[k]; } return n - v; };
+  const g = Math.min(S.gold, R.g); if (g > 0) { S.gold -= g; window.pkGold?.('rv', g, 'att'); }
+  sub('incense', R.inc); sub('rcandy', R.cdy); sub('charm', R.chm);
+  let tk = R.tk.length; for (const t of R.tk) if (!sub('tk' + t, 1)) tk--; for (const k of Object.keys(I)) { if (tk <= 0) break; if (/^tk\d+$/.test(k)) tk = sub(k, tk); }
+  S.log = (S.log || []).filter(e => !/월 출석 보상\(\d+일\)으로/.test(e?.html || ''));
+  S.att = { m: '2026-11', n: 0, d: '', bf: 1 }; S.attRv = 1; save(); try { renderBag.sig = ''; renderRun(); menuDots(); renderGold(); renderDlg?.(); } catch (e) {} calDot(); }
 
 /* ── 이벤트 시작 알림창: 이벤트 기간에 처음 켜면 한 번 (저절로 뜨는 창 = 확인으로만 닫힘·팝업 모션·효과음) ── */
 function evStartDue() { const t = Date.now(), sn = S.evSn || []; return evList().find(e => e.ty !== 'ev' && !e.nopop && t >= evT(e.from) && t <= evT(e.to, 1) && !sn.includes(e.id)) || null; }
-function evDue() { return !EV_ON && (atBackDue() || !!evStartDue()); }
-function evQ() { if (EV_ON) return true; if (frMaxOpen || notiOpen || document.querySelector('.ev26w')) return false; if (atBackDue()) { atBackShow(); return true; } const e = evStartDue(); if (e) { evStartShow(e); return true; } return false; }
+function evDue() { return !EV_ON && !!evStartDue(); }
+function evQ() { if (EV_ON) return true; if (frMaxOpen || notiOpen || document.querySelector('.ev26w')) return false; const e = evStartDue(); if (e) { evStartShow(e); return true; } return false; }
 const EV_TY = { ev: ['지역 이벤트', '#2a7fc0'], inc: ['향로 이벤트', '#d89a10'], mg: ['미니게임', '#8a52c8'], xm: ['특별 이벤트', '#c8304a'], egg: ['알 이벤트', '#e0702a'] };
 const EV_MGI = '<svg viewBox="0 0 12 12" shape-rendering="crispEdges" width="70" height="70"><path fill="#20202c" d="M1 3h10v1h1v5h-1v1H1V9H0V4h1z"/><path fill="#fff" d="M1 4h10v5H1z"/><path fill="#20202c" d="M3 5h1v1h1v1H4v1H3V7H2V6h1zM8 5h1v1H8zM9 7h1v1H9z"/></svg>';
 function evStartShow(e) { EV_ON = 1; (S.evSn ||= []).push(e.id); if (S.evSn.length > 40) S.evSn = S.evSn.slice(-40); save();
@@ -102,11 +107,11 @@ function calClose() { $('#calPop')?.remove(); calDot(); }
 function calDraw(stamp) { const p = $('#calPop'); if (!p) return; if (CAL_TAB === 'nt' && (S.calNt || '') !== (calNts()[0]?.k || '')) { S.calNt = calNts()[0]?.k || ''; save(); }
   p.querySelector('.cal-body').innerHTML = CAL_TAB === 'att' ? atBody(stamp) : CAL_TAB === 'cal' ? calBody() : ntBody(); p.querySelectorAll('.cal-tb').forEach(b => b.classList.toggle('on', b.dataset.t === CAL_TAB));
   p.querySelector('.att-n').hidden = !atCanGo(); p.querySelector('.nt-n').hidden = (S.calNt || '') === (calNts()[0]?.k || ''); calDot(); }
-function atBody(stamp) { const A = atSt(), T = atTab(A.m), td = atToday(), nx = A.n + 1;
+function atBody(stamp) { const on = atOn(), A = on ? atSt() : { m: AT_FROM, n: 0, d: '' }, T = atTab(A.m), td = on && atToday(), nx = on ? A.n + 1 : 0;
   const cells = T.map((r, i) => { const n = i + 1, done = n <= A.n, now = n === nx && !td; return `<div class="at-c${done ? ' done' : ''}${now ? ' now' : ''}${r.big ? ' big' : ''}" data-n="${n}"><span class="at-d">${n}</span><span class="at-i">${rwIco(r)}</span><span class="at-q">${rwQ(r)}</span>${done ? `<i class="at-st${n === A.n && stamp ? ' slam' : ''}">출석</i>` : ''}${now ? '<b class="at-td">오늘</b>' : ''}</div>`; }).join('');
   const full = A.n >= T.length; return `<div class="at-hd"><b>${+A.m.slice(5)}월 출석체크</b><span>${A.n} / ${T.length}일</span></div><div class="at-bar"><i style="width:${A.n / T.length * 100}%"></i></div><div class="at-gr">${cells}</div>
-    <div class="at-gw"><button class="at-go" type="button"${td || full ? ' disabled' : ''}><svg class="at-gi2" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#20202c" d="M1 2h10v9H1z"/><path fill="#fff" d="M2 5h8v5H2z"/><path fill="#e04838" d="M2 3h8v2H2z"/><path fill="#20202c" d="M3 1h1v2H3zM8 1h1v2H8z"/><path fill="#2f9a4a" d="M4 7h1v1H4zM5 8h1v1H5zM6 7h1v1H6zM7 6h1v1H7z"/></svg><span>${full ? '이번 달 출석 완료' : td ? '오늘 출석 완료' : '출석체크!'}</span></button></div>`; }
-function atInfo(n) { const A = atSt(), r = atTab(A.m)[n - 1]; if (!r) return; const got = n <= A.n, td = n === A.n + 1 && !atToday();
+    <div class="at-gw"><button class="at-go" type="button"${!on || td || full ? ' disabled' : ''}><svg class="at-gi2" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#20202c" d="M1 2h10v9H1z"/><path fill="#fff" d="M2 5h8v5H2z"/><path fill="#e04838" d="M2 3h8v2H2z"/><path fill="#20202c" d="M3 1h1v2H3zM8 1h1v2H8z"/><path fill="#2f9a4a" d="M4 7h1v1H4zM5 8h1v1H5zM6 7h1v1H6zM7 6h1v1H7z"/></svg><span>${!on ? `${+A.m.slice(5)}월 1일부터 시작해요` : full ? '이번 달 출석 완료' : td ? '오늘 출석 완료' : '출석체크!'}</span></button></div>`; }
+function atInfo(n) { const on = atOn(), A = on ? atSt() : { m: AT_FROM, n: 0, d: '' }, r = atTab(A.m)[n - 1]; if (!r) return; const got = n <= A.n, td = on && n === A.n + 1 && !atToday();
   const [cl, tx] = got ? ['got', '받았어요'] : td ? ['td', '오늘 출석하면 받아요'] : ['fu', `${n}번째 출석하면 받아요`];
   const w = document.createElement('div'); w.className = 'noti at-inf'; w.innerHTML = `<div class="win"><p class="at-ifd">${n}번째 출석${r.big ? '<em>큰 보상</em>' : ''}</p><div class="at-ifb${r.big ? ' big' : ''}"><span class="at-gi">${rwIco(r)}</span></div><p class="at-gn"><b>${RW_N[r.k]}</b> ${rwQ(r)}</p><p class="at-ifs">${RW_D[r.k]}</p><p class="at-ift ${cl}">${tx}</p><button class="cal-x" type="button">확인</button></div>`;
   document.body.appendChild(w); w.onclick = e => { if (e.target === w || e.target.closest('.cal-x')) { sfx('tap'); w.remove(); } }; }
@@ -305,6 +310,7 @@ function xgBurst(o, x, y, day) { const C = day === 24 ? ['#ff6a78', '#ffe07a', '
 let evTk = 0;
 function evTick() { const now = performance.now(); try { if (!document.hidden) { const on = document.body.classList.contains('lamps'); for (const e of xtEls()) xtDraw(e, now, on); } } catch (e) {}
   if (now - evTk < 2000) return; evTk = now;
+  try { atRv(); } catch (e) {}
   try { calMk(); dlbBoxes(); calDot(); if (evDue() && dlbFieldOk() && !notiOpen && !frMaxOpen && $('#news').hidden) notiSoon(300);
     const d = dlbDay(), k = evKst(); if (d && !S.dlb?.a?.[k] && !S.dlb?.g?.[k] && (S.evSn || []).some(id => evActive('dlb').some(e => e.id === id)) && !EV_ON && !DLB_RUN && !notiOpen && !frMaxOpen && now - EV_CL > 5000 && dlbFieldOk() && S.mons.length) dlbFly(d); } catch (e) {} }
 function evInit() { const st = document.createElement('style'); st.id = 'ev26css'; st.textContent = EV_CSS; document.head.appendChild(st); calMk(); evLoad(); setInterval(evTick, 100); }
