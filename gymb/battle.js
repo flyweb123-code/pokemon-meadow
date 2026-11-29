@@ -2114,7 +2114,7 @@ async function handle(a) {
       if (tr) { const f = $b('.bt-terr'); f.className = 'bt-terr' + (on ? ' on ' + tr : ''); }
       if (on && fa && toID(fa.slice(15)) === 'hadronengine' && of) { await msg(HADRON(who(of.slice(5)))); break; }   // v21.31: 하드론엔진으로 깔릴 땐 본가 SV 문장
       if (t) await msg(t[on ? 0 : 1]); break; }
-    case '-formechange': case 'detailschange': case 'replace': { const s = sideOf(a[2]), X = A(s), m = monEl(s); if (!X) break; if (k === 'replace') { X.nm = nmIn(a[2]); X.sp = PSim.Dex.species.get((a[3] || '').split(', ')[0]).num || X.sp; X.tsp = X.sp; }   /* v20.75: 일루전이 풀리면 진짜 모습·이름으로 */   // 폼 체인지 (리밋실드·꼬르륵스위치·배틀스위치·탈 등): 하얗게 번쩍이며 그 폼 그림으로 (경완 2026-10-29)
+    case '-formechange': case 'detailschange': case 'replace': { if (/^p[12]: /.test(a[2] || '')) break;   /* v29.18 경완 '더블 배틀 할 때 메가랑 거다이맥스 같이 했을 때 메가 한 포켓몬이 쓰러지면서 원래 폼으로 돌아오면 거다이 한 애도 … 원래 폼으로 돌아오는 오류': 쓰러진 메가 포켓몬이 벤치에서 원래 폼으로 돌아가는 줄(|detailschange|p1: 이름|…|[silent])은 자리 글자가 없어 sideOf 가 늘 첫 자리로 읽어 옆 자리(거다이맥스) 포켓몬 그림을 바꿨음 → 자리 없는 줄은 화면에 안 씀 */ const s = sideOf(a[2]), X = A(s), m = monEl(s); if (!X) break; if (k === 'replace') { X.nm = nmIn(a[2]); X.sp = PSim.Dex.species.get((a[3] || '').split(', ')[0]).num || X.sp; X.tsp = X.sp; }   /* v20.75: 일루전이 풀리면 진짜 모습·이름으로 */   // 폼 체인지 (리밋실드·꼬르륵스위치·배틀스위치·탈 등): 하얗게 번쩍이며 그 폼 그림으로 (경완 2026-10-29)
       const fm = toID((a[3] || '').split(', ')[0]); if (fm === X.fm) break; X.fmPrev = X.fm; X.fm = fm; X.gif = await pickGif(s, X); if (!B) break;
       if (k === 'detailschange' && /^\|-(mega|primal)\|/.test(B.btl.log[B.li] || '')) { X.gmPend = 1; break; }   /* v21.89 메가진화·원시회귀는 그 줄에서 연출 */
       se('KOUKA_M', { pan: panOf(s) }); m.classList.remove('fmc'); void m.offsetWidth; m.classList.add('fmc'); await wait(260);
