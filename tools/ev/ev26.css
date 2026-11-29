@@ -179,3 +179,4 @@ body.mapEdit .xgbox,body.visiting .xgbox{display:none}
 .ats-d{font-size:11px;color:#8a6a08}.ats-c.last .ats-d{color:#a04880}
 .ats-i{height:30px;display:flex;align-items:center;justify-content:center}.ats-i img{width:28px;height:28px;image-rendering:pixelated}
 .ats-q{font-size:11px;white-space:nowrap}
+#noti.uo{z-index:5970}
