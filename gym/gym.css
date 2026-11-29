@@ -4913,3 +4913,5 @@ h4.ul-t{display:flex;flex-direction:column;align-items:center;gap:2px;text-align
 /* 경완 2026-11-28 특성패치 체육관 승급 보상: 보상 창·등급표 그림 */
 .pk-ben .eg .pk-ic img.pk-abp{width:26px;height:auto;image-rendering:pixelated}.gy-perk img.pk-abp{width:22px;height:auto;vertical-align:middle;margin:0 6px 0 -2px;image-rendering:pixelated}
 .gy-perk ul li > img.pk-abp{width:20px;margin:0 2px 0 -5px}
+
+#gym .gy-perk ul li:has(.pk-le),#gym .gy-perk ul li:has(.pk-lf){list-style:inherit;margin-left:0}#gym .gy-perk li:has(.pk-le) small{padding-left:28px}   /* 경완 '알이랑 의상도 앞에 동그라미 넣어줘': 등급표 알·의상 줄도 다른 줄처럼 글머리표 */

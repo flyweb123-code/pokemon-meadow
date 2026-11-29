@@ -3012,8 +3012,8 @@ function perkPop() {
   const row = ([v, n], i) => { const k = STAGE[i];
     const L = [`체육관 크기 ${i + 1}단계`, SF_MAX[i] ? `트레이너 ${SF_MAX[i]}명 고용` : '트레이너 고용 잠김', i ? `훈련장 ${Math.min(6, i)}칸` : '훈련장 잠김'], R = [];
     if (GR_GOLD[i]) R.push(`<i class="coin"></i>${GR_GOLD[i].toLocaleString()}G`);
+    if (GR_ABP[i]) R.push(`<img class="pk-abp" alt="" src="${IMG}item/abilitypatch.png">특성패치 ${GR_ABP[i]}개`);   /* 경완 '명문 체육관도 특성패치 다음 알 오게' → 모든 등급 골드 → 특성패치 → 알 */
     if (GR_EGG[i]) R.push(`<span class="pk-le">${grEggI(i)}</span>${grEggN(i)} ${GR_EGG[i][1]}개`);
-    if (GR_ABP[i]) R.push(`<img class="pk-abp" alt="" src="${IMG}item/abilitypatch.png">특성패치 ${GR_ABP[i]}개`);
     if (i === GRADES.length - 1) R.push(`<span class="pk-le">${GA.eggIco?.(g.ty) || ''}</span>${GA.LT_ADJ?.[g.ty] || ''} 전설 알`);
     { const k = i === GRADES.length - 1 && legFitK(g.ty); if (k) { const own = fitHas(k); R.push(`<span class="pk-lf${own ? '' : ' sil'}"><img alt="" src="${lfImg(k)}"></span>${own ? esc(OUTFITS[k].n) : lfNm(g.ty)}`); } }   /* v27.54 경완: 전설 관장 의상, 받기 전엔 실루엣 */   /* v18.87 경완 '등급표에 승급 보상이랑 등급 혜택 나눠서': 처음 오를 때 한 번 받는 것 / 그 등급의 혜택 */
     const ul = (h, A) => A.length ? `<h6 class="pk-gh">${h}</h6><ul>${A.map(t => `<li>${t}</li>`).join('')}</ul>` : '';   // v18.17 경완: 등급 보상 골드·알   // 전설 = 알 지급 + 크기·트레이너·훈련장 (v13.01 경완)   // 훈련장은 등급마다 한 칸 (경완 2026-10-29)   // 도전자 수·꾸미기·의상은 등급 차등 없음 (경완 2026-10-28)
