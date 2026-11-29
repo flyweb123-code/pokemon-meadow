@@ -17,7 +17,7 @@
 
 export { FieldRoom } from './room.js';
 import { maskNick, maskRows } from './nick.js';
-import { pedCron } from './push.js';
+import { pedCron, attCron } from './push.js';
 
 const ABC = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const PART = 600_000;   // 저장 조각 크기 (글자). 한글이 섞여도 D1 한 칸 한도(2MB) 안 넘게
@@ -36,7 +36,7 @@ const acctId = v => { const s = typeof v === 'string' ? v.toLowerCase() : ''; re
 const cleanCode = s => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 
 export default {
-  async scheduled(ev, env, ctx) { ctx.waitUntil(pedCron(env)); },   // 걸음 알림 (wrangler.toml crons)
+  async scheduled(ev, env, ctx) { ctx.waitUntil(ev.cron === '0 12 * * *' ? attCron(env) : pedCron(env)); },   // 걸음 알림 12:30 KST · 출석 알림 21:00 KST (wrangler.toml crons)
   async fetch(req, env) {
     const cors = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'content-type', 'Access-Control-Allow-Methods': 'POST, OPTIONS' };
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors });
@@ -269,6 +269,11 @@ async function handle(env, b) {
       const k = 'seen:' + me, row = await db.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first();
       await db.prepare('INSERT INTO kv (k, v) VALUES (?1, ?2) ON CONFLICT(k) DO UPDATE SET v = ?2').bind(k, String(now)).run();
       return { now, prev: +row?.v || 0 };
+    }
+    case 'attSt': {   // v29.13 출석 알림 (경완 '하루 지나가기 전까지 출석체크 안했으면 푸시 알림'): {d: 마지막 출석 날 YYYY-MM-DD, n: 이번 달 출석 수, nx: 다음 보상 글, on}
+      const d = /^\d{4}-\d\d-\d\d$/.test(b.d || '') ? b.d : '', n = Math.max(0, Math.min(31, Math.floor(+b.n || 0))), nx = String(b.nx || '').replace(/[<>]/g, '').slice(0, 24), on = b.on === false ? 0 : 1;
+      await db.prepare('INSERT INTO kv (k, v) VALUES (?1, ?2) ON CONFLICT(k) DO UPDATE SET v = ?2').bind('att:' + me, JSON.stringify({ d, n, nx, on, at: now })).run();
+      return true;
     }
     case 'pedSt': {   // v28.07 걸음 알림: {st:'ok'|'off'|'zero', lw, on, eg:{n, ng:[5], nr:[g,km]|null}}
       const st = ['ok', 'off', 'zero'].includes(b.st) ? b.st : bad('잘못된 요청'), lw = Math.max(0, Math.min(now, Math.floor(+b.lw || 0))), on = b.on === false ? 0 : 1;
