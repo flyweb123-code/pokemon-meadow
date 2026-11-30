@@ -1,6 +1,916 @@
 {
  "days": [
   {
+   "at": 1796078821297,
+   "theme": "숲속 꼬마 스케이트장",
+   "note": "내일부터 12월이라 숲속에 꼬마 스케이트장을 열어 봤어요! 얼음 링크·정빙차·컬링 스톤처럼 미끄러지고 미는 놀이를 중심으로, 핫초코 수레와 장작 난로로 몸을 녹이는 쉼터도 만들었어요. 장작 난로는 밤에 둘레를 따뜻하게 밝혀요.",
+   "items": [
+    {
+     "id": "rink-ice-slab",
+     "n": "꽁꽁 언 얼음 링크",
+     "k": "꼬마 스케이트장",
+     "d": "하얀 눈 테두리 안에 반들반들 얼어붙은 작은 타원형 얼음판이에요. 스케이트 날이 지나간 자국이 반짝반짝 남아 있어요.",
+     "px": [
+      "........kkkkkkkkkkkkkkkk........",
+      ".....kkkWWWWWiiiiiiWWWWWkkk.....",
+      "...kkWWiiiiiiiiiiiiiiiiiiWWkk...",
+      "..kWWiiiiiiiiiIIIIiiiiiiiiiWWk..",
+      ".kWiiiiIIiIIiiiiiiiiiiiiiiijjWk.",
+      "kWWiiiiiiIiiiiiiiiiiiijjjjjjjWWk",
+      "kWWiiiiiiiiiiiiijjjjjjjjjjjjjWWk",
+      ".kwiiiiiiiijjjjjjjjIIIjjjjjjjwk.",
+      "..kwwijjjjjjIIjjjjjjjjIIJJJwwk..",
+      "...kkwwjjjjjjjjjjjjJJJJJJwwkk...",
+      ".....kkkwwwwwjJJJJJwwwwwkkk.....",
+      "........kkkkkkkkkkkkkkkk........"
+     ],
+     "pal": {
+      "I": "#f6fcff",
+      "J": "#6e9ec6",
+      "W": "#fbf7ee",
+      "i": "#d2eaf6",
+      "j": "#9fcde6",
+      "k": "#20202c",
+      "w": "#e2dcd6"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "얼음판 이 끝에서 저 끝까지 쭉 미끄러져 가요",
+       "x": {
+        "at": "in",
+        "m": "walk"
+       },
+       "l": [
+        "얼음 링크 이 끝에서 저 끝까지 쭉 미끄러졌다.",
+        "얼음 링크 위를 주르륵 미끄러지며 신나게 놀았다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "얼음판 위를 빙글빙글 돌며 스케이트를 타요",
+       "x": {
+        "at": "in",
+        "m": "circ"
+       },
+       "l": [
+        "얼음 링크 위를 빙글빙글 돌며 멋지게 스케이트를 탔다.",
+        "얼음 링크에서 우아하게 한 바퀴 돌고 인사했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "얼음판에 올라섰다가 균형을 잡으려고 뒤뚱뒤뚱해요",
+       "x": {
+        "at": "in",
+        "m": "wobble"
+       },
+       "l": [
+        "얼음 링크에 올라섰다가 뒤뚱뒤뚱 균형을 잡았다.",
+        "얼음 링크 위에서 미끄러질 뻔해 팔을 허우적거렸다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "얼음판 가까이 왔다가 녹을까 봐 살금살금 돌아가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "얼음 링크에 다가갔다가 녹을까 봐 살금살금 돌아갔다."
+       ]
+      }
+     ],
+     "fit": "풀밭 가운데 넓은 곳",
+     "glow": 0
+    },
+    {
+     "id": "rink-skate-rack",
+     "n": "스케이트 대여 선반",
+     "k": "꼬마 스케이트장",
+     "d": "하양·빨강·파랑 스케이트가 두 칸에 나란히 놓인 나무 선반이에요. 은빛 날이 반짝여요.",
+     "px": [
+      "..kkkkkkkkkkkkkkkkkk..",
+      ".kAAAAAAAAAAAAAAAAAAk.",
+      ".kaaaaaaaaaaaaaaaaaak.",
+      ".kAakWWwkkkkRrqkkkbBk.",
+      ".kAakWqqk..kRrqk.kbBk.",
+      ".kAakWwWkk.kRqrkkkbBk.",
+      ".kAakWWWWWkkRRRRRkbBk.",
+      ".kAakWWWWWkkrrrrrkbBk.",
+      ".kAannNnNnnnnNnNnnbBk.",
+      ".kAamMMMMMmmMMMMMmbBk.",
+      ".kAAAAAAAAAAAAAAAAAAk.",
+      ".kbbbbbbbbbbbbbbbbbbk.",
+      ".kAakkkkkkkkkkkkkkbBk.",
+      ".kAakjJJk..kWWwk.kbBk.",
+      ".kAakjJJk..kWqqk.kbBk.",
+      ".kAakjJJkk.kWwWkkkbBk.",
+      ".kAakjjjjjkkWWWWWkbBk.",
+      ".kAakJJJJJkkWWWWWkbBk.",
+      ".kAannNnNnnnnNnNnnbBk.",
+      ".kAamMMMMMmmMMMMMmbBk.",
+      ".kAAAAAAAAAAAAAAAAAAk.",
+      ".kbbbbbbbbbbbbbbbbbbk.",
+      ".kAakkkkkkkkkkkkkkbBk.",
+      "..kk..............kk.."
+     ],
+     "pal": {
+      "A": "#e0b078",
+      "B": "#663e28",
+      "J": "#6e9ec6",
+      "M": "#d4d8e2",
+      "N": "#464a5c",
+      "R": "#f0866e",
+      "W": "#fbf7ee",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "j": "#9fcde6",
+      "k": "#20202c",
+      "m": "#9a9eae",
+      "n": "#686c7e",
+      "q": "#a03c38",
+      "r": "#d0564a",
+      "w": "#e2dcd6"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "선반 칸에 쏙 들어가 스케이트 사이에 숨어요",
+       "x": {
+        "at": "in",
+        "m": "hide"
+       },
+       "l": [
+        "스케이트 대여 선반 칸에 쏙 숨어 스케이트인 척했다.",
+        "스케이트 대여 선반 사이에서 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "선반 앞에 서서 마음에 드는 스케이트를 골라요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "스케이트 대여 선반 앞에서 빨간 스케이트를 골랐다.",
+        "스케이트 대여 선반을 이리저리 보며 발에 맞는 걸 찾았다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "선반 꼭대기에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "스케이트 대여 선반 꼭대기에 날아와 앉았다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 옆",
+     "glow": 0
+    },
+    {
+     "id": "rink-cocoa-cart",
+     "n": "핫초코 수레",
+     "k": "꼬마 스케이트장",
+     "d": "빨강·하양 줄무늬 차양 아래 따끈한 핫초코 냄비와 머그잔을 올린 나무 수레예요. 앞에는 컵 그림 간판이 붙어 있어요.",
+     "px": [
+      "..........................",
+      "..........................",
+      "..........................",
+      "..........................",
+      "..........................",
+      ".kkkkkkkkkkkkkkkkkkkkkkkk.",
+      "krrWWWrrrWWWrrrWWWrrrWWWrk",
+      "krrWWWrrrWWWrrrWWWrrrWWWrk",
+      "krrWWWrrrWWWrrrWWWrrrWWWrk",
+      "krqqrqqrqqrqqrqqrqqrqqrqqk",
+      ".kkbkkkkkDdddddDkkkkkkbkk.",
+      "..kbkkkkMmmmmmmmmkkkkkbk..",
+      "..kbDDDnMnnnnnnnnnDDDkbk..",
+      "..krRRrkMnnnnnnnnkWWwwbk..",
+      ".kkbRRrkMnnnnnnnnkWWwkbkk.",
+      "kAAAAAAAAAAAAAAAAAAAAAAAAk",
+      "kaaaaaaaaaaaaaaaaaaaaaaaak",
+      ".kAaaaaabaaaaabaaaaabaaak.",
+      ".kAaaaaabwwwwwbaaaaabaaak.",
+      ".kAaaaaabWDdDWbaaaaabaaak.",
+      ".kAaamnnbWWWWWbaaamnnaaak.",
+      ".kbbnnnnnbbbbbbbbnnnnnbbk.",
+      "..kknnMNNkkkkkkkknnMNNkk..",
+      "...knnNNNk......knnNNNk...",
+      "....kNNNk........kNNNk....",
+      ".....kkk..........kkk....."
+     ],
+     "pal": {
+      "A": "#e0b078",
+      "D": "#5a3424",
+      "M": "#d4d8e2",
+      "N": "#464a5c",
+      "R": "#f0866e",
+      "W": "#fbf7ee",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "d": "#8a5638",
+      "k": "#20202c",
+      "m": "#9a9eae",
+      "n": "#686c7e",
+      "q": "#a03c38",
+      "r": "#d0564a",
+      "w": "#e2dcd6"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "수레 앞에 앉아 머그잔 핫초코를 호호 불며 마셔요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "핫초코 수레 앞에서 핫초코를 호호 불며 마셨다.",
+        "핫초코를 한 모금 마시고 입가에 초코 수염이 생겼다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "냄비 밑에 불을 살살 뿜어 핫초코를 데워요",
+       "x": {
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "핫초코 수레 냄비에 불을 살살 뿜어 따끈하게 데웠다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "냄비 옆에서 김을 피해 멀찍이 비켜 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "핫초코 수레의 뜨거운 김을 피해 멀찍이 비켜 갔다."
+       ]
+      },
+      {
+       "w": "큰 포켓몬",
+       "a": "수레에 등을 기대고 배부르게 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "핫초코 수레에 기대어 배부르게 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 옆, 길가",
+     "glow": 0
+    },
+    {
+     "id": "rink-curling-stone",
+     "n": "큰 컬링 스톤",
+     "k": "꼬마 스케이트장",
+     "d": "빨간 띠와 손잡이가 달린 둥근 화강암 컬링 스톤이에요. 얼음 위에서 밀면 스르르 미끄러져요.",
+     "px": [
+      "....................",
+      "....................",
+      "...........kkkkkk...",
+      "........kkkRRRRRrk..",
+      ".......kRRRrrrrrqk..",
+      ".....kkkrrrrkkkkk...",
+      "...kkMMMrnNrmmmkk...",
+      "..kMMMMmmnNmmmmmmk..",
+      ".kMmmmmmmmmmmmmmmmk.",
+      "kmmRrrRrrRrrRrrRrrnk",
+      "kmmmqqqqqqqqqqqqqnnk",
+      ".kmmmmmmnnnnnnnnnnk.",
+      "..kmmnnnnnnnnnnNNk..",
+      "...kknnnnnnNNNNkk...",
+      ".....kkkkkkkkkk....."
+     ],
+     "pal": {
+      "M": "#d4d8e2",
+      "N": "#464a5c",
+      "R": "#f0866e",
+      "k": "#20202c",
+      "m": "#9a9eae",
+      "n": "#686c7e",
+      "q": "#a03c38",
+      "r": "#d0564a"
+     },
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "스톤을 힘껏 밀어 스르르 미끄러뜨려요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "큰 컬링 스톤을 힘껏 밀어 스르르 미끄러뜨렸다.",
+        "큰 컬링 스톤을 밀고 \"쓸어!\" 하고 외쳤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "스톤 위에 올라가 앉아요",
+       "x": {
+        "at": "top"
+       },
+       "l": [
+        "큰 컬링 스톤 위에 올라가 앉아 주위를 둘러봤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "스톤을 툭 쳐 보고 무거워서 깜짝 놀라요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "큰 컬링 스톤을 툭 쳐 보고 너무 무거워서 깜짝 놀랐다."
+       ]
+      },
+      {
+       "w": "바위·땅 타입",
+       "a": "스톤 옆에 기대 친구처럼 꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "큰 컬링 스톤에 기대어 친구처럼 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 끝",
+     "glow": 0
+    },
+    {
+     "id": "rink-penguin-aid",
+     "n": "펭귄 스케이트 보조기",
+     "k": "꼬마 스케이트장",
+     "d": "처음 스케이트 타는 아이들이 잡고 미는 펭귄 모양 보조기예요. 머리 위 손잡이를 잡고 밀면 아래 썰매 날로 미끄러져요.",
+     "px": [
+      "....................",
+      "..kkkkkkkkkkkkkkkk..",
+      ".krrMMMMMMMMMMMMrrk.",
+      ".krrnmmmmmmmmmmnrrk.",
+      "..kknkkkkkkkkkknkk..",
+      "...knkkuuuuUUkknk...",
+      "...knkuuuuUUUUknk...",
+      "....kuuuuUUUUUUk....",
+      "....kuuuuUUUUUUk....",
+      "...kuuuukUUUkUUUk...",
+      "...kuuWWWyyywwUUk...",
+      "...kuuWRWWYwwRUZk...",
+      "..kuUuWWWWWwwwUZZk..",
+      "..kuUUWWWWWwwwZZZk..",
+      "..kuUUWWWWWwwwZZZk..",
+      "..kuUUWWWWWwwwZZZk..",
+      "..kuUUWWWWWwwwZZZk..",
+      "...kkUWWWWWwwwZkk...",
+      "....kUWWWWWwwwZk....",
+      ".....kWWWWWwwwk.....",
+      "..kkkkyyyWWyyykkkk..",
+      ".kmnnnnnnnnnnnnnnmk.",
+      "..kmMMMMMMMMMMMMmk..",
+      "...kkkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "M": "#d4d8e2",
+      "R": "#f0866e",
+      "U": "#3e5088",
+      "W": "#fbf7ee",
+      "Y": "#f8d070",
+      "Z": "#2c3866",
+      "k": "#20202c",
+      "m": "#9a9eae",
+      "n": "#686c7e",
+      "r": "#d0564a",
+      "u": "#5a72a8",
+      "w": "#e2dcd6",
+      "y": "#f0a040"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "손잡이를 잡고 밀며 끝에서 끝으로 미끄러져요",
+       "x": {
+        "m": "push walk"
+       },
+       "l": [
+        "펭귄 스케이트 보조기를 밀며 조심조심 미끄러졌다.",
+        "펭귄 스케이트 보조기를 꼭 잡고 한 발씩 나아갔다."
+       ]
+      },
+      {
+       "w": "물·얼음 타입",
+       "a": "펭귄 옆에 나란히 서서 똑같이 뒤뚱뒤뚱 걸어요",
+       "x": {
+        "at": "side",
+        "m": "wobble"
+       },
+       "l": [
+        "펭귄 스케이트 보조기 옆에서 똑같이 뒤뚱뒤뚱 걸었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "펭귄 머리 위 손잡이에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "펭귄 스케이트 보조기 손잡이에 날아와 앉았다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 위나 옆",
+     "glow": 0
+    },
+    {
+     "id": "rink-zamboni",
+     "n": "꼬마 정빙차",
+     "k": "꼬마 스케이트장",
+     "d": "파란 몸통에 빨간 운전석이 달린 작은 정빙차예요. 뒤쪽 날로 얼음을 반들반들 다듬고, 앞 통에는 긁어낸 눈이 소복해요.",
+     "px": [
+      "..............................",
+      "..............................",
+      "........kkk..kkkkk............",
+      ".......kmmmkkRRRRRk...........",
+      "......knnnnnkRrrrrk...........",
+      ".......kkNkkkRrrrrkkk.kkkk....",
+      "........kNk.kRrrrrqqqkWWWWk...",
+      "..kkkkkkkNkkkRrrrrqqqWWWWWWk..",
+      ".kuuuuuuuuuuuuuuuuuuuuuuuuuuk.",
+      ".kuUmmmmUUUUUUUUUUUUIIIIIjUZk.",
+      ".kuUnnnnUUUUUUUUUUUUiiiiijUZk.",
+      ".kuUnnnnUUUUUUUUUUUUiiiiijUZk.",
+      ".kWWWWWWWWWWWWWWWWWWWWWWWWWWk.",
+      ".kwwwwwwwwwwwwwwwwwwwwwwwwwwk.",
+      "kkuUUUUUUUUUUUUUUUUUUUUUUUUZk.",
+      "MmmUUnNNNUUUUUUUUUUUnNNNUUUZk.",
+      "MmmZnNNNNNZZZZZZZZZnNNNNNZZZk.",
+      "MmmkNNmNNNkkkkkkkkkNNmNNNkkk..",
+      "kkkkNNNMNNk.......kNNNMNNk....",
+      "...kNNNNNNk.......kNNNNNNk....",
+      "....kNNNNk.........kNNNNk.....",
+      ".....kkkk...........kkkk......"
+     ],
+     "pal": {
+      "I": "#f6fcff",
+      "M": "#d4d8e2",
+      "N": "#464a5c",
+      "R": "#f0866e",
+      "U": "#4f7ec4",
+      "W": "#fbf7ee",
+      "Z": "#36589a",
+      "i": "#d2eaf6",
+      "j": "#9fcde6",
+      "k": "#20202c",
+      "m": "#9a9eae",
+      "n": "#686c7e",
+      "q": "#a03c38",
+      "r": "#d0564a",
+      "u": "#7aa8e0",
+      "w": "#e2dcd6"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "운전석에 올라타 핸들을 돌려요",
+       "x": {
+        "at": "top",
+        "m": "ride"
+       },
+       "l": [
+        "꼬마 정빙차 운전석에 올라타 핸들을 빙빙 돌렸다.",
+        "꼬마 정빙차 운전석에 앉아 \"부릉부릉\" 소리를 냈다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "정빙차를 뒤에서 힘껏 밀어 줘요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "꼬마 정빙차를 뒤에서 힘껏 밀어 줬다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "눈 통에 얼음 숨결을 불어 눈을 채워요",
+       "x": {
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "꼬마 정빙차 눈 통에 얼음 숨결을 불어 눈을 가득 채웠다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "바퀴 옆에 쪼그려 앉아 구경해요",
+       "x": {
+        "at": "side"
+       },
+       "l": [
+        "꼬마 정빙차 바퀴를 쪼그려 앉아 신기하게 구경했다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 옆",
+     "glow": 0
+    },
+    {
+     "id": "rink-ice-swan",
+     "n": "얼음 백조 조각",
+     "k": "꼬마 스케이트장",
+     "d": "하얀 눈 받침 위에 투명한 얼음으로 깎은 백조 조각이에요. 긴 목을 구부리고 날개를 살짝 세웠어요.",
+     "px": [
+      "..............kk......",
+      ".............kiik.....",
+      "............kiIIikkk..",
+      "............kiiiNkFFk.",
+      "............kiiiijfk..",
+      ".............kkIijk...",
+      "..............kIijk...",
+      ".............kIijk....",
+      "..kkk.kk.kkkkIijk.....",
+      ".kIIikiIkIIIIijk......",
+      "..kiiIIIIIIIiiiikk....",
+      "..kiiiIIIiiiiiiiiik...",
+      "..kiiiiiiiiiiiiiiijk..",
+      "..kiiijiiiiiiiijjjjk..",
+      "..kiiiijjjiiijjjjjjk..",
+      "..kiiiiiijjjjijjjjJk..",
+      "...kijjjjjjjjjjJJJk...",
+      "...kkkjjjjjJJJJJkkkk..",
+      "..kWWWWWWWWWWWWWWWWWk.",
+      "..kwkWWWWWWWWWWWWWkvk.",
+      "...kkWWWWWWWWWWWWvkk..",
+      "....kwwwwwwwwwwwwvk...",
+      "....kwwwwwwwwwwwwvk...",
+      "....kwwwwwwwwwwwwvk...",
+      "....kwvvvvvvvvvvvvk...",
+      ".....kkkkkkkkkkkkk...."
+     ],
+     "pal": {
+      "F": "#9fcde6",
+      "I": "#f6fcff",
+      "J": "#6e9ec6",
+      "N": "#3e5a88",
+      "W": "#fbf7ee",
+      "f": "#6e9ec6",
+      "i": "#d2eaf6",
+      "j": "#9fcde6",
+      "k": "#20202c",
+      "v": "#bcb4b0",
+      "w": "#e2dcd6"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "조각 앞에 서서 반짝이는 얼음을 넋 놓고 구경해요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "얼음 백조 조각 앞에서 반짝이는 얼음을 넋 놓고 구경했다.",
+        "얼음 백조 조각을 보고 똑같은 자세를 따라 했다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "얼음 숨결을 불어 조각을 반짝반짝 다듬어요",
+       "x": {
+        "m": "skill",
+        "an": "Attack",
+        "fx": "glow"
+       },
+       "l": [
+        "얼음 백조 조각에 얼음 숨결을 불어 반짝반짝 다듬었다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "조각에 다가갔다가 녹을까 봐 얼른 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "얼음 백조 조각에 다가갔다가 녹을까 봐 얼른 물러났다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "백조 둘레를 날갯짓하며 빙빙 날아요",
+       "x": {
+        "m": "circ flap"
+       },
+       "l": [
+        "얼음 백조 조각 둘레를 날갯짓하며 빙빙 날았다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 입구",
+     "glow": 0
+    },
+    {
+     "id": "rink-scarf-post",
+     "n": "털모자 목도리 걸이",
+     "k": "꼬마 스케이트장",
+     "d": "나무 기둥 위에 털모자를 씌우고, 양팔 걸이에 노랑 줄무늬 목도리·분홍 귀마개·빨간 벙어리장갑을 걸어 두었어요.",
+     "px": [
+      ".......kWk........",
+      "......kWWWkk......",
+      ".....kRRRRRRk.....",
+      ".....krrRrRrk.....",
+      "...kkWWWWWWWWkk...",
+      "..kaaaaaaaaaaaak..",
+      "..kbbbbbbbbbbbbk..",
+      "..knkkkkAbkkkknkk.",
+      ".kyuuk.kAbkknnnnnk",
+      ".kYYYk.kAbkpkknkPn",
+      ".kyuuk.kAbPPPkkPPP",
+      ".kyuuk.kAbPPokkPPo",
+      ".kYYYk.kAbPookkPoo",
+      ".kyuuk.kAbkok..kok",
+      ".kyuuk.kAbkk..k.k.",
+      ".kYYYk.kAbk.kknk..",
+      ".kyuuk.kAbkkRrrrk.",
+      ".kyuuk.kAbkkRrrrrk",
+      ".kYYYk.kAbkkRrrrqk",
+      ".kyuuk.kAbkkRrrrk.",
+      ".kyuuk.kAbkkWWWWk.",
+      "kYYYYYkkAbk.kkkk..",
+      "kykykykkAbk.......",
+      ".k.k.k.kAbk.......",
+      "......kkAbkk......",
+      ".....kbbbbbbk.....",
+      "......kBBBBk......",
+      ".......kkkk......."
+     ],
+     "pal": {
+      "A": "#e0b078",
+      "B": "#663e28",
+      "P": "#f09ab8",
+      "R": "#f0866e",
+      "W": "#fbf7ee",
+      "Y": "#e8a040",
+      "a": "#b88250",
+      "b": "#8e5e38",
+      "k": "#20202c",
+      "n": "#686c7e",
+      "o": "#c86a90",
+      "p": "#fbd0e0",
+      "q": "#a03c38",
+      "r": "#d0564a",
+      "u": "#5f8fd0",
+      "y": "#f8d070"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "늘어진 목도리 뒤에 숨어 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "털모자 목도리 걸이의 목도리 뒤에 숨어 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "기둥 꼭대기 털모자 위에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "털모자 목도리 걸이 꼭대기 털모자 위에 날아와 앉았다.",
+        "털모자 위에 앉아 방울을 콕콕 쪼았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "기둥에 기대 목도리를 두른 듯 따뜻하게 쉬어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "털모자 목도리 걸이에 기대어 포근하게 쉬었다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 입구, 핫초코 수레 옆",
+     "glow": 0
+    },
+    {
+     "id": "rink-snow-cannon",
+     "n": "인공 눈 대포",
+     "k": "꼬마 스케이트장",
+     "d": "둥근 바람개비 통과 긴 대포 관이 달린 눈 만드는 기계예요. 빨간 조작함 스위치를 켜면 관 끝에서 눈이 뿜어져 나와요.",
+     "px": [
+      ".....................kWWWk",
+      ".....................kWWwW",
+      "......kkkk..........kWWWWW",
+      "....kkMMMmkk........kRwWWk",
+      "...kMMMmmmmmk.....kkMRrkk.",
+      "..kMMmmNNmmmmk..kkMMmRrk..",
+      "..kMmNNNNNNmmkkkMMmmnkk...",
+      ".kmmmNmNNNmmnnMMmmnnk.....",
+      ".kmmNNNmNmNNMMmmnnkk......",
+      ".kmmNNNNMNNNmmnnkk........",
+      ".kmmmNNmNmNnnnkk..........",
+      "..kmmNmNNNmnnk............",
+      "..kmmnnNNnnNNk............",
+      "...knnnnnNNNk.............",
+      "....kknnNNkk.kkkkkkk......",
+      ".....kmmmmmkkRRRRRRqk.....",
+      ".....knNnNnkkrrYrWrqk.....",
+      ".....kNknkNkkrrrrrrqk.....",
+      "..kkkNkknkkNkrrrrrrqk.....",
+      ".kNNNk.knk.kNNkkkkkk......",
+      "kNNNNk.knkkNNNNk..........",
+      ".kNNk...k..kNNk..........."
+     ],
+     "pal": {
+      "M": "#d4d8e2",
+      "N": "#464a5c",
+      "R": "#f0866e",
+      "W": "#fbf7ee",
+      "Y": "#f8d070",
+      "k": "#20202c",
+      "m": "#9a9eae",
+      "n": "#686c7e",
+      "q": "#a03c38",
+      "r": "#d0564a",
+      "w": "#e2dcd6"
+     },
+     "acts": [
+      {
+       "w": "얼음 타입",
+       "a": "대포 관에 얼음 숨결을 불어 넣어 눈을 펑펑 뿜어요",
+       "x": {
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "인공 눈 대포에 얼음 숨결을 불어 넣어 눈을 펑펑 뿜었다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "조작함에 전기를 찌릿 넣어 대포를 켜요",
+       "x": {
+        "at": "side",
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "인공 눈 대포 조작함에 전기를 찌릿 넣어 기계를 켰다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "대포 앞에 서서 쏟아지는 눈을 맞으며 깡충깡충 뛰어요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "인공 눈 대포 앞에서 쏟아지는 눈을 맞으며 깡충깡충 뛰었다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "바람개비 통에 날갯짓해 날개를 돌려요",
+       "x": {
+        "m": "flap"
+       },
+       "l": [
+        "인공 눈 대포 바람개비 통에 날갯짓해 날개를 돌렸다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 가장자리",
+     "glow": 0
+    },
+    {
+     "id": "rink-iron-stove",
+     "n": "무쇠 장작 난로",
+     "k": "꼬마 스케이트장",
+     "d": "동그란 배에 작은 불 문이 달린 무쇠 난로예요. 위에는 빨간 주전자가, 뒤로는 굴뚝 관이 높이 솟아 있어요.",
+     "px": [
+      "...........kkkkk....",
+      "..........kmmmmmk...",
+      "..........knnnnnk...",
+      "...........kmnnk....",
+      "...........kmnnk....",
+      ".....kkkk.kkmnnk....",
+      "....kNNNNkrkmnnk....",
+      "...kRrrrrrkkmnnk....",
+      "...krrrqqk.kmnnk....",
+      "...kkqqqkkkkmnnkk...",
+      "..kmmmmmmmmmmmmmmk..",
+      "..knnnnmmmnnnnnnnk..",
+      "...kkmmmnnnnnnnkkk..",
+      "..kNNNNNNNNNNNNNNNk.",
+      "..kmmnnnnnnnnnnnnk..",
+      "..knnnnNNNNNNNnNNk..",
+      "..knnnnNrFYFrNNNNk..",
+      "..knnnnNFYfYFNMNNk..",
+      "..knnnnNFfffFNNNNk..",
+      "..knnnnNrrrrrNNNNk..",
+      "...knnNNNNNNNNNNk...",
+      "....kNNNNNNNNNNk....",
+      ".....kkNNNNNNkkk....",
+      "....kNNnnnnnnnNNk...",
+      "....kNNkkkkkkkNNk...",
+      "....kNNk.....kNNk...",
+      "...knnnnk...knnnnk..",
+      "....kkkk.....kkkk..."
+     ],
+     "pal": {
+      "F": "#f08a30",
+      "M": "#d4d8e2",
+      "N": "#464a5c",
+      "R": "#f0866e",
+      "Y": "#fff0a0",
+      "f": "#f8c050",
+      "k": "#20202c",
+      "m": "#9a9eae",
+      "n": "#686c7e",
+      "q": "#a03c38",
+      "r": "#d0564a"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "난로 앞에 앉아 손을 녹이며 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "front",
+        "an": "Sleep"
+       },
+       "l": [
+        "무쇠 장작 난로 앞에 앉아 꽁꽁 언 몸을 녹였다.",
+        "무쇠 장작 난로 앞에서 따뜻해서 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "불 문에 불을 뿜어 장작을 활활 지펴요",
+       "x": {
+        "m": "skill",
+        "an": "Attack",
+        "fx": "glow"
+       },
+       "l": [
+        "무쇠 장작 난로에 불을 뿜어 장작을 활활 지폈다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "난로 열기에 놀라 다가왔다가 비켜 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "무쇠 장작 난로 열기에 놀라 슬금슬금 비켜 갔다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "굴뚝 관 위에 날아와 앉아 몸을 데워요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "무쇠 장작 난로 굴뚝 위에 앉아 몸을 데웠다."
+       ]
+      }
+     ],
+     "fit": "얼음 링크 옆 쉼터",
+     "glow": 1
+    }
+   ]
+  },
+  {
    "at": 1795992438632,
    "theme": "숲속 꼬마 포장마차 거리",
    "note": "오늘은 숲속에 밤 포장마차 거리를 차려 봤어요! 라멘 포장마차를 중심으로 어묵·타코야키·꼬치·빙수·경단 노점을 모았고, 꼬치 숯불 화로는 밤에 둘레를 따뜻하게 밝혀요. 먹는 동작이 많아서 어떤 포켓몬이든 한 군데는 놀 수 있게 골랐어요.",
