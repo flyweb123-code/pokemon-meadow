@@ -33,6 +33,7 @@ for (const s of sv) {
     const P = d1(`SELECT i, data FROM save_part WHERE acct = '${String(s.acct).replace(/'/g, "''")}' AND code = '${String(s.code).replace(/'/g, "''")}' ORDER BY i`);
     let S = JSON.parse(P.map(p => p.data).join(''));
     if (typeof S === 'string') S = JSON.parse(S);
+    const g = S.gym;   /* 11-30 고침: g 가 없어서 모든 저장이 'g is not defined' 로 도감·골드·체육관 없이 나왔음 */
     Object.assign(u, {
       since: S.since || 0, seenAt: S.seenAt || 0, useH: (S.useH || []).reduce((a, b) => a + (+b || 0), 0), useHD: S.useHD || 0,
       dex: N(S.unlocked), box: N(S.box), eggs: N(S.eggs), bag: N(S.bag), km: Math.round(S.totalKm || 0), walkKm: Math.round(S.walkKm || 0), gold: S.gold | 0,
