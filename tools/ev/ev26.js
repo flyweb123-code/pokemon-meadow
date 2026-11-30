@@ -275,7 +275,7 @@ const XM_SC = {
 const XG_BOX = '/*@BOX@*/';
 const XG_GIFT = { 24: { fc: '#ff6a78', n: '크리스마스 트리', j: '를', s: '전구가 반짝이는 크리스마스 트리예요. 가방 필드 소품에 넣어 두었어요. 맵 편집에서 놓아 보세요!' }, 25: { fc: '#5ab4ff', n: '서늘한 레어 알', j: '을', s: '얼음 타입 포켓몬이 들어 있는 레어 알이에요. 알 가방에 넣어 두었어요.' } };
 function dlbDay() { const k = evKst(); return evActive('dlb').length && k.slice(5, 7) === '12' ? +k.slice(8, 10) : 0; }
-function dlbFieldOk() { const b = document.body.classList; return !fieldCovered() && !inGym() && !tutOn && !b.contains('inTitle') && !b.contains('visiting') && !b.contains('mapEdit') && !document.hidden && !document.querySelector('.noti:not([hidden]):not(#frMax),.ev26w,.xgo,.sheet:not([hidden]):not(.off)'); }
+function dlbFieldOk() { const b = document.body.classList; return !VISIT && !fieldCovered() && !inGym() && !tutOn && !b.contains('inTitle') && !b.contains('visiting') && !b.contains('mapEdit') && !document.hidden && !document.querySelector('.noti:not([hidden]):not(#frMax),.ev26w,.xgo,.sheet:not([hidden]):not(.off)'); }
 function dlbSpot() { const m0 = S.mons.find(o => T(o).mv === 'walk') || S.mons[0], d = { x: 0, y: 0, w: 36, h: 36, lift: 0 };
   for (let i = 0; i < 40; i++) { const p = { x: rnd(XL + 80, XR - 80), y: rnd(MIN_Y + 60, MAX_Y - 50) }; if (pondVal(p.x, p.y) < 1.25 || behindTree(p.x, p.y) || scBehind(p.x, p.y) || inHud(d, p.x, p.y)) continue; if (HB && m0 && !hbOk(m0, p.x, p.y)) continue; return p; }
   return m0 ? freeSpot(m0, { x: (XL + XR) / 2, y: (MIN_Y + MAX_Y) / 2 }, d) : { x: (XL + XR) / 2, y: (MIN_Y + MAX_Y) / 2 }; }
