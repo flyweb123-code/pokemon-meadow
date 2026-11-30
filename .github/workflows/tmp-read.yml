@@ -1,35 +1,21 @@
-# 임시(2): 지역 이벤트 루틴 — 사람마다 최근·많이 주운 알 지역을 암호화해서만 꺼냄 (공개 저장소라 기록엔 크기만). 끝나면 지움
+# 임시(3): 지역 이벤트 루틴 — 새 행사장 좌표 찾기·지도 그리기. 끝나면 지움
 name: tmp read
 on:
   push:
     branches: [claude/project-thread-ac70r0]
     paths: ['.github/workflows/tmp-read.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   r:
     runs-on: ubuntu-latest
-    env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: '20' }
-      - run: npm ci
-        working-directory: server
-      - working-directory: server
-        run: |
-          id=$(npx wrangler d1 list --json | jq -r '.[] | select(.name=="pokegrow") | .uuid')
-          sed -i "s/^database_id = .*/database_id = \"$id\"/" wrangler.toml
-          now=$(date +%s%3N); since=$((now - 21*86400000))
-          npx wrangler d1 execute pokegrow --remote --json --command "SELECT code, t, d FROM bal WHERE kind = 'egg' AND t >= $since ORDER BY t" | jq -c '.[0].results' > /tmp/raw.json
-          jq -c 'map(.d |= (if type=="string" then (fromjson? // {}) else (. // {}) end)) | group_by(.code) | map({n: length, last: (sort_by(.t) | .[-3:] | map((.d.u // .d.c // "-"))), top: (map(.d.u // .d.c // "-") | group_by(.) | map([.[0], length]) | sort_by(-.[1]) | .[:3])}) | sort_by(-.n)' /tmp/raw.json > /tmp/save.txt
-          echo "size $(wc -c < /tmp/save.txt)"
-          echo "LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQm9qQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FZOEFNSUlCaWdLQ0FZRUF3eUhKNTlTSGhrUnhNVW4xUm1pVwpsZVcxazl5MzFTUWFZdk5vdGpBa0JIaGZWSGl1aDN1aGk0VU04M2NSdWtkNXVMMmdHS0RhZ2hrY2RkUFZSVFpaCnBGaXBhZlczL0NlaWE5UGlxeldxZTJYUmQzbjdkM2hPVExxaERiMGwwclBaTkltNmZpaFUxNmVoV1A1emErRE8KcFFHdlFPZWFYY2dQUGcyN3lDQ3lyc2pIdU1lTnB6OUVuT0FvOG5kbVB3K0gxS2xjTS90V2U4OUtYUDVCQmtaOAp0UUhyYmswZUtiVjVka2NKbjhSVHQ4M1Vtbnk3dXd3emZQQmpoSjk2UzVwS2pnaXhRS0VpOEh0UEs4bVdNRm90Ck43Y3BPbThiajFyWkxTYSsyQnNNdmVSRy92RXRQNkNDT1Q0Vk12cWo0OTJZZHhqV2lNWEZFRW1UTDBtWUJWNXUKM2Erak5CV0hjTkRZaFZrS2s2aGhpTkZHdi9Qd2E3dHAwNTVEbWp5WUQxYSt3K2Vpa3VpMUg2YmRBRE40V2V6cwpqOEZGRUVEM2NTWkVoZll1UkRMRnRkbmt1dU5Ba1hqcG1MYjZRSFRBZzNOMFpzeDY5U3ptblphdFJJbGNtbTQ4Ck1hM2owMUV6MUZ0UjlFK1I3S3M0Q2U4TGxSSnVZdXVtVTV2NlQvejgrdFF0QWdNQkFBRT0KLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg==" | base64 -d > /tmp/pub.pem
-          head -c 32 /dev/urandom | xxd -p -c 64 > /tmp/k.txt
-          mkdir -p /tmp/out
-          gzip -c /tmp/save.txt | openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/k.txt -out /tmp/out/save.enc
-          openssl pkeyutl -encrypt -pubin -inkey /tmp/pub.pem -in /tmp/k.txt -out /tmp/out/k.enc
-          rm /tmp/k.txt /tmp/save.txt
-          echo KEY; base64 -w 0 /tmp/out/k.enc; echo; echo DATA; base64 -w 0 /tmp/out/save.enc | fold -w 4000; echo; echo END
+      - run: |
+          pip install pillow
+          for q in '신세계백화점 강남점' '용산아트홀' '용산구청'; do python3 tools/ev-map.py --geo "$q" || true; sleep 2; done
+          python3 tools/ev-map.py || true
+          git add config/ev-map || true
+          if git diff --cached --quiet; then echo '새 지도 없음'; exit 0; fi
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '이벤트 지도 그림 (자동)' && git push
