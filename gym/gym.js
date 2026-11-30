@@ -943,7 +943,7 @@ const repLose = () => -1;
 const trV = s => (s.tv ?? ((Math.imul((s.id | 0) ^ 0x5bd1e995, 2654435761) >>> 7) % 101)) / 100, trX = s => Math.round((1.3 + .4 * trV(s)) * 20) / 20;
 const sfRep = (s, r) => { const g = st(); g.sfR = (g.sfR || 0) + r * .5 * (s.trait === 'star' ? trX(s) : 1); const n = Math.floor(g.sfR + 1e-9); g.sfR -= n; return n; };
 // 도전자 레벨: 난이도 f(0~1)가 초반엔 천천히, 뒤로 갈수록 가파르게 오른다 (bdPh). 보통 = 내 평균 -1 → +8, 쉬움 = -7 → +1
-const CH_HF = 6, chalLv = (avg, diff, f) => Math.max(3, avg + (diff ? -1 + Math.round(f * CH_HF) : -7 + Math.round(f * 8)));   /* v25.97 보통 도전자 평판 덧셈 9 → 6 (명문 +4.5 → +2쯤, 전설 입구도 같이 낮아짐) */
+const CH_HF = 8, chalLv = (avg, diff, f) => Math.max(3, avg + (diff ? -1 + Math.round(f * CH_HF) : -7 + Math.round(f * 8)));   /* v29.19 보통 도전자 평판 덧셈 6 → 8 (경완 카드 '레벨 덧셈 6→8 (추천)' — 인기·명문 보통 도전자 승률이 목표 띠 위, 봇 시뮬 명문 센 라인업 68→57%). 앞 v25.97 9 → 6 */
 const rewOf = c => { const R = REW(c.diff); return c.boss ? { ...R, g: R.g * (1 + c.boss), r: R.r * 2 } : pairOf(c) && !c.named ? { ...R, g: R.g * 2, r: R.r * 2 } : R; };
 const DIFF_KO = ['쉬움', '보통', '어려움'];
 // 체육관 등급 배지 (경완 2026-10-29 '배지 개념을 체육관 등급이랑 통합'): 다음 등급 문턱 바로 앞에서 '승급 심사' 보스를 이겨야 올라간다.
