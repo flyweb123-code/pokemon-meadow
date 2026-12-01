@@ -1,6 +1,798 @@
 {
  "days": [
   {
+   "at": 1796165207939,
+   "theme": "숲속 꼬마 김장 마당",
+   "note": "오늘은 12월 첫날이라 숲속에 김장 마당을 차려 봤어요! 빨간 고무대야·배추 더미·소금 가마니로 김장하는 날의 북적임을, 메주 덕·마늘 고추 기둥·멍석으로 겨울 볕에 말리는 풍경을 담았어요. 절구·맷돌은 격투 타입이 힘자랑하기 좋아요.",
+   "items": [
+    {
+     "id": "kim-rubber-tub",
+     "n": "김장 고무대야",
+     "k": "꼬마 김장 마당",
+     "d": "빨간 고무대야 가득 소금에 절인 배추가 반으로 갈라져 노란 속을 보여요. 김장날 마당 한가운데 꼭 있는 그 대야예요.",
+     "px": [
+      "...........kkkkkk...........",
+      "....kkkkkkkdgGGddkkkkkkk....",
+      ".kkkdggGGGdggGGGdggGGGddkkk.",
+      "kRddYYYWWYYYYWWYYYYWWYYdddRk",
+      "kRRddYYYYYdYYYYYdYYYYYdddRRk",
+      "krrRRRRRddddddddddddRRRRRrrk",
+      "kqqQQQQQRRRRRRRRRRRRQQQQQqqk",
+      ".kRRrrrrrrrrrrrrqqqqqqqQQQk.",
+      "..kRRrrrrrRrrrrrRqqqqqRQQk..",
+      "..kRRrrrrrrrrrrrqqqqqqQQRk..",
+      "..kRRrrrrrrrrrrrqqqqqqQQQk..",
+      "..kRRrrrrrrrrrrrqqqqqqQQQk..",
+      "...kRRrrrrrrrrrrqqqqqqQQk...",
+      "...kRRrrrrrrrrrrqqqqqqQQk...",
+      "...kkkkkkkkkkkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "R": "#e8826a",
+      "r": "#c9503f",
+      "q": "#9c3a30",
+      "Q": "#702a26",
+      "d": "#5e2a26",
+      "Y": "#f4dc86",
+      "W": "#fbf3d8",
+      "g": "#9cc26a",
+      "G": "#6e9a4a",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "대야 소금물에 쏙 들어가 배추 사이로 고개만 내밀어요",
+       "x": {
+        "at": "in",
+        "m": "hide"
+       },
+       "l": [
+        "김장 고무대야에 쏙 들어가 배추 사이로 고개만 내밀었다.",
+        "김장 고무대야 소금물에 몸을 담그고 짭짤하다며 혀를 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "대야 앞에 서서 절인 배추를 뒤적뒤적 뒤집어요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "김장 고무대야 앞에서 절인 배추를 영차영차 뒤집었다.",
+        "김장 고무대야의 배추를 뒤적이며 잘 절었는지 살폈다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "대야 가장자리에서 빼꼼 고개를 내밀어 안을 들여다봐요",
+       "x": {
+        "at": "side",
+        "m": "peek"
+       },
+       "l": [
+        "김장 고무대야 가장자리에 매달려 빼꼼 안을 들여다봤다."
+       ]
+      }
+     ],
+     "fit": "평상·장독대 옆 넓은 마당",
+     "glow": 0
+    },
+    {
+     "id": "kim-cabbage-pile",
+     "n": "배추 더미",
+     "k": "꼬마 김장 마당",
+     "d": "통통한 김장 배추를 여섯 포기 피라미드로 쌓아 두었어요. 겉잎은 짙은 초록, 밑동은 하얗고 아삭해 보여요.",
+     "px": [
+      "...........kkkkk...........",
+      "..........kgLggGk..........",
+      ".........kLLLDgGGk.........",
+      ".........kggvggGGk.........",
+      ".........kggwggGGk.........",
+      "......kkkWWWWWwWWWkkk......",
+      ".....kLgggWWWWWWWggGGk.....",
+      ".....kLLgDgWWWWWLDgGGk.....",
+      ".....kggvggGGggggvgGGk.....",
+      ".....kggwggGGgggwggGGk.....",
+      "..kkkWWWWWwWWgWWWWwWWWkkk..",
+      ".kLLggWWWWWWWgWWWWWWWgggGk.",
+      ".kLggggWWWWgLggGWWWWggggGk.",
+      "kLLLvDgGGLLLLvgGGLLLLvDgGGk",
+      "kggggggGGggggggGGgggggggGGk",
+      ".kWWwWWWWkggwggGGkWWWwWWWk.",
+      ".kWWWWwWk.kWWWwWk.kWWWWwWk.",
+      "..kkkkkk...kkkkk...kkkkkk.."
+     ],
+     "pal": {
+      "L": "#b6d67a",
+      "g": "#86b452",
+      "G": "#5e8a3c",
+      "D": "#44683a",
+      "W": "#f4f0d2",
+      "w": "#d8d2a8",
+      "v": "#d6e8a0",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "풀 타입",
+       "a": "배추 더미 꼭대기에 올라가 배추인 척 가만히 앉아 있어요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "배추 더미 꼭대기에 올라가 배추인 척 꼼짝 않고 앉아 있었다.",
+        "배추 더미 위에서 잎사귀를 흔들며 배추 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "배추 더미 앞에서 겉잎 하나를 떼어 아삭아삭 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "배추 더미에서 겉잎을 하나 떼어 아삭아삭 먹었다.",
+        "배추 더미 앞에서 배춧잎을 오물오물 씹었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "배추 더미 뒤로 숨었다가 빼꼼 고개를 내밀어요",
+       "x": {
+        "at": "side",
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "배추 더미 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "fit": "김장 고무대야 옆",
+     "glow": 0
+    },
+    {
+     "id": "kim-straw-jar",
+     "n": "짚고깔 김칫독",
+     "k": "꼬마 김장 마당",
+     "d": "김칫독 위에 짚으로 엮은 고깔 모자를 씌워 눈비를 막았어요. 짚 줄을 두 번 둘러 묶은 꼭지가 귀여워요.",
+     "px": [
+      "...........kk...........",
+      "..........kuuk..........",
+      "..........kssk..........",
+      ".........ksssTk.........",
+      "........kSsstttk........",
+      ".......kSSststtTk.......",
+      ".......kuuuuuuTuk.......",
+      "......kSStsssttttk......",
+      ".....kSSSssststtTTk.....",
+      ".....kSSssstsstTttk.....",
+      "....kSSSsstsssTtttTk....",
+      "...kuuuuuuuuuuuuuTuTk...",
+      "..kSSSSstssstsstTttTTk..",
+      "..kSSSStssstsssTtttTTk..",
+      ".kSSSStssstsssttttTtTTk.",
+      "kuuuuuuuuuuuuuuuuuuuuuuk",
+      "kkkkkTTTTTTTTTTTTTTkkkkk",
+      ".....kOOOOOoooooook.....",
+      "....kOOOOOoooooooook....",
+      "...kOOOQooooooooooopk...",
+      "...kOOOQooooooooopppk...",
+      "...kooOoooooooopppppk...",
+      "...kooOoooooopppppppk...",
+      "...kooOooooopppppppPk...",
+      "...kooOooopppppppPPPk...",
+      "....koOopppppppPPPPk....",
+      ".....kpppppppPPPPPk.....",
+      "......kpppppPPPPPk......",
+      ".....kooooooooppppkk....",
+      ".....kkkkkkkkkkkkkkk...."
+     ],
+     "pal": {
+      "O": "#b2724a",
+      "o": "#8a5236",
+      "p": "#6a3c2a",
+      "P": "#4c2c22",
+      "Q": "#d89a70",
+      "S": "#f0d890",
+      "s": "#d8b866",
+      "t": "#b8944a",
+      "T": "#8c6c38",
+      "u": "#6c5030",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "짚고깔 꼭지에 날아와 앉아 마당을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "짚고깔 김칫독 꼭지에 날아와 앉아 마당을 내려다봤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "김칫독에 등을 기대고 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "짚고깔 김칫독에 등을 기대고 꾸벅꾸벅 졸았다.",
+        "짚고깔 김칫독 그늘에 기대어 새근새근 잠들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "김칫독 뒤에 숨었다가 고깔 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "짚고깔 김칫독 뒤에 숨었다가 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "fit": "장독대 옆, 담 밑",
+     "glow": 0
+    },
+    {
+     "id": "kim-meju-rack",
+     "n": "메주 매단 덕",
+     "k": "꼬마 김장 마당",
+     "d": "나무 덕에 네모난 메주 세 덩이를 짚 끈으로 묶어 매달아 말리고 있어요. 구수한 냄새가 솔솔 나요.",
+     "px": [
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kAAAAAAAAAAAAAAAAAAAAAAAAAAk",
+      "kaaaabaaaabaaaabaaaabaaaabak",
+      "kkbbbkkkkkkkkkkkkkkkkkkbbbkk",
+      "..kak.kuk....kuk....kukkak..",
+      "..kakkkukkk..kuk..kkkukkak..",
+      "..kakNMsMmk..kuk..kNMsMmak..",
+      "..kakNMsMmkkkkukkkkNMsMmak..",
+      "..kakNMMMmkkNMsMmkkNMMMmak..",
+      "..kakssssskkNMsMmkksssssak..",
+      "..kakNMMMmkkNMMMmkkNMMMmak..",
+      "..kakNnMMmkkssssskkNnMMmak..",
+      "..kakNMMnmkkNMMMmkkNMMnmak..",
+      "..kakNmmmmkkNnMMmkkNmmmmak..",
+      "..kakkkkkkkkNMMnmkkkkkkkak..",
+      "..kak......kNmmmmk.....kak..",
+      "..kak......kkkkkkk.....kak..",
+      "..kak..................kak..",
+      "..kak..................kak..",
+      "..kak..................kak..",
+      "..kak..................kak..",
+      "..kak..................kak..",
+      "..kak..................kak..",
+      "..kak..................kak..",
+      "..kak..................kak..",
+      "..kkk..................kkk.."
+     ],
+     "pal": {
+      "A": "#d8a46a",
+      "a": "#b07a48",
+      "b": "#865634",
+      "M": "#d8b07a",
+      "N": "#ecc890",
+      "m": "#b08a58",
+      "n": "#8a6a44",
+      "s": "#f0d890",
+      "u": "#c8a860",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "덕 아래에서 메주 냄새를 킁킁 맡다가 코를 막아요",
+       "x": {
+        "at": "under"
+       },
+       "l": [
+        "메주 매단 덕 아래에서 킁킁 냄새를 맡더니 코를 막았다.",
+        "메주 매단 덕 밑에서 구수한 냄새에 고개를 갸웃했다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "덕 가로대 위에 날아와 앉아 메주를 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "메주 매단 덕 가로대에 날아와 앉아 메주를 내려다봤다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "매달린 메주를 샌드백처럼 톡톡 쳐요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "메주 매단 덕의 메주를 샌드백처럼 톡톡 쳤다.",
+        "메주 매단 덕 앞에서 메주를 향해 잽을 날렸다."
+       ]
+      }
+     ],
+     "fit": "처마 밑, 햇볕 드는 곳",
+     "glow": 0
+    },
+    {
+     "id": "kim-millstone",
+     "n": "고추 가는 맷돌",
+     "k": "꼬마 김장 마당",
+     "d": "동그란 돌 두 장을 포갠 맷돌이에요. 나무 손잡이를 빙빙 돌리면 옆 주둥이로 빻은 가루가 흘러나와요.",
+     "px": [
+      ".kkkkk................",
+      ".kbbbk................",
+      "..kak.................",
+      "..kak.................",
+      "..kak.................",
+      "..kabkkkkkkkkk........",
+      ".kAabGGGGgggggkkk.....",
+      "kGAabGGGHHgggggggk....",
+      "kGGGGGGGGggggggggk....",
+      "kggGhGGGGggggghHHHk...",
+      "kHHHHHHHHHHHHHHHHHk...",
+      "khhhhhhhhhhhhhhhhhk...",
+      "kgghgggggggggggggggkkk",
+      "kgggggghhhhhhhHHHkkkkk",
+      ".kkghhhhhhhhHHHkk.....",
+      "...kkkkhhHHkkkk.......",
+      ".......kkkk..........."
+     ],
+     "pal": {
+      "G": "#d2d0c4",
+      "g": "#aaa898",
+      "h": "#848274",
+      "H": "#5e5c54",
+      "A": "#d8a46a",
+      "a": "#b07a48",
+      "b": "#865634",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "손잡이를 잡고 맷돌 둘레를 빙글빙글 돌아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "고추 가는 맷돌 손잡이를 잡고 빙글빙글 돌렸다.",
+        "고추 가는 맷돌을 드르륵드르륵 돌리며 땀을 닦았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "맷돌 위에 올라가 동그랗게 웅크리고 앉아요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "고추 가는 맷돌 위에 올라가 동그랗게 웅크렸다."
+       ]
+      },
+      {
+       "w": "바위·땅·격투 타입",
+       "a": "맷돌을 두 손으로 밀어 힘껏 돌려요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "고추 가는 맷돌을 두 손으로 힘껏 밀어 돌렸다.",
+        "고추 가는 맷돌을 한 번에 세 바퀴나 돌려 자랑했다."
+       ]
+      }
+     ],
+     "fit": "평상 옆",
+     "glow": 0
+    },
+    {
+     "id": "kim-mortar",
+     "n": "나무 절구와 공이",
+     "k": "꼬마 김장 마당",
+     "d": "통나무를 깎아 만든 허리 잘록한 절구에 굵은 공이가 꽂혀 있어요. 마늘·생강을 쿵쿵 찧는 소리가 마당에 울려요.",
+     "px": [
+      ".......kkkkk..",
+      ".......kaaak..",
+      ".......kaaak..",
+      ".......kaaak..",
+      "........kak...",
+      "........kak...",
+      "........kak...",
+      "........kak...",
+      "........kak...",
+      "........kak...",
+      ".....kkkAak...",
+      ".kkkkdddAabkk.",
+      "kAddddddAabdAk",
+      ".kAddddddddAk.",
+      "..kAAAAAAAbk..",
+      "..kAaaaabbBk..",
+      "...kbbbbBBk...",
+      "...kAaaabbk...",
+      "....kaaabk....",
+      "....kaaabk....",
+      "....kaaabk....",
+      "....kaaabk....",
+      "...kAaaabbk...",
+      "...kbbbbBBk...",
+      "..kAaaaabbBk..",
+      "..kAaaaabbbk..",
+      ".kAaaaaabbbBk.",
+      "kkkkkkkkkkkkkk"
+     ],
+     "pal": {
+      "A": "#d8a46a",
+      "a": "#b07a48",
+      "b": "#865634",
+      "B": "#5e3a26",
+      "d": "#4a2c20",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "격투·노말 타입",
+       "a": "공이를 들고 절구를 쿵쿵 찧어요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "나무 절구에 공이를 들고 쿵쿵 마늘을 찧었다.",
+        "나무 절구를 쿵덕쿵덕 찧으며 박자를 맞췄다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "절구 안에 쏙 들어가 숨었다가 고개만 내밀어요",
+       "x": {
+        "at": "in",
+        "m": "hide peek"
+       },
+       "l": [
+        "나무 절구 안에 쏙 숨었다가 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "절구에 코를 대고 매운 마늘 냄새에 재채기해요",
+       "x": {
+        "at": "side"
+       },
+       "l": [
+        "나무 절구에 코를 댔다가 매운 마늘 냄새에 재채기했다."
+       ]
+      }
+     ],
+     "fit": "김장 고무대야 옆",
+     "glow": 0
+    },
+    {
+     "id": "kim-radish-tray",
+     "n": "무말랭이 채반",
+     "k": "꼬마 김장 마당",
+     "d": "대나무로 엮은 둥근 채반에 하얀 무 채를 펼쳐 말리고 있어요. 짧은 나무 다리 위에 얹혀 바람이 잘 통해요.",
+     "px": [
+      "........kkkkkkkkkkkk........",
+      "....kkkksstssttsstsskkkk....",
+      "..kksstWwtsstWWtsstsstWWkk..",
+      "kkssstWWWWstsssstsstsWwssskk",
+      "kssstsstWWtssttsstsWWsstsssk",
+      "kstsstsstsstWwsstWWtsWWsstsk",
+      "kkttsstsWwsWWssWWstWwtssttkk",
+      "..kkWwttssWWsttsWwsWwttWkk..",
+      "....kTTkTTTTTTTTTTTTkTTk....",
+      ".....kk.kkkkaaabkkkk.kk.....",
+      ".....kk.....kaak.....kk.....",
+      ".....kk.....kkkk.....kk.....",
+      ".....kk..............kk.....",
+      ".....kk..............kk.....",
+      ".....kk..............kk.....",
+      ".....kk..............kk....."
+     ],
+     "pal": {
+      "s": "#d8b866",
+      "t": "#b8944a",
+      "T": "#8c6c38",
+      "W": "#fbf7ea",
+      "w": "#e4dcc4",
+      "a": "#b07a48",
+      "b": "#865634",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "채반 가장자리에 날아와 앉아 무말랭이를 콕콕 쪼아 먹어요",
+       "x": {
+        "at": "top",
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "무말랭이 채반에 날아와 앉아 무 채를 콕콕 쪼아 먹었다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "채반 앞에서 따뜻한 숨을 후후 불어 무를 말려 줘요",
+       "x": {
+        "at": "front",
+        "m": "skill"
+       },
+       "l": [
+        "무말랭이 채반에 따뜻한 숨을 후후 불어 무를 말려 줬다.",
+        "무말랭이 채반 앞에서 불꽃을 살살 피워 무를 바삭하게 말렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "채반 앞에서 무말랭이 하나를 집어 오독오독 씹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "무말랭이 채반에서 무 채 하나를 집어 오독오독 씹었다."
+       ]
+      }
+     ],
+     "fit": "햇볕 잘 드는 마당",
+     "glow": 0
+    },
+    {
+     "id": "kim-salt-sacks",
+     "n": "소금 가마니",
+     "k": "꼬마 김장 마당",
+     "d": "짚으로 짠 소금 가마니 세 개를 차곡차곡 쌓았어요. 맨 위 가마니 입구에서 하얀 굵은 소금이 소복이 넘쳐요.",
+     "px": [
+      ".........kkkkkk.........",
+      "........kWWWWwwk........",
+      ".......kWWWWWwwwk.......",
+      "......ktWWWWWwwwTk......",
+      "......kSSssssssstk......",
+      ".....kSSSssssssttTk.....",
+      ".....ktttttttttTTTk.....",
+      ".....kSSSssssstttTk.....",
+      ".....ksssssssstttTk.....",
+      "....kstttttttTTTTTsk....",
+      "..kksssssssssttttTsskk..",
+      ".ktttttssssstttttttttTk.",
+      ".kSSsssssssstttsssWsstk.",
+      "kSSSsssssttSSSSsssswttTk",
+      "kttttttttTTSttttttttTTTk",
+      "kSSSsssssttSSSSsssssttTk",
+      "kssssssstttsssssssstttTk",
+      ".kttttttTTTTtttttttTTTk.",
+      ".ksssssttttkksssssttttk.",
+      "..kksssttkk..kksssttkk..",
+      "....kkkkk......kkkkk...."
+     ],
+     "pal": {
+      "S": "#f0d890",
+      "s": "#d8b866",
+      "t": "#b8944a",
+      "T": "#8c6c38",
+      "W": "#fbfbf4",
+      "w": "#d6dce4",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "가마니 더미에 기대어 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "소금 가마니에 푹 기대어 낮잠을 잤다.",
+        "소금 가마니 옆에서 짚 냄새를 맡으며 새근새근 잠들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "가마니를 타고 꼭대기까지 기어 올라가요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "소금 가마니를 영차영차 타고 꼭대기까지 올라갔다."
+       ]
+      },
+      {
+       "w": "얼음·물 타입",
+       "a": "넘친 소금을 핥아 보고 짜서 찡그려요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "소금 가마니에서 넘친 소금을 핥았다가 짜서 얼굴을 찡그렸다."
+       ]
+      }
+     ],
+     "fit": "장독대·고무대야 옆",
+     "glow": 0
+    },
+    {
+     "id": "kim-garlic-post",
+     "n": "마늘·고추 엮음 기둥",
+     "k": "꼬마 김장 마당",
+     "d": "나무 기둥 가로대에 하얀 마늘 엮음과 빨간 고추 줄을 나란히 걸어 말려요. 김장 양념 재료 창고 같아요.",
+     "px": [
+      ".......kkk........",
+      ".......kbk........",
+      ".......kak........",
+      "kkkkkkkAAAkkkkkkkk",
+      "kaaaaaaaaaaaaaaaak",
+      "kkkkkkkbbbkkkkkkkk",
+      "..kuk..kak...kuk..",
+      ".kkuk..kak...kukk.",
+      ".kuuk..kak...kRrkk",
+      "kkWwkk.kak...kurqk",
+      "kWWwwk.kak.kkkukqk",
+      "kkvvkk.kakkkrRukkk",
+      ".kkuukkkakkqrkuk..",
+      "..kkWwkkakkqkkukk.",
+      "..kWWwwkakkkkkRrkk",
+      ".kkkvvkkak...kurqk",
+      ".kuukkkkak.kkkukqk",
+      "kkWwkk.kakkkrRukkk",
+      "kWWwwk.kakkqrkuk..",
+      "kkvvkk.kakkqkkukk.",
+      ".kkuukkkakkkkkRrkk",
+      "..kkWwkkak...kurqk",
+      "..kWWwwkak.kkkukqk",
+      ".kkkvvkkakkkrRukkk",
+      ".kuukkkkakkqrkuk..",
+      "kkWwkk.kakkqkkukk.",
+      "kWWwwk.kakkkkkRrkk",
+      "kkvvkk.kak...kurqk",
+      ".kkkk..kak...kukqk",
+      ".......kak...kkkkk",
+      ".......kak........",
+      ".......kkk........"
+     ],
+     "pal": {
+      "A": "#d8a46a",
+      "a": "#b07a48",
+      "b": "#865634",
+      "W": "#fbf6e8",
+      "w": "#e6d8c0",
+      "v": "#c0a888",
+      "R": "#f0705a",
+      "r": "#d0402e",
+      "q": "#8e2a24",
+      "u": "#c8a860",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "가로대 위에 날아와 앉아 고추 줄을 살펴요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "마늘·고추 엮음 기둥 가로대에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "빨간 고추를 보고 신이 나서 기둥 앞에서 작은 불꽃을 뿜어요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "마늘·고추 엮음 기둥의 빨간 고추를 보고 신나서 불꽃을 뿜었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "기둥 아래에서 마늘 냄새를 맡고 고개를 절레절레 흔들어요",
+       "x": {
+        "at": "under"
+       },
+       "l": [
+        "마늘·고추 엮음 기둥 아래에서 마늘 냄새에 고개를 절레절레 흔들었다.",
+        "마늘·고추 엮음 기둥 밑에서 매운 냄새에 눈을 끔뻑였다."
+       ]
+      }
+     ],
+     "fit": "처마 밑, 메주 덕 옆",
+     "glow": 0
+    },
+    {
+     "id": "kim-pepper-mat",
+     "n": "고추 말리는 멍석",
+     "k": "꼬마 김장 마당",
+     "d": "짚으로 엮은 둥근 멍석에 빨간 고추를 잔뜩 펼쳐 볕에 말리고 있어요. 땅에 납작하게 깔리는 소품이에요.",
+     "px": [
+      ".............kkkkkk.............",
+      ".......kkkkkkSSSSSSkkkkkk.......",
+      ".....kkSSSSSSRSSSSSSRSSSSkk.....",
+      "...kkrqrSrqrSrqSSSSSrqSrqrSkk...",
+      "..ksssstsssstsssstRsssrqrsstsk..",
+      ".kssstRssstssRstssrrtsssstssssk.",
+      "ksstsRrqtRsssrrsrqrqrsstRssstssk",
+      "ktsssrqssrqrqrsstsssstssrqtssssk",
+      ".kssrqrssRsrqrtsssstsRsrqrrrrtk.",
+      "..ksrrrrqrqstsssstrrrrqsssstsk..",
+      "...kkttttttttttttttttttttttkk...",
+      ".....kkttttttttttttttttttkk.....",
+      ".......kkkkkkttttttkkkkkk.......",
+      ".............kkkkkk............."
+     ],
+     "pal": {
+      "S": "#f0d890",
+      "s": "#d8b866",
+      "t": "#b8944a",
+      "R": "#f0806a",
+      "r": "#d0402e",
+      "q": "#8e2a24",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "멍석 가장자리를 따라 고추를 밟지 않게 조심조심 걸어가요",
+       "x": {
+        "at": "in",
+        "m": "walk"
+       },
+       "l": [
+        "고추 말리는 멍석 가장자리를 조심조심 걸어갔다.",
+        "고추 말리는 멍석 위에서 고추를 밟을까 봐 까치발로 걸었다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "멍석 한가운데 누워 따끈따끈 햇볕을 쬐며 졸아요",
+       "x": {
+        "at": "in",
+        "an": "Sleep"
+       },
+       "l": [
+        "고추 말리는 멍석 한가운데 누워 따끈따끈 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "멍석에 날아 내려와 고추를 콕 쪼았다가 매워서 펄쩍 날아올라요",
+       "x": {
+        "at": "in",
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "고추 말리는 멍석에 내려앉아 고추를 콕 쪼았다가 매워서 펄쩍 날아올랐다."
+       ]
+      }
+     ],
+     "fit": "햇볕 잘 드는 마당 가운데",
+     "glow": 0
+    }
+   ]
+  },
+  {
    "at": 1796078821297,
    "theme": "숲속 꼬마 스케이트장",
    "note": "내일부터 12월이라 숲속에 꼬마 스케이트장을 열어 봤어요! 얼음 링크·정빙차·컬링 스톤처럼 미끄러지고 미는 놀이를 중심으로, 핫초코 수레와 장작 난로로 몸을 녹이는 쉼터도 만들었어요. 장작 난로는 밤에 둘레를 따뜻하게 밝혀요.",
