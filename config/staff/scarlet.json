@@ -1,6 +1,1056 @@
 {
  "days": [
   {
+   "at": 1796251686252,
+   "theme": "꼬마 산장 등산로",
+   "note": "오늘은 겨울 산행 느낌으로 숲속에 꼬마 등산로를 냈어요! 정상 표지석·소원 돌탑·전망 방위판으로 꼭대기 풍경을, 출렁다리·케이블카로 건너고 타는 재미를 담았어요. 케이블카 곤돌라는 바람에 혼자 살랑 흔들려요.",
+   "items": [
+    {
+     "id": "mt-summit-stone",
+     "n": "정상 표지석",
+     "k": "꼬마 산장 등산로",
+     "d": "산꼭대기에 우뚝 선 화강암 표지석이에요. 새긴 글씨 홈이 깊고, 허리에 맨 빨간 리본이 '정상에 왔다!' 하고 펄럭여요.",
+     "px": [
+      "..........k.........",
+      ".......kkkBkkk......",
+      "......kAAABCBBk.....",
+      ".....kAAAABBBBBk....",
+      "....kAAAAABCBBBBk...",
+      "....kABBBBBCCCDDk...",
+      "...kAABBBBBCCCDDDk..",
+      "...kAABBBBBCCCDDk...",
+      "...kAABCDDDDCCDDk...",
+      "...kAABBBDBDDCDDk...",
+      "...kAABBBDBDCCDDk...",
+      "...kAABBBBBCCCDDk...",
+      "...kAACBDDDDDCDDk...",
+      "...kAABBCBDCCCDDk...",
+      "...kAABBBDDDCCDDk...",
+      "...kAABBBDBDCCDDk...",
+      "...kAABBBDDDCCDDk...",
+      "...kRRRRRRRrrrrrk...",
+      "...kACCCCCCCCCCrRk..",
+      "..kkAABBBBBCCCDDrk..",
+      ".kAAAAAAAAAAABBBBBk.",
+      ".kBBBCCCCCCCCCDDDDk.",
+      ".kBBBCCCCCCCCCDDDDk.",
+      "kAAAAAAAAAAAAABBBBBk",
+      "kBBBCCCCCCCCCCCDDDDk",
+      "kBBBCCCCCCCCCCCDDDDk",
+      ".kkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "A": "#d8d4c8",
+      "B": "#b2ab9c",
+      "C": "#867f72",
+      "D": "#5c5650",
+      "R": "#d8604c",
+      "r": "#a03c34",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "표지석 둥근 꼭대기에 날아와 앉아 아래를 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "정상 표지석 꼭대기에 날아와 앉아 필드를 내려다봤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "표지석 앞에 서서 정상에 올랐다며 기쁘게 울음소리를 내요",
+       "x": {
+        "at": "front",
+        "an": "Rotate"
+       },
+       "l": [
+        "정상 표지석 앞에서 정상에 올랐다며 빙글 돌며 기뻐했다.",
+        "정상 표지석 앞에 서서 뿌듯하게 울음소리를 냈다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "표지석 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "정상 표지석 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "표지석에 등을 기대고 숨을 고르다 꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "정상 표지석에 등을 기대고 숨을 고르다 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "fit": "필드 가장 높은 언덕, 돌탑 옆",
+     "glow": 0
+    },
+    {
+     "id": "mt-wish-cairn",
+     "n": "소원 돌탑",
+     "k": "꼬마 산장 등산로",
+     "d": "등산객들이 소원을 빌며 납작한 돌을 하나씩 얹어 쌓은 돌탑이에요. 회색 돌과 갈색 돌이 번갈아 여덟 층, 맨 위엔 콩알만 한 조약돌이 아슬아슬해요.",
+     "px": [
+      "....................",
+      "....................",
+      ".........kkk........",
+      "........kEFFk.......",
+      "........kFGHk.......",
+      ".......kAkHkBk......",
+      ".......kBBkCDk......",
+      "......kEkCDDk.......",
+      "......kFFkkkGk......",
+      "......kFGGHHHk......",
+      "......kkkkkkkBk.....",
+      ".....kBBBBBCCCDk....",
+      "......kCCCCDDDkk....",
+      ".....kEkkkDkkkFGk...",
+      ".....kFFFFkGGGGHk...",
+      "....kkkGGGGHHHHk....",
+      "...kAAAkkkHHkkkCk...",
+      "...kBBBBBBkkCCCCk...",
+      "...kBBBCCCCCDDDDk...",
+      "....kkCCDDDDDDkkk...",
+      "...kEEkkkkkkkkGGGk..",
+      "...kFFFFFGGGGGGHHk..",
+      "...kkGGGGGHHHHHHkk..",
+      "..kAAkkkkHHHkkkkBCk.",
+      ".kBBBBBBBkkkCCCCCCCk",
+      "..kBBBBCCCCCCCDDDDk.",
+      "...kCCCCCDDDDDDDDk..",
+      "....kkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "A": "#dcd6c6",
+      "B": "#b4ac98",
+      "C": "#888070",
+      "D": "#5e584e",
+      "E": "#d0bca0",
+      "F": "#a89070",
+      "G": "#7c6852",
+      "H": "#56483c",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "바위·땅 타입",
+       "a": "돌탑 앞에서 작은 돌을 하나 더 얹고 소원을 빌어요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "소원 돌탑에 조약돌을 하나 더 얹고 눈을 감고 소원을 빌었다.",
+        "소원 돌탑 앞에서 돌을 살짝 얹고 무너지지 않았다며 안도했다."
+       ]
+      },
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "돌탑 꼭대기 조약돌 위에 살며시 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "소원 돌탑 꼭대기에 살며시 날아와 앉아 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "돌탑을 톡 건드렸다가 흔들리자 깜짝 놀라 손으로 받쳐요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "소원 돌탑을 톡 건드렸다가 흔들리자 화들짝 놀라 두 손으로 받쳤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "돌탑 둘레를 한 바퀴 빙 돌며 구경해요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "소원 돌탑 둘레를 한 바퀴 돌며 돌을 하나하나 구경했다."
+       ]
+      }
+     ],
+     "fit": "등산로 갈림길, 표지석 옆",
+     "glow": 0
+    },
+    {
+     "id": "mt-rope-bridge",
+     "n": "꼬마 출렁다리",
+     "k": "꼬마 산장 등산로",
+     "d": "계곡 위에 놓인 짧은 출렁다리예요. 굵은 밧줄 손잡이가 가운데로 휘어 늘어지고, 나무 발판이 줄줄이 매달려 걸을 때마다 출렁여요.",
+     "px": [
+      "....................................",
+      ".kkk............................kkk.",
+      "kWWWk..........................kWWWk",
+      "kWwvk..........................kWwvk",
+      "kWwvS..........................SWwvk",
+      "kWwvxSSS....................SSSxWwvk",
+      "kWwvkxxxSSS..............SSSxxxkWwvk",
+      "kWvvk.s.xxxSSSSSSSSSSSSSSxxx..skWvvk",
+      "kWwvk.s..s.xxxxxxxxxxxxxx..s..skWwvk",
+      "kWwvk.s..s..s..s..s..s..s..s..skWwvk",
+      "kWwvk.s..s..s..s..s..s..s..s..skWwvk",
+      "kWwvk.s..s..s..s..s..s..s..s..skWwvk",
+      "kWvvk.s..s..s..s..s..s..s..s..skWvvk",
+      "kWwvPksk.s..s..s..s..s..s..skksPWwvk",
+      "kWwvqPpPkskks..s..s..s.kskksPPpqWwvk",
+      "kWwvkqQqPpPPpkkskkskkskPpPPpqqQkWwvk",
+      "kWwvkkkkqQqqQPPpPPpPPpPqQqqQkkkkWwvk",
+      "kWwvk...kkkkkqqQqqQqqQqkkkkk...kWwvk",
+      "kWwvk........kkkkkkkkkk........kWwvk",
+      ".kkk............................kkk."
+     ],
+     "pal": {
+      "P": "#c8925a",
+      "p": "#a8744a",
+      "q": "#8a5a3a",
+      "Q": "#6a4430",
+      "S": "#e4cc96",
+      "s": "#9c8058",
+      "x": "#6e5638",
+      "W": "#b07a4c",
+      "w": "#8c5c3a",
+      "v": "#664230",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "출렁다리를 이쪽 끝에서 저쪽 끝까지 조심조심 건너요",
+       "x": {
+        "m": "walk wobble"
+       },
+       "l": [
+        "꼬마 출렁다리를 출렁출렁 흔들리며 조심조심 건넜다.",
+        "꼬마 출렁다리 끝에서 끝까지 균형을 잡으며 건너갔다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "다리 한가운데서 쿵쿵 뛰어 일부러 출렁이게 해요",
+       "x": {
+        "at": [
+         0.5,
+         0.7
+        ],
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "꼬마 출렁다리 한가운데서 쿵쿵 뛰며 일부러 다리를 출렁이게 했다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "밧줄 손잡이에 날아와 앉아 흔들흔들 균형을 잡아요",
+       "x": {
+        "at": [
+         0.3,
+         0.35
+        ],
+        "m": "fly wobble"
+       },
+       "l": [
+        "꼬마 출렁다리 밧줄 손잡이에 날아와 앉아 흔들흔들 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "다리 기둥 뒤에 숨어 건너갈까 말까 고개만 내밀어요",
+       "x": {
+        "at": [
+         0.06,
+         1
+        ],
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "꼬마 출렁다리 기둥 뒤에 숨어 건너갈까 말까 고개만 내밀었다."
+       ]
+      }
+     ],
+     "fit": "연못이나 개울을 가로지르게, 필드 가장자리",
+     "glow": 0
+    },
+    {
+     "id": "mt-cable-car",
+     "n": "꼬마 케이블카",
+     "k": "꼬마 산장 등산로",
+     "d": "철 기둥에서 뻗은 줄에 빨간 꼬마 곤돌라가 매달려 있어요. 바람이 불면 곤돌라가 살랑살랑 흔들리고, 하늘색 창문 셋으로 안이 들여다보여요.",
+     "px": [
+      "..........................",
+      ".kkkkkkkk.................",
+      "kMMMMMMMMkkkkkk...........",
+      "kmmmmxxxxxxxxxxkkkkkkkkkk.",
+      ".kMmnkkkkkkkkMMMMMxxxxxxxk",
+      ".kMmnk.......kkmkkkkkkkkkx",
+      ".kMNnk........kmk........k",
+      ".kMNnk........kmk.........",
+      ".kMmnk........kmk.........",
+      ".kMmnk...kkkkkkmkkkkk.....",
+      ".kMNnk..kyyyyyyyyyyyyk....",
+      ".kMNnk..kYYYYYYYYYYYYk....",
+      ".kMmnk.kRRRRRRRRRRRrrrk...",
+      ".kMmnk.kRRRrrrrrrrrrqqk...",
+      ".kMNnk.kRGGGrGGGrGGGqqk...",
+      ".kMNnk.kRGggrGggrGggqqk...",
+      ".kMmnk.kRGggrGggrGggqqk...",
+      ".kMmnk.kRGggrGggrGggqqk...",
+      ".kMNnk.kRRRrrrrrrrrrqqk...",
+      ".kMNnk.kYYYYYYYYYYYYYYk...",
+      ".kMmnk.krrrrrrrrrrrrqqk...",
+      ".kMmnk.krrrrrrrrrrrrqqk...",
+      ".kMNnk.krrrrrrrrrrrrqqk...",
+      ".kMNnk..kqqqqqqqqqqqqk....",
+      ".kMmnk...kkkkkkkkkkkk.....",
+      ".kMmnk....................",
+      ".kMNnk....................",
+      ".kMNnk....................",
+      "kmmmmmk...................",
+      "knnnnnk...................",
+      ".kkkkk...................."
+     ],
+     "pal": {
+      "M": "#c8ccd4",
+      "m": "#8e94a0",
+      "n": "#626874",
+      "N": "#464c58",
+      "x": "#3c3c48",
+      "Y": "#f0d070",
+      "y": "#c8a048",
+      "R": "#e0705a",
+      "r": "#bc4c40",
+      "q": "#8a3632",
+      "G": "#d8eef4",
+      "g": "#8cc0d4",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "곤돌라 지붕에 날아와 앉아 함께 흔들려요",
+       "x": {
+        "at": [
+         0.58,
+         0.33
+        ],
+        "m": "fly ride"
+       },
+       "l": [
+        "꼬마 케이블카 곤돌라 지붕에 날아와 앉아 살랑살랑 같이 흔들렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "곤돌라 창문으로 얼굴을 내밀고 바깥을 구경해요",
+       "x": {
+        "at": [
+         0.55,
+         0.55
+        ],
+        "m": "win"
+       },
+       "l": [
+        "꼬마 케이블카 창문으로 얼굴을 쏙 내밀고 바깥을 구경했다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "곤돌라를 툭 밀어 그네처럼 흔들어 줘요",
+       "x": {
+        "at": [
+         0.58,
+         0.8
+        ],
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "꼬마 케이블카 곤돌라를 툭 밀어 그네처럼 흔들어 주었다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "철 기둥 옆에서 전기를 넣어 주는 시늉을 하며 찌릿 기술을 써요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "꼬마 케이블카 기둥 옆에서 찌릿찌릿 전기를 넣어 주었다."
+       ]
+      }
+     ],
+     "fit": "필드 높은 곳, 표지석 쪽을 바라보게",
+     "glow": 0,
+     "mv": {
+      "st": [
+       "..........................",
+       ".kkkkkkkk.................",
+       "kMMMMMMMMkkkkkk...........",
+       "kmmmmxxxxxxxxxxkkkkkkkkkk.",
+       ".kMmnkkkkkkkkMMMMMxxxxxxxk",
+       ".kMmnk..................kx",
+       ".kMNnk...................k",
+       ".kMNnk....................",
+       ".kMmnk....................",
+       ".kMmnk....................",
+       ".kMNnk....................",
+       ".kMNnk....................",
+       ".kMmnk....................",
+       ".kMmnk....................",
+       ".kMNnk....................",
+       ".kMNnk....................",
+       ".kMmnk....................",
+       ".kMmnk....................",
+       ".kMNnk....................",
+       ".kMNnk....................",
+       ".kMmnk....................",
+       ".kMmnk....................",
+       ".kMNnk....................",
+       ".kMNnk....................",
+       ".kMmnk....................",
+       ".kMmnk....................",
+       ".kMNnk....................",
+       ".kMNnk....................",
+       "kmmmmm....................",
+       "knnnnn....................",
+       ".kkkkk...................."
+      ],
+      "mp": [
+       "..........................",
+       "..........................",
+       "..........................",
+       "..........................",
+       "..........................",
+       ".............kkmkkkkkkkk..",
+       "..............kmk.........",
+       "..............kmk.........",
+       "..............kmk.........",
+       ".........kkkkkkmkkkkk.....",
+       "........kyyyyyyyyyyyyk....",
+       "........kYYYYYYYYYYYYk....",
+       ".......kRRRRRRRRRRRrrrk...",
+       ".......kRRRrrrrrrrrrqqk...",
+       ".......kRGGGrGGGrGGGqqk...",
+       ".......kRGggrGggrGggqqk...",
+       ".......kRGggrGggrGggqqk...",
+       ".......kRGggrGggrGggqqk...",
+       ".......kRRRrrrrrrrrrqqk...",
+       ".......kYYYYYYYYYYYYYYk...",
+       ".......krrrrrrrrrrrrqqk...",
+       ".......krrrrrrrrrrrrqqk...",
+       ".......krrrrrrrrrrrrqqk...",
+       "........kqqqqqqqqqqqqk....",
+       ".........kkkkkkkkkkkk.....",
+       "..........................",
+       "..........................",
+       "..........................",
+       "......k...................",
+       "......k...................",
+       ".........................."
+      ],
+      "o": [
+       15,
+       4
+      ],
+      "k": "swing",
+      "amp": 1.2
+     }
+    },
+    {
+     "id": "mt-spring-basin",
+     "n": "약수터 돌샘",
+     "k": "꼬마 산장 등산로",
+     "d": "이끼 낀 바위 틈에서 대나무 대롱으로 맑은 약수가 졸졸 흘러 돌 샘에 고여요. 샘 가장자리엔 물 떠 마시는 바가지가 걸쳐 있어요.",
+     "px": [
+      "........................",
+      "......kkkkk.............",
+      "....kkAAAABkk...........",
+      "...kAAAAABBBBk..........",
+      "..kAAAAABBBBBBk.........",
+      ".kAAAAABBBBBBBCk........",
+      ".kAACABBBBBBBCCk........",
+      "kAAAACBBBBBBCCCCkk......",
+      "kAAABCCBBBBCTTTTTuk.....",
+      "kAABBBCBBBCCtttttuk...k.",
+      "kABBBBBCCCCCCDDDklk..kok",
+      "kBBBBBBCCCCCDDDDkLkkkok.",
+      ".kBBBBCAAAAAAAAAAlOookk.",
+      ".kBBAAALLwwLLLLLwLwLAAAk",
+      "..kBBLLLLLLLLLLLLLLLLLBB",
+      "..kBBBBlllllllllllllBBBD",
+      "...kBBBBBBBBBBBBBBBBDDDk",
+      "...kBBBBBCCCCCCCDDDDDDDk",
+      "....kBBBBCCCCCCDDDDDDDk.",
+      ".....kBBCCCCCCDDDDDDDk..",
+      "......kkCCCCCDDDDDDkk...",
+      "........kkkkkDkkkkk....."
+     ],
+     "pal": {
+      "A": "#d4d0c4",
+      "B": "#aaa494",
+      "C": "#7e786a",
+      "D": "#57524a",
+      "T": "#c8d27a",
+      "t": "#94a050",
+      "u": "#6a7238",
+      "L": "#9ad0e8",
+      "l": "#5ea0cc",
+      "w": "#e8f6fc",
+      "W": "#3e7aa8",
+      "O": "#e8c882",
+      "o": "#b08c50",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "돌샘 앞에 서서 약수를 꿀꺽꿀꺽 마셔요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "약수터 돌샘에서 약수를 꿀꺽꿀꺽 마시고 시원하다며 몸을 떨었다.",
+        "약수터 돌샘 앞에서 바가지로 약수를 떠 마셨다."
+       ]
+      },
+      {
+       "w": "작은 물 타입 / 작은 헤엄치는 포켓몬",
+       "a": "돌샘에 쏙 들어가 고개만 내놓고 몸을 담가요",
+       "x": {
+        "at": "in",
+        "m": "hide"
+       },
+       "l": [
+        "약수터 돌샘에 쏙 들어가 고개만 내놓고 시원하게 몸을 담갔다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "대나무 대롱에 날아와 앉아 떨어지는 물방울을 받아 마셔요",
+       "x": {
+        "at": [
+         0.7,
+         0.45
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "약수터 대나무 대롱에 날아와 앉아 똑똑 떨어지는 물방울을 받아 마셨다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "바위에 등을 기대고 졸졸 물소리를 들으며 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "약수터 바위에 기대어 졸졸 물소리를 들으며 스르르 잠들었다."
+       ]
+      }
+     ],
+     "fit": "바위 옆, 그늘진 숲가",
+     "glow": 0
+    },
+    {
+     "id": "mt-alphorn",
+     "n": "알프호른",
+     "k": "꼬마 산장 등산로",
+     "d": "산 너머까지 소리가 닿는 길쭉한 나무 나팔이에요. 빨간 띠를 두른 몸통이 X자 받침에 걸쳐 있고, 끝의 둥근 나팔통이 위로 휘어 올라가요.",
+     "px": [
+      "....................................",
+      "....................................",
+      "....................................",
+      ".kk.................................",
+      "kGGk................................",
+      "kGGHkkkkk...k...................kkk.",
+      "kGGjjHhHHkkkHkkk..............kkiiik",
+      ".kkkkjjjkHhbkHHHkkkkk........kHHiiik",
+      ".....kkkjjjbhhhhhHbHHkkk....kHHhiiik",
+      "........kkkkkhhwvhbhkHHHkkkkHHhhiiik",
+      "...........kjjjwwhbhhhhhhbHHHHhhiiik",
+      "............kkkvwjbjkhhhkbhhHhhhjjjk",
+      ".............kvvwwkkjjjjjbhhhhhjjjjk",
+      ".............kvkkwk.kkkkkbjjhhjjjjjk",
+      "............kvvkkwwk.....kkkjjjjjjk.",
+      "............kvk..kwk........kkjjjk..",
+      ".............k....k...........kkk...",
+      "...................................."
+     ],
+     "pal": {
+      "H": "#dca468",
+      "h": "#b47c48",
+      "j": "#7e5232",
+      "i": "#3e2a22",
+      "b": "#c8504a",
+      "v": "#7a5034",
+      "w": "#9a6a44",
+      "G": "#e8d8a8",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "뾰족한 입구 쪽에 서서 힘껏 불어 뿌우 소리를 내요",
+       "x": {
+        "at": [
+         0.05,
+         0.5
+        ],
+        "an": "Attack"
+       },
+       "l": [
+        "알프호른을 힘껏 불어 뿌우우 하고 산 너머까지 소리를 울렸다.",
+        "알프호른에 입을 대고 볼을 빵빵하게 부풀려 불었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "나팔통 안을 빼꼼 들여다보다 소리에 놀라 펄쩍 뛰어요",
+       "x": {
+        "at": [
+         0.9,
+         1
+        ],
+        "m": "peek"
+       },
+       "l": [
+        "알프호른 나팔통을 들여다보다 울리는 소리에 깜짝 놀라 펄쩍 뛰었다."
+       ]
+      },
+      {
+       "w": "노말·페어리 타입",
+       "a": "나팔 소리에 맞춰 옆에서 노래하는 기술을 써요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "알프호른 소리에 맞춰 옆에서 목청껏 노래를 불렀다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "길쭉한 몸통 위에 날아와 앉아 꾸벅 졸아요",
+       "x": {
+        "at": [
+         0.45,
+         0.35
+        ],
+        "m": "fly",
+        "an": "Sleep"
+       },
+       "l": [
+        "알프호른 몸통 위에 날아와 앉아 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "fit": "정상 표지석 앞 넓은 풀밭",
+     "glow": 0
+    },
+    {
+     "id": "mt-edelweiss-rock",
+     "n": "에델바이스 바위",
+     "k": "꼬마 산장 등산로",
+     "d": "높은 산 바위 틈에만 피는 하얀 별 모양 꽃 에델바이스가 바위 위에 소복이 피었어요. 꽃잎 가운데 노란 꽃술이 반짝여요.",
+     "px": [
+      "......................",
+      ".............kk.kk....",
+      "..........kkkwWkwWk...",
+      ".......kkkwWkWYWWYWk..",
+      "......kwWkWYWkWwkWwk..",
+      "......kWYWkWwkgkkgk...",
+      "....kkkAWwgkkgGgkk....",
+      "...kAAAABBBGgGgGgk....",
+      "..kAAABBBBBCBBBBBBk...",
+      "..kAABBBBDCCBBBBBBBk..",
+      ".kAABBBBCCDDDBBBBBCCk.",
+      ".kABBBBCCCDDBBBBCCCCCk",
+      ".kABBBCCCDDDBBBCCCCCCk",
+      "kAAACCCDDDDDDCCCCCCDDD",
+      ".kBBBBBDBBBCDCCCCCDDDk",
+      ".kBBBBBBBBCCCDCCDDDDDk",
+      "..kBBBBBCCCCCCDDDDDDk.",
+      "...kBBCCCCCCCDDDDDDk..",
+      "....kCCCCCCDDDDDDDk...",
+      ".....kkkCDDDDDDkkk...."
+     ],
+     "pal": {
+      "A": "#d6d2c6",
+      "B": "#aca696",
+      "C": "#80796c",
+      "D": "#58534a",
+      "g": "#a8c47c",
+      "G": "#7a9a58",
+      "W": "#fbfaf2",
+      "w": "#d6dcd8",
+      "Y": "#e8c048",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "벌레·풀·페어리 타입",
+       "a": "바위 위 에델바이스에 다가가 꽃향기를 맡고 꿀을 먹어요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "an": "Eat"
+       },
+       "l": [
+        "에델바이스 바위에 올라가 하얀 꽃에 코를 대고 꿀을 먹었다."
+       ]
+      },
+      {
+       "w": "바위·땅·격투 타입",
+       "a": "바위에 등을 기대고 늘어지게 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "에델바이스 바위에 등을 기대고 늘어지게 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "꽃 위를 맴돌며 날갯짓해요",
+       "x": {
+        "at": "top",
+        "m": "flap"
+       },
+       "l": [
+        "에델바이스 바위 위를 맴돌며 하얀 꽃을 내려다봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "바위 뒤에 숨었다가 꽃 사이로 고개를 쏙 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "에델바이스 바위 뒤에 숨었다가 꽃 사이로 고개를 쏙 내밀었다."
+       ]
+      }
+     ],
+     "fit": "표지석 옆, 바위 많은 언덕",
+     "glow": 0
+    },
+    {
+     "id": "mt-iceaxe-snow",
+     "n": "피켈 꽂힌 눈 더미",
+     "k": "꼬마 산장 등산로",
+     "d": "소복이 쌓인 눈 더미 꼭대기에 등반가의 피켈이 꽂혀 있어요. 손잡이에 감아 둔 빨간 목도리 끝이 바람에 나풀거려요.",
+     "px": [
+      "........................",
+      "........kkkkkkkkkkkk....",
+      ".......kMMMMMMMMMMMMk...",
+      "......kmmmmmmmmmmmmmnk..",
+      ".....knkkkkkkOnkkkknk...",
+      "......k.....kOok...k....",
+      "............kOook.......",
+      "............kRRrrk......",
+      "............kRRrrk......",
+      ".............kOokrk.....",
+      ".............kOookRk....",
+      "......kkkkk.k.kOokrk....",
+      "....kkWWWVVkWkkOokk.....",
+      "...kWWWWVVVVUWVOoVk.....",
+      "...kWWVVVVVUUVVOooVkk...",
+      "..kWWVVVVUUUuuVVOoVVVk..",
+      "..kWVVVVUUUuuVVVOoVVVUk.",
+      "..kWVVUUUuuuuVVVVVVUUUk.",
+      ".kWWWWUUuuuVVVVVVVUUUUUk",
+      ".kWWWWVVVVVVVVVVVUUUUUUk",
+      ".kWWWVVVVVVVVVVUUUUUUUuk",
+      "kWWWVVVVVVVVVVUUUUUUUuuu",
+      ".kWVVVVVVVVVVUUUUUUUuuuk",
+      "..kkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "W": "#fbfcff",
+      "V": "#dfe8f2",
+      "U": "#b4c4d8",
+      "u": "#8698b4",
+      "O": "#c08850",
+      "o": "#8c5c38",
+      "M": "#e4e8ee",
+      "m": "#9aa2b0",
+      "n": "#646c7a",
+      "R": "#de5e50",
+      "r": "#a63e38",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "얼음 타입",
+       "a": "눈 더미에 몸을 반쯤 파묻고 시원하게 뒹굴어요",
+       "x": {
+        "at": "in",
+        "m": "hide"
+       },
+       "l": [
+        "피켈 꽂힌 눈 더미에 몸을 반쯤 파묻고 시원하다며 뒹굴었다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "눈 더미 앞에서 숨을 후 불어 눈을 녹여 봐요",
+       "x": {
+        "at": "front",
+        "m": "skill"
+       },
+       "l": [
+        "피켈 꽂힌 눈 더미에 뜨거운 숨을 후 불어 눈을 조금 녹였다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "눈 더미 꼭대기로 엉금엉금 올라가 피켈 옆에서 만세를 해요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "an": "Rotate"
+       },
+       "l": [
+        "피켈 꽂힌 눈 더미를 엉금엉금 올라가 꼭대기에서 만세를 불렀다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "눈 더미 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "피켈 꽂힌 눈 더미 뒤에 숨었다가 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "fit": "겨울 필드, 눈사람·전나무 옆",
+     "glow": 0
+    },
+    {
+     "id": "mt-pole-barrel",
+     "n": "등산 지팡이 꽂이 통",
+     "k": "꼬마 산장 등산로",
+     "d": "산장 문 앞에 놓인 나무 통에 빨강·파랑·노랑·초록 등산 지팡이가 꽂혀 있어요. 쇠 테 두 줄이 통을 단단히 조여요.",
+     "px": [
+      ".....k....knk.....",
+      "....knk..kYYyk....",
+      "...kRRrkkkYYyk....",
+      "...kRRrknkkmkk....",
+      "....kmkLLlkmknk...",
+      "....kmkLLlkmGGgk..",
+      "....kmkkmkkmGGgk..",
+      "....kmkkmkkmkmk...",
+      "...kMRmMLmMYMGmk..",
+      "....kRkkLkkYkGk...",
+      "....kRkkLkkYkGk...",
+      "...kppppppppppk...",
+      "...kOOpooopppPk...",
+      "..kOOOpooopppPPk..",
+      "..kbbbbbbbbBBBBk..",
+      "..kOOOpooopppPPk..",
+      "..kOOOpooopppPPk..",
+      "..kOOOpooopppPPk..",
+      "..kOOOpooopppPPk..",
+      "..kOOOpooopppPPk..",
+      "..kOOOpooopppPPk..",
+      "..kbbbbbbbbBBBBk..",
+      "..kOOOpooopppPPk..",
+      "..kOOOpooopppPPk..",
+      "..kOOOpooopppPPk..",
+      "...kOOpooopppPk...",
+      "....kkkkkkkkkk...."
+     ],
+     "pal": {
+      "O": "#cc9660",
+      "o": "#a8744a",
+      "p": "#86563a",
+      "P": "#5e3c2a",
+      "b": "#9aa0a8",
+      "B": "#6a7078",
+      "R": "#e06a54",
+      "r": "#a8443a",
+      "L": "#6aa8dc",
+      "l": "#3e74b0",
+      "Y": "#ecc85a",
+      "y": "#b8922e",
+      "G": "#8cc06a",
+      "g": "#5a8a44",
+      "M": "#d0d4dc",
+      "m": "#8c929e",
+      "n": "#3c3c48",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "통 앞에 서서 마음에 드는 지팡이를 골라 꺼내 흔들어 봐요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "등산 지팡이 꽂이 통에서 지팡이를 하나 골라 휘휘 흔들어 봤다.",
+        "등산 지팡이 꽂이 통 앞에서 어떤 색 지팡이를 고를지 한참 고민했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "통 안에 쏙 들어가 지팡이 사이로 고개만 내밀어요",
+       "x": {
+        "at": "in",
+        "m": "hide peek"
+       },
+       "l": [
+        "등산 지팡이 꽂이 통에 쏙 들어가 지팡이 사이로 고개만 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "가장 높은 노란 지팡이 끝에 날아와 앉아요",
+       "x": {
+        "at": [
+         0.6,
+         0.05
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "등산 지팡이 꽂이 통의 노란 지팡이 끝에 날아와 앉았다."
+       ]
+      }
+     ],
+     "fit": "산장 입구, 갈림길 표지판 옆",
+     "glow": 0
+    },
+    {
+     "id": "mt-view-dial",
+     "n": "전망 방위판",
+     "k": "꼬마 산장 등산로",
+     "d": "돌기둥 위에 놋쇠 방위판을 비스듬히 얹었어요. 동서남북 화살표 가운데 빨간 점이 '지금 여기'를 알려 줘요.",
+     "px": [
+      "....................",
+      "....................",
+      "........kkkkk.......",
+      "....kkkkZZZZZkkkk...",
+      "...kZZZXXxvxxxZZZk..",
+      "..kZXXXXXxvxxxxxxZk.",
+      ".kZXXXXXXvvvxxxxxxZk",
+      ".kZxxuuxxxRxxxuuxxZk",
+      ".kzxxxxxxuuuxxxxxxzk",
+      "..kzxxxxxxuxxxxxxzk.",
+      "...kzzzxxxuxxxzzzk..",
+      "....kzzzzzzzzzzkk...",
+      ".....kAABBBCCDk.....",
+      ".....kCCCCCCCCk.....",
+      ".....kAABBBCCDk.....",
+      ".....kAABBBCCDk.....",
+      ".....kAABBBCCDk.....",
+      ".....kCCCCCCCCk.....",
+      ".....kAABBBCCDk.....",
+      ".....kAABBBCCDk.....",
+      ".....kAABBBCCDk.....",
+      "....kkAABBBCCDkk....",
+      "...kAAAAAAAAACDDk...",
+      "...kBBCCCCCCCCDDk...",
+      "...kBBCCCCCCCCDDk...",
+      "....kkkkkkkkkkkk...."
+     ],
+     "pal": {
+      "A": "#d8d4c8",
+      "B": "#b0aa9a",
+      "C": "#847e70",
+      "D": "#5a554c",
+      "X": "#f4d48a",
+      "x": "#d6a456",
+      "Z": "#b07e3a",
+      "z": "#80562c",
+      "v": "#5a3a22",
+      "u": "#7a5030",
+      "R": "#d05040",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "방위판 앞에 서서 화살표가 가리키는 쪽을 차례로 둘러봐요",
+       "x": {
+        "at": "front",
+        "an": "Rotate"
+       },
+       "l": [
+        "전망 방위판 앞에서 화살표가 가리키는 쪽을 하나씩 둘러봤다.",
+        "전망 방위판을 보며 저쪽이 집이라고 손을 뻗었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "놋쇠 원판 위에 날아와 앉아 바람 방향을 살펴요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "전망 방위판 놋쇠 원판에 날아와 앉아 바람 방향을 살폈다."
+       ]
+      },
+      {
+       "w": "에스퍼 타입",
+       "a": "방위판 옆에서 눈을 감고 염력으로 방향을 느껴요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "전망 방위판 옆에서 눈을 감고 염력으로 방향을 느껴 보았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "돌기둥 뒤에 숨었다가 원판 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "전망 방위판 돌기둥 뒤에 숨었다가 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "fit": "필드 전망 좋은 가장자리",
+     "glow": 0
+    }
+   ]
+  },
+  {
    "at": 1796165207939,
    "theme": "숲속 꼬마 김장 마당",
    "note": "오늘은 12월 첫날이라 숲속에 김장 마당을 차려 봤어요! 빨간 고무대야·배추 더미·소금 가마니로 김장하는 날의 북적임을, 메주 덕·마늘 고추 기둥·멍석으로 겨울 볕에 말리는 풍경을 담았어요. 절구·맷돌은 격투 타입이 힘자랑하기 좋아요.",
