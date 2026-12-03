@@ -1,6 +1,982 @@
 {
  "days": [
   {
+   "at": 1796338018589,
+   "theme": "꼬마 해적 놀이터",
+   "note": "오늘은 숲속에 꼬마 해적선 놀이터를 꾸며 봤어요! 조타륜·닻·망대 돛대처럼 해적선 부품을 놀이기구로 바꾸고, 깃발엔 해골 대신 몬스터볼 무늬를 넣어 무섭지 않게 했어요. 해변 소품은 지난번 지우셨으니 바다 느낌은 배 부품으로만 냈어요.",
+   "items": [
+    {
+     "id": "pir-ship-wheel",
+     "n": "해적선 조타륜",
+     "k": "꼬마 해적 놀이터",
+     "d": "굵은 나무 기둥 위에 손잡이 여덟 개 달린 둥근 조타륜이 달려 있어요. 가운데 황동 축이 반짝여서 '키를 잡아라!' 하고 부르는 것 같아요.",
+     "px": [
+      ".......k.......k.......",
+      "......kWk.....kWk......",
+      "......kWkkkkkkkWk......",
+      ".......kWWWWWWWk.......",
+      "......kWWWWWWWwwk......",
+      ".....kWWWwkkkwwwwk.....",
+      ".kk.kWWWkwk.kwkwwvk.kk.",
+      "kWWkWWWkkwk.kwkkvvvkWWk",
+      ".kkWWWkk.kwkwk.kkvvWkk.",
+      "..kWWwwwkkGGgkkvvvvVk..",
+      "..kWWkkkwGGgggvkkkVVk..",
+      "..kWWk..kGggghk..kVVk..",
+      "..kWWkkkwggghhvkkkVVk..",
+      "..kWWwwwkkghhkkvvvVVk..",
+      ".kkwwwkk.kvkvk.kkVVwkk.",
+      "kwwkwwwkkvk.kvkkVVVkwwk",
+      ".kk.kwwvkvk.kvkVVVk.kk.",
+      ".....kvvvvkkkvVVVk.....",
+      "......kvvvVVVVVVk......",
+      ".......kwWwwvVwk.......",
+      "......kwkWwwvkkwk......",
+      "......kwkWwwvkkwk......",
+      ".......kkWwwvk.k.......",
+      "........kWwwvk.........",
+      ".....kkkkWwwvkkkk......",
+      "....kwwwwwwwwwwwwk.....",
+      "....kvvvvvvvvvvvvk.....",
+      "....kvVVVVVVVVVVvk.....",
+      ".....kkkkkkkkkkkk......"
+     ],
+     "pal": {
+      "G": "#ffe48e",
+      "V": "#5e3c22",
+      "W": "#e0b47a",
+      "g": "#e2b23e",
+      "h": "#a87a28",
+      "k": "#20202c",
+      "v": "#8a5a32",
+      "w": "#b8844c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "조타륜 앞에 서서 손잡이를 잡고 빙글 돌리며 배를 모는 흉내를 내요",
+       "x": {
+        "at": "front",
+        "an": "Rotate"
+       },
+       "l": [
+        "조타륜 앞에 서서 손잡이를 빙글빙글 돌리며 선장 흉내를 냈다.",
+        "조타륜을 힘껏 돌리며 '전속력 전진!' 하듯 울음소리를 냈다."
+       ]
+      },
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "조타륜 꼭대기 손잡이에 날아와 앉아 바람을 맞아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "조타륜 꼭대기 손잡이에 날아와 앉아 바람을 맞았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "조타륜 바퀴살 사이로 얼굴을 쏙 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.55
+        ],
+        "m": "win",
+        "back": true
+       },
+       "l": [
+        "조타륜 바퀴살 사이로 얼굴을 쏙 내밀고 두리번거렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "조타륜 기둥에 등을 기대고 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "조타륜 기둥에 등을 기대고 파도 소리를 상상하며 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "fit": "필드 한가운데, 해적 깃발 옆",
+     "glow": 0
+    },
+    {
+     "id": "pir-anchor",
+     "n": "녹슨 닻",
+     "k": "꼬마 해적 놀이터",
+     "d": "밧줄이 친친 감긴 커다란 쇠 닻이에요. 땅에 콱 박혀 서 있고, 둥근 고리와 뾰족한 두 팔이 은빛으로 번쩍여요.",
+     "px": [
+      "............k...........",
+      "..........kkMkk.........",
+      ".........kMMMmmk........",
+      ".........kMkkknk........",
+      "........kMMk.kNNk.......",
+      ".........kmkkkNk........",
+      ".........kmnNNNk........",
+      "..........kMmnk.........",
+      ".....kkkkkkMmnkkkkkk....",
+      "....knMMMMMMMMMMMMMnk...",
+      "....knmmmmmmmmmmmmmnk...",
+      ".....kkkkkkMmnkkkkkk....",
+      "..........kPmnk.........",
+      "..........kMpnk.........",
+      ".kkk......kMmok......kk.",
+      "kmmmk.....kMmPk.....kmmk",
+      "kMmmk.....kMpnk.....kmmk",
+      ".kmmMk....komnk....kMmmk",
+      "..kmMk....kPmnk....kMmk.",
+      "..knmMk...kMpnk...kMmnk.",
+      "...knmmk..kMmok..kmmnk..",
+      "....knmmkkkMmnkkkmmnk...",
+      ".....knmmmkMmnkmmmnk....",
+      "......knnmnmmmnmnnk.....",
+      ".......kkknnnnnkkk......",
+      "..........kkkkk........."
+     ],
+     "pal": {
+      "M": "#dde0ea",
+      "N": "#454a5c",
+      "P": "#ecd49c",
+      "k": "#20202c",
+      "m": "#9ea4b4",
+      "n": "#6a7084",
+      "o": "#8e7444",
+      "p": "#c4a462"
+     },
+     "acts": [
+      {
+       "w": "큰 격투·바위·강철 타입",
+       "a": "닻을 두 팔로 끌어안고 번쩍 들어 올리려 힘을 줘요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "무거운 닻을 끌어안고 끙차 들어 올리려 힘을 썼다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "닻 고리 꼭대기에 기어 올라가 앉아요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "닻 꼭대기 둥근 고리에 기어 올라가 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "닻 팔 사이 둥근 품에 들어가 몸을 말고 잠들어요",
+       "x": {
+        "at": [
+         0.5,
+         0.95
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "닻 팔 사이 둥근 품에 쏙 들어가 몸을 말고 잠들었다."
+       ]
+      },
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "닻 둘레를 빙빙 돌며 바다 냄새를 맡아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "닻 둘레를 빙빙 돌며 바다 냄새를 킁킁 맡았다."
+       ]
+      }
+     ],
+     "fit": "연못가, 조타륜 옆",
+     "glow": 0
+    },
+    {
+     "id": "pir-crows-nest",
+     "n": "망대 돛대",
+     "k": "꼬마 해적 놀이터",
+     "d": "키 큰 돛대 꼭대기에 둥근 나무 망대가 달렸어요. 양옆으로 밧줄 사다리가 늘어져 있고, 맨 위 빨간 삼각기가 바람에 나부껴요.",
+     "px": [
+      ".........kkkkkkkkk..",
+      "........kWwRRRRRRRk.",
+      "........kWwrrrrrkk..",
+      "........kWwrrrkk....",
+      "........kWwkkk......",
+      "........kWwk........",
+      "...kkkkkkWwkkkkkk...",
+      "..kPPPPPPPPPPPPPPk..",
+      "..kppppppppppppppk..",
+      "..kWwWwwwwvvvvVVVk..",
+      "..kWwWwwwwvvvvVVVk..",
+      "..kWwWwwwwvvvvVVVk..",
+      "...kwWwwwwvvvvVVk...",
+      "...kVVVVVVVVVVVVk...",
+      "...okkkkkWvkkkkko...",
+      "...o....kWvk....o...",
+      "...o....kWvk....o...",
+      "..opppppkWvkpppppo..",
+      "..o.....kWvk.....o..",
+      "..o.....kWvk.....o..",
+      "..opppppkWvkpppppo..",
+      "..o.....kWvk.....o..",
+      ".o......kWvk.....o..",
+      ".oppppppkWvkppppppo.",
+      ".o......kWvk......o.",
+      ".o......kWvk......o.",
+      ".oppppppkWvkppppppo.",
+      ".o......kWvk......o.",
+      "o.......kWvk.......o",
+      "oppppkkkkWvkkkkppppo",
+      "o...kWWWWvWWWWWk...o",
+      "....kwwwwvwwwwvk....",
+      "....kwwwwvwwwwvk....",
+      "....kwwwwvwwwwvk....",
+      "....kvvvvvvvvvvk....",
+      ".....kkkkkkkkkk....."
+     ],
+     "pal": {
+      "P": "#ecd49c",
+      "R": "#e46a56",
+      "V": "#5e3c22",
+      "W": "#e0b47a",
+      "k": "#20202c",
+      "o": "#8e7444",
+      "p": "#c4a462",
+      "r": "#b8403a",
+      "v": "#8a5a32",
+      "w": "#b8844c"
+     },
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "돛대 꼭대기 망대에 날아와 앉아 멀리 바라보며 망을 봐요",
+       "x": {
+        "at": [
+         0.5,
+         0.36
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "망대 돛대 꼭대기에 날아와 앉아 멀리 수평선을 살폈다.",
+        "망대 위에서 '육지다!' 하듯 크게 울었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "밧줄 사다리를 타고 망대까지 기어 올라가 고개만 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.36
+        ],
+        "m": "climb peek",
+        "back": true
+       },
+       "l": [
+        "밧줄 사다리를 타고 망대까지 기어 올라가 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "큰 격투·노말 타입",
+       "a": "돛대를 몸으로 툭툭 밀어 밧줄을 흔들어요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "돛대를 몸으로 툭툭 밀어 밧줄 사다리를 흔들흔들 흔들었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "돛대 밑 나무 상자에 기대어 쉬어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "돛대 밑 나무 상자에 기대어 새근새근 쉬었다."
+       ]
+      }
+     ],
+     "fit": "필드 뒤쪽, 나무들 사이",
+     "glow": 0
+    },
+    {
+     "id": "pir-plank",
+     "n": "뱃전 널빤지",
+     "k": "꼬마 해적 놀이터",
+     "d": "나무 갑판 상자에서 길쭉한 널빤지가 밖으로 쭉 뻗어 나왔어요. 끝으로 갈수록 살짝 출렁여서 끝까지 걸어가면 짜릿해요.",
+     "px": [
+      "..kk..............................",
+      ".kWwk.............................",
+      ".kWwkppp..........................",
+      ".kWwk...p.........................",
+      ".kWwk....pkkkkkkkkkkkkkkkkkkkkkkk.",
+      ".kWwk....kWWWWWWWWWWWWWWWWWWWWwWWk",
+      ".kWwkkkkkkWWWwWWWWwWWWWwWWWWwWwWWk",
+      "kWWWWWWWWWvvvvvvvvvvvvvvvvvvvvvvvk",
+      "kWwwvwwwvwVVVVVVVVVVVVVVVVVVVVVVVk",
+      "kWwwvwwwvwwvkkkkkkkkkkkkkkkkkkkkk.",
+      "kWvvvvvvvvvvk.....................",
+      "kWwwvwwwvwwvk.....................",
+      "kWwwvwwwvwwvk.....................",
+      "kWvvvvvvvvvvk.....................",
+      "kWwwvwwwvwwvk.....................",
+      "kWwwvwwwvwwvk.....................",
+      "kWvvvvvvvvvvk.....................",
+      "kWwwvwwwvwwvk.....................",
+      ".kkkkkkkkkkk......................"
+     ],
+     "pal": {
+      "V": "#5e3c22",
+      "W": "#e0b47a",
+      "k": "#20202c",
+      "p": "#c4a462",
+      "v": "#8a5a32",
+      "w": "#b8844c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "널빤지 위를 끝까지 조심조심 걸어가 균형을 잡아요",
+       "x": {
+        "at": "top",
+        "m": "walk wobble"
+       },
+       "l": [
+        "뱃전 널빤지 위를 끝까지 조심조심 걸어가 비틀비틀 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "널빤지 끝에 올라가 콩콩 뛰며 출렁임을 즐겨요",
+       "x": {
+        "at": [
+         0.92,
+         0.3
+        ],
+        "m": "bob"
+       },
+       "l": [
+        "널빤지 끝에서 콩콩 뛰며 출렁출렁 흔들림을 즐겼다."
+       ]
+      },
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "널빤지 끝에서 기술을 쓰며 첨벙 뛰어드는 흉내를 내요",
+       "x": {
+        "at": [
+         0.92,
+         0.3
+        ],
+        "m": "skill"
+       },
+       "l": [
+        "널빤지 끝에서 물대포를 쏘며 바다에 뛰어드는 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "널빤지 그늘 밑에 숨어 쉬어요",
+       "x": {
+        "at": [
+         0.65,
+         0.95
+        ],
+        "m": "hide",
+        "back": true
+       },
+       "l": [
+        "널빤지 그늘 밑에 쏙 숨어 시원하게 쉬었다."
+       ]
+      }
+     ],
+     "fit": "연못가 (널빤지 끝이 물 쪽으로)",
+     "glow": 0
+    },
+    {
+     "id": "pir-barrel",
+     "n": "해적선 물통",
+     "k": "꼬마 해적 놀이터",
+     "d": "쇠테 세 줄을 두른 배불뚝이 나무통이에요. 앞에 달린 황동 꼭지를 돌리면 시원한 물이 졸졸 나올 것 같아요.",
+     "px": [
+      "....kkkkkkkkkk....",
+      "...kwvwwwvvvvwk...",
+      "..kWWWWWWWWWWWWk..",
+      ".kWWWvwwvwvvvvVVk.",
+      ".kMMMMmmmmmmnnnnk.",
+      ".kWWWvwwvwvvvvVVk.",
+      "kWWWWvwwvwvvvvVVVk",
+      "kWWWWvwwvwvvvvVVVk",
+      "kWWWWvwwvwvvvvvVVk",
+      "kWWWWvwwvwvvvvvVVk",
+      "kWWWWvwwvwvvvvvVVk",
+      "kMMMMMmmmmmmnnnnnk",
+      "kWWWWvwwvwvvvvvVVk",
+      "kWWWWvwwvwvvvvvVVk",
+      "kWWWWvwwGggvvvvVVk",
+      "kWWWWvwwgggvvvvVVk",
+      "kWWWWvwwvwhvvvVVVk",
+      "kWWWWvwwvwvvvvVVVk",
+      ".kWWWvwwvwvvvvVVk.",
+      ".kMMMMmmmmmmnnnnk.",
+      ".kWWWvwwvwvvvvVVk.",
+      "..kWWvwwvwvvvVVk..",
+      "...kkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "G": "#ffe48e",
+      "M": "#dde0ea",
+      "V": "#5e3c22",
+      "W": "#e0b47a",
+      "g": "#e2b23e",
+      "h": "#a87a28",
+      "k": "#20202c",
+      "m": "#9ea4b4",
+      "n": "#6a7084",
+      "v": "#8a5a32",
+      "w": "#b8844c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "물통 꼭지 앞에 앉아 졸졸 나오는 물을 받아 마셔요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "해적선 물통 꼭지 앞에 앉아 졸졸 나오는 물을 받아 마셨다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "물통 뚜껑 위에 올라가 앉아 다리를 달랑거려요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "물통 뚜껑 위에 올라가 앉아 다리를 달랑달랑 흔들었다."
+       ]
+      },
+      {
+       "w": "큰 격투·노말 타입",
+       "a": "물통을 몸으로 밀어 데굴 굴리려 해요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "물통을 몸으로 밀어 데굴데굴 굴리려 낑낑댔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "물통 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "물통 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "fit": "갑판 상자 옆, 모닥불과 떨어진 곳",
+     "glow": 0
+    },
+    {
+     "id": "pir-spyglass",
+     "n": "망원경 받침",
+     "k": "꼬마 해적 놀이터",
+     "d": "세 다리 나무 받침 위에 황동 망원경이 비스듬히 얹혀 있어요. 끝의 파란 렌즈가 하늘빛을 받아 반짝여요.",
+     "px": [
+      "....................kk.",
+      "...................kggk",
+      ".................kkkGLk",
+      "..............kkkWWWglk",
+      "...........kkkWWWwwwggk",
+      "........kkkGhhwwwvvvhk.",
+      ".....kkkGGGghhvvvvkkk..",
+      ".kkkkGGGggghhhvkkk.....",
+      "khhGGggghhhhkkk........",
+      "kghgghhhhkkkk..........",
+      "khhhhhkkkwwwwk.........",
+      "khhkkk..kvvvvk.........",
+      ".kk.....kvvvvk.........",
+      "........kwwvvk.........",
+      "........kwkvkvk........",
+      ".......kwwkvkvk........",
+      ".......kwkkvkkvk.......",
+      "......kwk.kvkkvvk......",
+      ".....kwwk.kvk.kvk......",
+      ".....kwk..kvk.kvvk.....",
+      "....kwk...kvk..kvk.....",
+      "...kwwk...kvk...kvk....",
+      "...kwk....kvk...kvk....",
+      "..kwwk....kvk....kvk...",
+      "..kwk.....kvk....kvk...",
+      ".kwk......kvk.....kvk..",
+      "..k........k.......k..."
+     ],
+     "pal": {
+      "G": "#ffe48e",
+      "L": "#b4e0f4",
+      "W": "#e0b47a",
+      "g": "#e2b23e",
+      "h": "#a87a28",
+      "k": "#20202c",
+      "l": "#6098c8",
+      "v": "#8a5a32",
+      "w": "#b8844c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "망원경 뒤에 서서 한쪽 눈을 대고 먼 곳을 살펴요",
+       "x": {
+        "at": [
+         0.12,
+         0.95
+        ]
+       },
+       "l": [
+        "망원경에 한쪽 눈을 대고 먼 곳을 한참 살펴봤다.",
+        "망원경으로 먼 데를 보다가 뭔가 찾은 듯 깡충 뛰었다."
+       ]
+      },
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "망원경 끝 렌즈 위에 날아와 앉아요",
+       "x": {
+        "at": [
+         0.9,
+         0.2
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "망원경 끝 렌즈 위에 날아와 살포시 앉았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "받침 세 다리 사이에 들어가 숨어요",
+       "x": {
+        "at": [
+         0.5,
+         0.95
+        ],
+        "m": "hide",
+        "back": true
+       },
+       "l": [
+        "망원경 받침 세 다리 사이에 쏙 들어가 숨었다."
+       ]
+      }
+     ],
+     "fit": "필드 가장자리, 연못이 보이는 곳",
+     "glow": 0
+    },
+    {
+     "id": "pir-flag",
+     "n": "해적 깃발",
+     "k": "꼬마 해적 놀이터",
+     "d": "높은 깃대에 검은 해적 깃발이 펄럭여요. 해골 대신 몬스터볼 무늬를 그려 넣어서 무섭기보다 귀여워요.",
+     "px": [
+      "..kkkk.................",
+      ".kGGggk................",
+      ".kggggk................",
+      "..kWwkkkkkkkkkkkkkkkk..",
+      "..kWwFFFFFFFFFFFFFFFFk.",
+      "..kWwFfFFFFFFFFfFFFFFfk",
+      "..kWwfFFFFFFFFfFFFFFFfk",
+      "..kWwFFFFFFRRRrrFFFFFfk",
+      "..kWwFFFFFRRRrrrrFFFFfk",
+      "..kWwFFFFRRRrrrrrrFFffk",
+      "..kWwFFFFffffCffffFffk.",
+      "..kWwFFFFffffcffffffk..",
+      "..kWwFFFfCCCCCccccFfk..",
+      "..kWwFFfFFCCCccccFFfk..",
+      "..kWwFfFFFFCccccFFFfk..",
+      "..kWwfFFFFFFFFfFFFFfk..",
+      "..kWvFFFFFFFFfFFFFFFfk.",
+      "..kWvfkkkkkkkkkkkkkkk..",
+      "..kWvkfk...............",
+      "..kWvkkfk..............",
+      "..kWvk.k...............",
+      "..kWvk.................",
+      "..kWvk.................",
+      "..kWvk.................",
+      "..kWvk.................",
+      "..kWvk.................",
+      "..kWvk.................",
+      "..kWvk.................",
+      "..kWvk.................",
+      "..kWvk.................",
+      "..kWvk.................",
+      ".kkWvkkk...............",
+      "kwwwwwwwk..............",
+      "kvvvvvvvk..............",
+      "kvvvvvvvk..............",
+      ".kkkkkkk..............."
+     ],
+     "pal": {
+      "C": "#f6ecd2",
+      "F": "#52526a",
+      "G": "#ffe48e",
+      "R": "#e46a56",
+      "W": "#e0b47a",
+      "c": "#dccca2",
+      "f": "#363648",
+      "g": "#e2b23e",
+      "k": "#20202c",
+      "r": "#b8403a",
+      "v": "#8a5a32",
+      "w": "#b8844c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "깃발 앞에 서서 빙글 돌며 우리 해적단 만세를 외쳐요",
+       "x": {
+        "at": "front",
+        "an": "Rotate"
+       },
+       "l": [
+        "해적 깃발 앞에서 빙글 돌며 해적단 만세를 외쳤다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "깃대 꼭대기 황동 공 위에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "해적 깃대 꼭대기 황동 공 위에 날아와 앉아 바람을 맞았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "깃발 그림자 밑에 숨어 고개만 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "깃발 그림자 밑에 숨어 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "깃발 옆에서 날갯짓으로 바람을 일으켜 깃발을 펄럭이게 해요",
+       "x": {
+        "m": "flap"
+       },
+       "l": [
+        "깃발 옆에서 힘껏 날갯짓해 깃발을 펄럭펄럭 휘날리게 했다."
+       ]
+      }
+     ],
+     "fit": "망대 돛대 옆, 높은 곳",
+     "glow": 0
+    },
+    {
+     "id": "pir-map-table",
+     "n": "보물 지도 탁자",
+     "k": "꼬마 해적 놀이터",
+     "d": "나무 탁자 위에 빨간 X 표가 그려진 보물 지도와 황동 나침반이 펼쳐져 있어요. 다 같이 머리를 맞대고 보물 찾기 작전을 짜는 자리예요.",
+     "px": [
+      "....kkkkkkkkkkkkkkkkkkkkk...",
+      ".kkkcdCCCCCCCCCCCCCddGGggkk.",
+      "kWWWcdCCCdCCCdCrrCCddgCrhWWk",
+      "kwwwcdCdCCCdCCCrrCCddggghwwk",
+      "kwwwwdcccccccccccccddwwwwwwk",
+      "kwwwwwwwwwwwwwwwwwwwwwwwwwwk",
+      "kvvvvvvvvvvvvvvvvvvvvvvvvvvk",
+      "kVVVVVVVVVVVVVVVVVVVVVVVVVVk",
+      ".kkwvkkkkkkkkkkkkkkkkkkVVkk.",
+      "..kwvkkVVk........kVVkkVVk..",
+      "..kwvkkVVk........kVVkkVVk..",
+      "..kwvkkVVkkkkkkkkkkVVkkVVk..",
+      "..kwvvvVVvvvvvvvvvvVVvvVVk..",
+      "..kwvkkVVkkkkkkkkkkVVkkVVk..",
+      "..kwvkkVVk........kVVkkVVk..",
+      "..kwvk.kk..........kk.kVVk..",
+      "..kwvk................kVVk..",
+      "...kk..................kk..."
+     ],
+     "pal": {
+      "C": "#f6ecd2",
+      "G": "#ffe48e",
+      "V": "#5e3c22",
+      "W": "#e0b47a",
+      "c": "#dccca2",
+      "d": "#a8966e",
+      "g": "#e2b23e",
+      "h": "#a87a28",
+      "k": "#20202c",
+      "r": "#b8403a",
+      "v": "#8a5a32",
+      "w": "#b8844c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "탁자 앞에 서서 보물 지도를 골똘히 들여다봐요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "보물 지도 탁자 앞에서 빨간 X 표를 골똘히 들여다봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "탁자 위로 올라가 지도 위를 걸으며 X 표를 찾아요",
+       "x": {
+        "at": "top",
+        "m": "climb walk"
+       },
+       "l": [
+        "탁자 위로 올라가 보물 지도 위를 아장아장 걸으며 X 표를 찾았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "탁자 밑에 쏙 들어가 숨어요",
+       "x": {
+        "at": [
+         0.5,
+         0.95
+        ],
+        "m": "hide",
+        "back": true
+       },
+       "l": [
+        "보물 지도 탁자 밑에 쏙 들어가 숨었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "탁자 다리에 기대어 보물 꿈을 꾸며 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "탁자 다리에 기대어 보물 상자를 여는 꿈을 꾸며 졸았다."
+       ]
+      }
+     ],
+     "fit": "조타륜 옆, 필드 가운데",
+     "glow": 0
+    },
+    {
+     "id": "pir-rope-net",
+     "n": "밧줄 그물 오르기",
+     "k": "꼬마 해적 놀이터",
+     "d": "굵은 나무 틀에 밧줄 그물을 마름모 모양으로 엮어 걸었어요. 해적선 돛대 그물처럼 매듭마다 발을 걸고 꼭대기까지 오를 수 있어요.",
+     "px": [
+      "..kkk....................kkk..",
+      ".kwwwkkkkkkkkkkkkkkkkkkkkwwwk.",
+      "kWWWWWWWWWWWWWWWWWWWWWWWWWWWWk",
+      "kwwwwwwwwwwwwwwwwwwwwwwwwwwwwk",
+      "kvvvpPpPpPpPpPpPpPpPpPpPvvvvvk",
+      ".kWwvkkkkkkkkkkkkkkkkkkkkWwvk.",
+      ".kWwvk...p...p...p...p..kWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk.o...o...o...o...pkWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk...o...o...o...o..kWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk.o...o...o...o...pkWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk...o...o...o...o..kWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk.o...o...o...o...pkWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk...o...o...o...o..kWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk.o...o...o...o...pkWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk...o...o...o...o..kWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk.o...o...o...o...pkWwvk.",
+      ".kWwvkp.p.p.p.p.p.p.p.p.kWwvk.",
+      ".kWwvk...p...p...p...p..kWwvk.",
+      ".kWwvk..................kWwvk.",
+      ".kWwvk..................kWwvk.",
+      "..kkk....................kkk.."
+     ],
+     "pal": {
+      "P": "#ecd49c",
+      "W": "#e0b47a",
+      "k": "#20202c",
+      "o": "#8e7444",
+      "p": "#c4a462",
+      "v": "#8a5a32",
+      "w": "#b8844c"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "그물 매듭에 발을 걸고 꼭대기 나무틀까지 기어 올라가요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "밧줄 그물 매듭에 발을 걸고 꼭대기 나무틀까지 영차영차 올라갔다."
+       ]
+      },
+      {
+       "w": "작은 벌레 타입",
+       "a": "그물 한가운데 매달려 실을 뽑듯 오르내려요",
+       "x": {
+        "at": [
+         0.5,
+         0.5
+        ],
+        "m": "bob"
+       },
+       "l": [
+        "밧줄 그물 한가운데 매달려 대롱대롱 오르내렸다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "그물 꼭대기 나무틀에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "그물 꼭대기 나무틀에 날아와 앉아 날개를 접었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "그물 뒤로 가서 마름모 틈으로 얼굴을 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.6
+        ],
+        "m": "win",
+        "back": true
+       },
+       "l": [
+        "밧줄 그물 뒤에서 마름모 틈으로 얼굴을 쏙 내밀었다."
+       ]
+      }
+     ],
+     "fit": "망대 돛대 옆, 넓은 풀밭",
+     "glow": 0
+    },
+    {
+     "id": "pir-lantern",
+     "n": "선실 랜턴",
+     "k": "꼬마 해적 놀이터",
+     "d": "선실에 걸어 두던 무쇠 랜턴을 바닥에 내려놓았어요. 유리 안 작은 불꽃이 밤이 되면 둘레를 따뜻한 귤빛으로 밝혀요.",
+     "px": [
+      "....kkkk....",
+      "...kmmnnk...",
+      "..kmmkknnk..",
+      ".kmmkkkknnk.",
+      ".knmmmmmmnk.",
+      ".knnnnnnnnk.",
+      "kNNNNNNNNNNk",
+      ".kNyynnyyNk.",
+      ".kNYYynyyNk.",
+      ".kNYYeeyyNk.",
+      ".kNYYeeyyNk.",
+      ".kNYYxeyyNk.",
+      ".knnnnnnnnk.",
+      ".kNYYnnyyNk.",
+      ".kNYYnnyyNk.",
+      ".kNYYnnyyNk.",
+      ".kNYYnnyyNk.",
+      ".kNYYnnyyNk.",
+      ".kNyynnyyNk.",
+      "kmmmmmmmmmmk",
+      "knnnnnnnnnnk",
+      "kNNNNNNNNNNk",
+      ".kNNkkkkNNk.",
+      ".kNNk..kNNk.",
+      "..kk....kk.."
+     ],
+     "pal": {
+      "N": "#454a5c",
+      "Y": "#fff6c0",
+      "e": "#f09a3a",
+      "k": "#20202c",
+      "m": "#9ea4b4",
+      "n": "#6a7084",
+      "x": "#d0542e",
+      "y": "#ffd462"
+     },
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "랜턴 옆에 앉아 불꽃을 쬐며 함께 일렁여요",
+       "x": {
+        "at": "side",
+        "an": "Sleep",
+        "fx": "glow"
+       },
+       "l": [
+        "선실 랜턴 옆에 앉아 따뜻한 불빛을 쬐며 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "작은 벌레 타입 / 작은 날갯짓하는 포켓몬",
+       "a": "랜턴 불빛 둘레를 빙빙 날아다녀요",
+       "x": {
+        "m": "circ flap"
+       },
+       "l": [
+        "선실 랜턴 불빛 둘레를 빙글빙글 날아다녔다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "랜턴 앞에 앉아 불빛을 바라보며 쉬어요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "선실 랜턴 앞에 앉아 일렁이는 불빛을 가만히 바라봤다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "랜턴에 다가왔다가 뜨거워서 슬금슬금 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "선실 랜턴에 다가갔다가 뜨거워서 슬금슬금 물러났다."
+       ]
+      }
+     ],
+     "fit": "갑판 상자 위, 밤에 길목",
+     "glow": 1
+    }
+   ]
+  },
+  {
    "at": 1796251686252,
    "theme": "꼬마 산장 등산로",
    "note": "오늘은 겨울 산행 느낌으로 숲속에 꼬마 등산로를 냈어요! 정상 표지석·소원 돌탑·전망 방위판으로 꼭대기 풍경을, 출렁다리·케이블카로 건너고 타는 재미를 담았어요. 케이블카 곤돌라는 바람에 혼자 살랑 흔들려요.",
