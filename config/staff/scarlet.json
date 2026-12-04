@@ -1,6 +1,1016 @@
 {
  "days": [
   {
+   "at": 1796424417143,
+   "theme": "숲속 꼬마 우주 기지",
+   "note": "오늘은 숲속에 꼬마 우주 기지를 차려 봤어요! 로켓·착륙선·탐사차처럼 실루엣만 봐도 우주인 걸 알 수 있게 그렸고, 관제 콘솔과 비행접시는 밤에 불빛이 나요. 깃발엔 몬스터볼 무늬를 넣었어요.",
+   "items": [
+    {
+     "id": "spc-rocket",
+     "n": "꼬마 로켓",
+     "k": "놀이",
+     "d": "빨간 뾰족 머리에 둥근 창이 난 하얀 꼬마 로켓이에요. 날개 세 장으로 버티고 서서 금방이라도 쏘아 올라갈 것 같아요.",
+     "px": [
+      "..........k.........",
+      ".........kk.........",
+      ".........kk.........",
+      "........kzGk........",
+      "........kFGk........",
+      ".......kFFGGk.......",
+      ".......kFFGGk.......",
+      "......kEFFFGHk......",
+      "......kEFFFGHk......",
+      ".....kEFFFFGGHk.....",
+      ".....kABBBBCCDk.....",
+      ".....kAzBBBCCDk.....",
+      ".....kAzBBBCCDk.....",
+      ".....kABBBBCCDk.....",
+      ".....kEFFFFGGHk.....",
+      ".....kEFFFFGGHk.....",
+      ".....kABBBBCCDk.....",
+      ".....kABOOOOCDk.....",
+      ".....kAOIIJLODk.....",
+      ".....kAOJzLMODk.....",
+      "....kAAOLLLMODDk....",
+      "....kAABOOOOCDDk....",
+      "...kGAABBBBCCDDGk...",
+      "...kGBBCCCCDDDFGk...",
+      "..kFGGABBBBCCDFGGk..",
+      "..kFGGkBBBBCCkFGGk..",
+      ".kFFGk.kSSSTk.kGGHk.",
+      ".kFFGkkSSUUTTkkGGHk.",
+      ".kFkk.kSSUUTTk.kGHk.",
+      ".kk...kSSUUTTk..kkk.",
+      ".k...kkkkUUkkkk...k.",
+      ".........kk........."
+     ],
+     "pal": {
+      "A": "#f6f2ea",
+      "B": "#dcd6cc",
+      "C": "#aeaab0",
+      "D": "#7a7884",
+      "E": "#f08a66",
+      "F": "#d6523e",
+      "G": "#a03a34",
+      "H": "#6e2a2e",
+      "I": "#d4f2f4",
+      "J": "#86c8dc",
+      "L": "#4c8cb4",
+      "M": "#2f5c86",
+      "O": "#eebc52",
+      "S": "#a2aabb",
+      "T": "#6e778c",
+      "U": "#484e64",
+      "k": "#20202c",
+      "z": "#ffffff"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "로켓 둥근 창 안에 들어가 얼굴을 내밀고 바깥을 내다봐요",
+       "x": {
+        "at": [
+         0.5,
+         0.62
+        ],
+        "m": "win",
+        "back": true
+       },
+       "l": [
+        "꼬마 로켓 둥근 창에 얼굴을 쏙 내밀고 우주를 내다보는 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "로켓 뾰족한 꼭대기에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "꼬마 로켓 뾰족한 꼭대기에 날아와 앉아 날개를 접었다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "로켓 밑에서 불꽃 기술을 쓰며 발사 흉내를 내요",
+       "x": {
+        "at": [
+         0.5,
+         1
+        ],
+        "m": "skill"
+       },
+       "l": [
+        "꼬마 로켓 밑에서 불꽃을 뿜으며 \"3, 2, 1, 발사!\" 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "큰 격투·노말 타입",
+       "a": "로켓을 몸으로 밀어 하늘로 올려 보내려 해요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "꼬마 로켓을 끙차 밀어 하늘로 올려 보내려 힘을 썼다."
+       ]
+      }
+     ],
+     "fit": "넓은 풀밭 가운데"
+    },
+    {
+     "id": "spc-lander",
+     "n": "달 착륙선",
+     "k": "놀이",
+     "d": "금빛 포일로 싼 몸통에 다리 네 개가 달린 달 착륙선이에요. 위쪽 조종실에 작은 창이 있어요.",
+     "px": [
+      "...........kkkkkk.kkk.......",
+      ".........kkRRSSSTkTk........",
+      "........kRRRRSSSTTTk........",
+      "........kSSIILLLLTUk........",
+      "........kSSLLLLLLTUk........",
+      "........kTTTTTTTTUUk........",
+      ".......kNTTTTTTUUUUk........",
+      "......kNNNOOOOOOPPPPk.......",
+      "......kNNNOOOOONPPPPQk......",
+      "......kNNNPOOOOOPPPPQk......",
+      "......kNNNOOOOOOPPPPQk......",
+      "......kNNNOOOOOOPPNPQk......",
+      "......kNNNOONPOOPPPPQk......",
+      "......kNNNOOOOOOPPPPQk......",
+      "......kNNNNPOOOOPNPPk.......",
+      ".......kNkOOOOOOPPPPk.......",
+      "......kTk.kSSSSTTTTUUk......",
+      "......kTk.kSSSSTTTTkUk......",
+      "....kkTk..kSSSSTTTk.kUkk....",
+      "....kTk..kRSkkkkTTk..kUk....",
+      "...kTk...kSk....kTk...kUk...",
+      "...kTk...kSk....kTk...kUk...",
+      "kkkXXk..kWWXk..kWWXk..kWWkkk",
+      "kWWXXk..kWWXk..kWWXk..kWWXXk",
+      "kkkkkk..kkkkk..kkkkk..kkkkkk",
+      "............................"
+     ],
+     "pal": {
+      "I": "#d4f2f4",
+      "L": "#4c8cb4",
+      "N": "#ffe49a",
+      "O": "#eebc52",
+      "P": "#bc8834",
+      "Q": "#7e5828",
+      "R": "#d6dae2",
+      "S": "#a2aabb",
+      "T": "#6e778c",
+      "U": "#484e64",
+      "W": "#56566a",
+      "X": "#40404e",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "착륙선 다리 사이 밑으로 들어가 숨어요",
+       "x": {
+        "at": [
+         0.5,
+         0.95
+        ],
+        "m": "hide",
+        "back": true
+       },
+       "l": [
+        "달 착륙선 다리 사이로 쏙 들어가 숨었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "다리를 타고 조종실까지 올라가 창으로 얼굴을 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.2
+        ],
+        "m": "climb win",
+        "back": true
+       },
+       "l": [
+        "달 착륙선 다리를 타고 올라가 조종실 창으로 얼굴을 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "안테나 옆 조종실 지붕에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "달 착륙선 조종실 지붕에 날아와 앉아 안테나를 콕콕 쪼았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "착륙선 다리에 등을 기대고 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "달 착륙선 다리에 기대어 달나라 꿈을 꾸며 졸았다."
+       ]
+      }
+     ],
+     "fit": "로켓 옆, 넓은 곳"
+    },
+    {
+     "id": "spc-rover",
+     "n": "달 탐사차",
+     "k": "놀이",
+     "d": "바퀴 여섯 개와 파란 태양판, 카메라 기둥이 달린 달 탐사차예요. 앞쪽엔 작은 접시 안테나가 있어요.",
+     "px": [
+      "...................kkkkkkk....",
+      ".....kkkk..........kJJSTTk....",
+      "....kAABCk.........kJJSTTk....",
+      "...kBBBBCDk........kkSSkkk....",
+      "....kCCCDk...........kk.......",
+      ".....kDRk............kk.......",
+      ".....kiRmkkkkkkkkk...kk.......",
+      ".....kiRmjjmjlmlmk...kk.......",
+      "...kkAAABBBBBBBBBCkkkRUkkkk...",
+      "...kAAAABBBBBBBBBCCCCCCDDDk...",
+      "...kAAAABBBBBBBBBCCCCCCDDDk...",
+      "...kNNNNOOOOOOOOOPPPPPPQQQk...",
+      "...kNWWWXNOOOWWWXNPPPWWWXQk...",
+      "...kVVVWWXOOVVVWWXPPVVVWWXk...",
+      "...kVVSSWXYWVVSSWXYWVVSSWXk...",
+      "...kWSSSSXYWWSSSSXYWWSSSSXk...",
+      "...kWSSSSXYWWSSSSXYWWSSSSXk...",
+      "...kXXSSXYkkXXSSXYkkXXSSXYk...",
+      "....kXXYYk..kXXYYk..kXXYYk....",
+      ".....kkkk....kkkk....kkkk....."
+     ],
+     "pal": {
+      "A": "#f6f2ea",
+      "B": "#dcd6cc",
+      "C": "#aeaab0",
+      "D": "#7a7884",
+      "J": "#86c8dc",
+      "N": "#ffe49a",
+      "O": "#eebc52",
+      "P": "#bc8834",
+      "Q": "#7e5828",
+      "R": "#d6dae2",
+      "S": "#a2aabb",
+      "T": "#6e778c",
+      "U": "#484e64",
+      "V": "#76768a",
+      "W": "#56566a",
+      "X": "#40404e",
+      "Y": "#30303a",
+      "i": "#9cc4f0",
+      "j": "#5a8ad0",
+      "k": "#20202c",
+      "l": "#3c62a6",
+      "m": "#2a4474"
+     },
+     "acts": [
+      {
+       "w": "큰 격투·노말 타입",
+       "a": "탐사차를 뒤에서 밀어 바퀴를 굴려요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "달 탐사차를 뒤에서 밀어 바퀴 여섯 개를 데굴데굴 굴렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "태양판 위에 올라가 앉아 햇볕을 쬐어요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "달 탐사차 태양판 위에 올라가 앉아 햇볕을 쬐었다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "탐사차 옆에서 전기 기술을 써서 불빛이 켜지게 해요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "달 탐사차에 찌릿 전기를 넣어 카메라 불빛을 켰다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "카메라 기둥 앞에 서서 빙글 돌며 사진 찍히는 흉내를 내요",
+       "x": {
+        "at": "front",
+        "an": "Rotate"
+       },
+       "l": [
+        "달 탐사차 카메라 앞에서 빙글 돌며 포즈를 잡았다."
+       ]
+      }
+     ],
+     "fit": "달 깃발 바위 옆"
+    },
+    {
+     "id": "spc-helmet",
+     "n": "우주인 헬멧",
+     "k": "놀이",
+     "d": "바닥에 놓인 커다란 하얀 우주인 헬멧이에요. 금테 두른 파란 유리창이 반짝여요.",
+     "px": [
+      "......................",
+      ".......kkkkkkkk.......",
+      ".....kkABBBBBBCkk.....",
+      "....kAAAABBBBBBCCk....",
+      "...kAzAAAABBBBBCCFk...",
+      "..kAAAAPPPPPPPPCCCCk..",
+      "..kAAAPIIIJJJJLPCCCk..",
+      ".kBBAPIzzIJJJJLLPCCDk.",
+      ".kBBPJIzIIJJJJLLMPCDk.",
+      ".kBBPJJJJJJJJLLLMPDDk.",
+      ".kBBPJJJJJJJLLLLMPDDk.",
+      ".kBBPJJJJJLLLLLMMPDDk.",
+      ".kBBBPLLLLLLLMMMPDDDk.",
+      ".kCCBBPLLLLMMMMPDDDDk.",
+      "..kCCCCPPPPPPPPDDDDk..",
+      "..kCCCCCCCCCCCDDDDDk..",
+      "...kCCCCCCCCDDDDDDk...",
+      "...kRRSSSSSSTTTTUUk...",
+      "...kRRSSSSSSTTTTUUk...",
+      "...kUUUUUUUUUUUUUUk...",
+      "...kRRSSRSSSRTTTRUk...",
+      "...kkkkkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "A": "#f6f2ea",
+      "B": "#dcd6cc",
+      "C": "#aeaab0",
+      "D": "#7a7884",
+      "F": "#d6523e",
+      "I": "#d4f2f4",
+      "J": "#86c8dc",
+      "L": "#4c8cb4",
+      "M": "#2f5c86",
+      "P": "#bc8834",
+      "R": "#d6dae2",
+      "S": "#a2aabb",
+      "T": "#6e778c",
+      "U": "#484e64",
+      "k": "#20202c",
+      "z": "#ffffff"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "헬멧 뒤로 가서 유리창 안으로 얼굴을 쏙 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.5
+        ],
+        "m": "win",
+        "back": true
+       },
+       "l": [
+        "우주인 헬멧 유리창 안에 얼굴을 쏙 넣고 우주인 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "헬멧 꼭대기에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "우주인 헬멧 꼭대기에 날아와 앉아 동글동글 굴러떨어질 뻔했다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "헬멧 유리창에 비친 자기 얼굴을 들여다봐요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "우주인 헬멧 유리창에 비친 자기 얼굴을 신기한 듯 들여다봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "헬멧 뒤에 숨었다가 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "우주인 헬멧 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "fit": "로켓 앞"
+    },
+    {
+     "id": "spc-console",
+     "n": "관제 콘솔",
+     "k": "놀이",
+     "d": "초록 화면 두 개와 알록달록 버튼이 있는 우주 관제 콘솔이에요. 화면에 파동과 레이더가 비쳐요.",
+     "px": [
+      "..........................",
+      "..kkkkkkkkkkkkkkkkkkkkkk..",
+      "..kRRRRSSSSSSSSTTTTTUUUk..",
+      "..kRaabbbcddSSaadddcddUk..",
+      "..kRadbbbcddSSaddbadddUk..",
+      "..kRaabbbdddSSadbabdddUk..",
+      "..kRaadbdcddSSaddbddddUk..",
+      "..kRaabdbcddSSaadddcddUk..",
+      "..kRaabbbcddSSaabbbcddUk..",
+      "..kRRRRSSSSSWWSTTTTTUUUk..",
+      "..kRRRRSSSSSWWSTTTTTUUUk..",
+      "..kRRRRSSSSSWWSTTTTTUUUk..",
+      ".kAAABBBBBBBBBBCCCCCCCDk..",
+      "kAAAFGBfgBjlBBBbcCFGCfgk..",
+      "kkAAABBBBBBBBBBCCCCCCCDDk.",
+      "..kSSSSTTTTTTTTUUUUUUUUk..",
+      "..kSSSSTTTTTTTTUUUUUUUUk..",
+      "..kSSUUUUTTTTTTUUUUUUUUk..",
+      "..kSSUUUUTTTTTTUUUUUUUUk..",
+      "..kSSUUUUTTTTTTUUUUUUUUk..",
+      "..kSSUUUUTTTTTTUUUUUUUUk..",
+      "..kkkkkkkkkkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "A": "#f6f2ea",
+      "B": "#dcd6cc",
+      "C": "#aeaab0",
+      "D": "#7a7884",
+      "F": "#d6523e",
+      "G": "#a03a34",
+      "R": "#d6dae2",
+      "S": "#a2aabb",
+      "T": "#6e778c",
+      "U": "#484e64",
+      "W": "#56566a",
+      "a": "#d4ffb8",
+      "b": "#88e07a",
+      "c": "#4aa860",
+      "d": "#2e6e48",
+      "f": "#ffe066",
+      "g": "#f0b43c",
+      "j": "#5a8ad0",
+      "k": "#20202c",
+      "l": "#3c62a6"
+     },
+     "glow": 1,
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "콘솔 앞에 서서 버튼을 콕콕 누르며 빙글 돌아요",
+       "x": {
+        "at": "front",
+        "an": "Rotate"
+       },
+       "l": [
+        "관제 콘솔 버튼을 콕콕 누르며 \"발사 준비 완료!\" 하듯 빙글 돌았다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "콘솔 옆에서 전기 기술을 써서 화면을 번쩍 켜요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "관제 콘솔에 전기를 찌릿 넣어 화면을 번쩍 켰다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "콘솔 책상 위로 올라가 화면을 들여다봐요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "관제 콘솔 위로 올라가 레이더 화면을 뚫어지게 들여다봤다."
+       ]
+      },
+      {
+       "w": "작은 벌레 타입 / 작은 날갯짓하는 포켓몬",
+       "a": "화면 불빛 둘레를 빙빙 날아다녀요",
+       "x": {
+        "m": "circ flap"
+       },
+       "l": [
+        "관제 콘솔 화면 불빛 둘레를 빙글빙글 날아다녔다."
+       ]
+      }
+     ],
+     "fit": "로켓 옆, 밤"
+    },
+    {
+     "id": "spc-fuel-tank",
+     "n": "로켓 연료 탱크",
+     "k": "놀이",
+     "d": "빨간 줄무늬 두 개가 감긴 둥근 하얀 연료 탱크예요. 가운데 계기판 바늘이 가득 찬 쪽을 가리켜요.",
+     "px": [
+      ".......kkkk.......",
+      ".....kkFFFGkk.....",
+      "....kAARSTUBCk....",
+      "...kAAAABBBBCCk...",
+      "..kBAAAABBBBCCDk..",
+      "..kBBBBBBBBCCCDk..",
+      "..kAABBBBBCCCCDk..",
+      "..kAzBBBBBCCCCDk..",
+      "..kAzBBBBBCCCCDk..",
+      "..kEEFFFFFGGGGHk..",
+      "..kEEFFFFFGGGGHk..",
+      "..kAABBBBBCCCCDk..",
+      "..kAzBRRRRCCCCDk..",
+      "..kAARAAAGRCCCDk..",
+      "..kAARAAGARCCCDk..",
+      "..kAARAAAARCCCDk..",
+      "..kAABRRRRCCCCDk..",
+      "..kAABBBBBCCCCDk..",
+      "..kAABBBBBCCCCDk..",
+      "..kEEFFFFFGGGGHk..",
+      "..kEEFFFFFGGGGHk..",
+      "..kAABBBBBCCCCDk..",
+      "..kAABBBBBCCCCDk..",
+      "..kAABkkkkkkCCDk..",
+      "...kSk......kSk...",
+      "...kSk......kSk...",
+      "...kSk......kSk...",
+      "...kkk......kkk..."
+     ],
+     "pal": {
+      "A": "#f6f2ea",
+      "B": "#dcd6cc",
+      "C": "#aeaab0",
+      "D": "#7a7884",
+      "E": "#f08a66",
+      "F": "#d6523e",
+      "G": "#a03a34",
+      "H": "#6e2a2e",
+      "R": "#d6dae2",
+      "S": "#a2aabb",
+      "T": "#6e778c",
+      "U": "#484e64",
+      "k": "#20202c",
+      "z": "#ffffff"
+     },
+     "acts": [
+      {
+       "w": "큰 격투·바위·강철 타입",
+       "a": "탱크를 두 팔로 끌어안고 들어 올리려 힘을 줘요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "연료 탱크를 끌어안고 끙차 들어 올리려 힘을 썼다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "탱크 꼭대기 밸브에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "연료 탱크 꼭대기 밸브에 날아와 앉아 주위를 살폈다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "탱크에 등을 기대고 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "연료 탱크에 등을 기대고 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "탱크 짧은 다리 사이 밑에 숨어요",
+       "x": {
+        "at": [
+         0.5,
+         0.95
+        ],
+        "m": "hide",
+        "back": true
+       },
+       "l": [
+        "연료 탱크 다리 사이 그늘에 쏙 숨었다."
+       ]
+      }
+     ],
+     "fit": "로켓 옆"
+    },
+    {
+     "id": "spc-gyro",
+     "n": "무중력 훈련 바퀴",
+     "k": "놀이",
+     "d": "빨간 큰 고리 안에 노란 고리가 돌고, 한가운데 파란 자리가 있는 우주인 훈련 바퀴예요.",
+     "px": [
+      "............................",
+      "............................",
+      "............................",
+      ".........kkkkkkkkkk.........",
+      "........kEEFFFFFFFGk........",
+      "......kkEEkkkkkkkkGGkk......",
+      "......kEEk........kGGk......",
+      ".....kEEk..........kGGk.....",
+      "....kEEk............kGGk....",
+      "....kFk..kkkkkkkkkk..kGk....",
+      "...kFFekkeeeiiiiifgkkgGHk...",
+      "...kfeekkkkkijjlmkkkkgghk...",
+      "...kffk.....kRRlk....khhk...",
+      "..kffk......kRRRk.....khhk..",
+      "..kgffk.....kRRlk....khhhk..",
+      "..kFgggkkkkkijjlmkkkkhhhHk..",
+      "..kGGFgkkgggijjlmhhkkhHHHk..",
+      "..kUGGk..kkkkkkkkkk..kHHSk..",
+      "..kUkGGk............kHHkSk..",
+      "..kk.kGGk..........kHHk.kk..",
+      "..kk..kGGk........kHHk..kk..",
+      "..kk..kkGGkkkkkkkkHHkk..kk..",
+      "..kk....kHHHHHHHHHHk....kk..",
+      "..kk.....kkkkkkkkkk.....kk..",
+      "..kk....................kk..",
+      "..kk..kkkkkkkkkkkkkkk...kk..",
+      ".....kRRSSSSSSSSTTTTTk......",
+      "....kRRRSSSSSSSSTTTTTUk.....",
+      "...kkkkkkkkkkkkkkkkkkkkk....",
+      "............................"
+     ],
+     "pal": {
+      "E": "#f08a66",
+      "F": "#d6523e",
+      "G": "#a03a34",
+      "H": "#6e2a2e",
+      "R": "#d6dae2",
+      "S": "#a2aabb",
+      "T": "#6e778c",
+      "U": "#484e64",
+      "e": "#fff6c0",
+      "f": "#ffe066",
+      "g": "#f0b43c",
+      "h": "#b8802c",
+      "i": "#9cc4f0",
+      "j": "#5a8ad0",
+      "k": "#20202c",
+      "l": "#3c62a6",
+      "m": "#2a4474"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "가운데 파란 자리까지 기어 올라가 비틀비틀 균형을 잡아요",
+       "x": {
+        "at": [
+         0.5,
+         0.55
+        ],
+        "m": "climb wobble"
+       },
+       "l": [
+        "무중력 훈련 바퀴 가운데 자리에 올라가 비틀비틀 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "큰 격투·노말 타입",
+       "a": "바퀴를 손으로 밀어 빙글 돌려요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "무중력 훈련 바퀴를 힘껏 밀어 빙글빙글 돌렸다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "고리 둘레를 빙빙 돌며 떠다녀요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "무중력 훈련 바퀴 둘레를 빙빙 돌며 둥실둥실 떠다녔다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "바퀴 앞에 서서 빙글 돌며 훈련 흉내를 내요",
+       "x": {
+        "at": "front",
+        "an": "Rotate"
+       },
+       "l": [
+        "무중력 훈련 바퀴 앞에서 빙글빙글 돌며 우주인 훈련 흉내를 냈다."
+       ]
+      }
+     ],
+     "fit": "놀이터 쪽"
+    },
+    {
+     "id": "spc-moon-flag",
+     "n": "달 깃발 바위",
+     "k": "놀이",
+     "d": "곰보 구멍이 난 회색 달 바위에 몬스터볼 무늬 깃발이 꽂혀 있어요.",
+     "px": [
+      "...........kk...........",
+      "...........kS...........",
+      "...........kSkkkkkkk....",
+      "...........kSkEFFFFGkkk.",
+      "...........kSkEFFAFGGHk.",
+      "...........kSkEFAAAGGHk.",
+      "...........kSkYAAYYAYYk.",
+      "...........kSkABAAACCDk.",
+      "...........kSkABBABCCDk.",
+      "...........kSkABBBBCCDk.",
+      "...........kS.kkkkkkkkk.",
+      "...........kS...........",
+      "...........kS...........",
+      "...........kS...........",
+      "...........kS...........",
+      "...........kS...........",
+      "...........kS...........",
+      "...........kS...........",
+      ".......kkkkkSkkkk.......",
+      "....kkknnnokSooopkkk....",
+      "...knnnnnnnoooooopppk...",
+      "..knnnnnnnnooooooppppk..",
+      ".koonnnnnnooooqqnqqppqk.",
+      ".kooooqqooooooqqqqqpqqk.",
+      ".kooqqnqqqooooppppppqqk.",
+      ".kooqqqqqqopppppppqqqqk.",
+      "..kpppqqpppppppppqqqqk..",
+      "...kpppppppqqqqqqqqqk...",
+      "....kkkqqqqqqqqqqkkk....",
+      ".......kkkkkkkkkk......."
+     ],
+     "pal": {
+      "A": "#f6f2ea",
+      "B": "#dcd6cc",
+      "C": "#aeaab0",
+      "D": "#7a7884",
+      "E": "#f08a66",
+      "F": "#d6523e",
+      "G": "#a03a34",
+      "H": "#6e2a2e",
+      "Y": "#30303a",
+      "k": "#20202c",
+      "n": "#dcd8d0",
+      "o": "#b4aea6",
+      "p": "#88827e",
+      "q": "#5c5858",
+      "S": "#a2aabb"
+     },
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "깃대 꼭대기에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "달 깃발 깃대 꼭대기에 날아와 앉아 바람을 맞았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "바위 위에 올라가 깃발 옆에서 빙글 돌며 만세를 해요",
+       "x": {
+        "at": [
+         0.3,
+         0.62
+        ],
+        "m": "climb",
+        "an": "Rotate"
+       },
+       "l": [
+        "달 바위 위에 올라가 깃발 옆에서 \"달에 왔다!\" 하듯 빙글 돌았다."
+       ]
+      },
+      {
+       "w": "바위·땅 타입",
+       "a": "곰보 구멍에 앉아 몸을 비비며 쉬어요",
+       "x": {
+        "at": "front",
+        "an": "Sleep"
+       },
+       "l": [
+        "달 바위 곰보 구멍 옆에 앉아 몸을 비비며 쉬었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "바위 뒤에 숨어 고개만 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "달 바위 뒤에 숨어 고개만 빼꼼 내밀었다."
+       ]
+      }
+     ],
+     "fit": "바위 옆, 맨땅"
+    },
+    {
+     "id": "spc-ufo",
+     "n": "꼬마 비행접시",
+     "k": "놀이",
+     "d": "동그란 유리 지붕을 쓴 은빛 비행접시예요. 가장자리에 노란 불빛이 빙 둘러 켜져 있어요.",
+     "px": [
+      "..............................",
+      "..............................",
+      "...........kkkkkkkk...........",
+      "..........kIIzJJJLLk..........",
+      ".........kIIzIJJJJLLk.........",
+      ".........kIzIIJJJLLLk.........",
+      ".........kJIIJJJJLLLk.........",
+      "........kJJJJJJJJLLLMk........",
+      "......kkRJJJJJJJLLLMMTkk......",
+      "...kkkRRRLLJJLLLLLMMMTTTkkk...",
+      ".kkSRRRRRRRRRSSSSSSSSTTTTTUkk.",
+      ".kSSSSSSSSSSSSSSSSSTTTTTTTUUk.",
+      ".kSSSSSSSSSSSSSSSTTTTTTTUUUUk.",
+      ".kkfgTTfgTTfgTTfgTTfgTTfgTTkk.",
+      "...kkkTTTTTTTTTTTTUUUUUUkkk...",
+      "......kkUUkkkkUUUkkkkUUk......",
+      "........kk....kTk....kk.......",
+      ".......kk.....kTk.....kk......",
+      "......kk......kTk.....kk......",
+      "......kk......kTk......kk.....",
+      "...kkkXXk.....kTk....kkWXkk...",
+      "...kkkkkk...kkkkkk...kkkkkk..."
+     ],
+     "pal": {
+      "I": "#d4f2f4",
+      "J": "#86c8dc",
+      "L": "#4c8cb4",
+      "M": "#2f5c86",
+      "R": "#d6dae2",
+      "S": "#a2aabb",
+      "T": "#6e778c",
+      "U": "#484e64",
+      "W": "#56566a",
+      "X": "#40404e",
+      "f": "#ffe066",
+      "g": "#f0b43c",
+      "k": "#20202c",
+      "z": "#ffffff"
+     },
+     "glow": 1,
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "비행접시 밑에 들어가 숨어요",
+       "x": {
+        "at": [
+         0.5,
+         0.95
+        ],
+        "m": "hide",
+        "back": true
+       },
+       "l": [
+        "꼬마 비행접시 밑에 쏙 들어가 외계인처럼 숨었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "유리 지붕 뒤로 올라가 얼굴을 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.3
+        ],
+        "m": "climb win",
+        "back": true
+       },
+       "l": [
+        "꼬마 비행접시 유리 지붕 안에서 얼굴을 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "비행접시 둘레를 빙빙 돌며 떠다녀요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "꼬마 비행접시 둘레를 빙빙 돌며 함께 날아다니는 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "에스퍼·고스트 타입",
+       "a": "비행접시 앞에서 나타났다 사라졌다 해요",
+       "x": {
+        "at": "front",
+        "m": "blink"
+       },
+       "l": [
+        "꼬마 비행접시 앞에서 스르르 사라졌다 나타나 깜짝 놀라게 했다."
+       ]
+      }
+     ],
+     "fit": "숲 가장자리, 밤"
+    },
+    {
+     "id": "spc-food-crate",
+     "n": "우주 식량 상자",
+     "k": "먹이",
+     "d": "알록달록 뚜껑을 단 은빛 튜브가 꽂힌 하얀 우주 식량 상자예요. 옆엔 별 그림 딱지가 붙어 있어요.",
+     "px": [
+      "........kkk...........",
+      "....kkk.kfk.....kkk...",
+      "....kFk.kSk.kkk.kjk...",
+      "....kSk.kSk.kbk.kSk...",
+      "....kSk.kSk.kSk.kSk...",
+      "....kSk.kSk.kSk.kSk...",
+      "kkkkBCCkCCCkCDDkDDDkkk",
+      "kBBBBCCCCCCCCDDDDDDDDk",
+      "kBBBBCCCCCCCCDDDDDDDDk",
+      ".kAAABBBBBBBBCCCCCDDk.",
+      ".kAAABBBBBBBBCCCCCDDk.",
+      ".kAjjfffjjjBBFFFFFFDk.",
+      ".kAjjfffjjjBBFFFFFFDk.",
+      ".kAjjfffjjjBBCCCCCDDk.",
+      ".kAjjfffjjjBBDDDDDDDk.",
+      ".kAjjjjjjjjBBCCCCCDDk.",
+      ".kAAABBBBBBBBDDDDCDDk.",
+      ".kkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "A": "#f6f2ea",
+      "B": "#dcd6cc",
+      "C": "#aeaab0",
+      "D": "#7a7884",
+      "F": "#d6523e",
+      "S": "#a2aabb",
+      "b": "#88e07a",
+      "f": "#ffe066",
+      "j": "#5a8ad0",
+      "k": "#20202c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "상자 앞에 앉아 튜브를 쪽쪽 짜 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "우주 식량 상자 앞에 앉아 튜브를 쪽쪽 짜 먹었다.",
+        "우주 식량 튜브를 맛보고 깜짝 놀란 듯 눈을 동그랗게 떴다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "상자 뚜껑 위에 올라가 튜브 사이에 앉아요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "우주 식량 상자 위로 올라가 튜브 사이에 끼어 앉았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "상자 뒤에 숨었다가 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "우주 식량 상자 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "fit": "관제 콘솔 옆"
+    }
+   ]
+  },
+  {
    "at": 1796338018589,
    "theme": "꼬마 해적 놀이터",
    "note": "오늘은 숲속에 꼬마 해적선 놀이터를 꾸며 봤어요! 조타륜·닻·망대 돛대처럼 해적선 부품을 놀이기구로 바꾸고, 깃발엔 해골 대신 몬스터볼 무늬를 넣어 무섭지 않게 했어요. 해변 소품은 지난번 지우셨으니 바다 느낌은 배 부품으로만 냈어요.",
