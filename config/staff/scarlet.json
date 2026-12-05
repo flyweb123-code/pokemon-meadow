@@ -1,6 +1,1031 @@
 {
  "days": [
   {
+   "at": 1796510849864,
+   "theme": "숲속 꼬마 아이스크림 가게",
+   "note": "오늘은 달콤한 아이스크림 가게를 열었어요! 딸기·바닐라·초코·민트 네 가지 맛 색을 모든 소품에 똑같이 써서 한데 놓으면 진짜 가게 골목처럼 보이게 맞췄고, 얼음 타입은 시원하게 쉬고 불꽃 타입은 냉기에 놀라 피하는 반응을 넣었어요.",
+   "items": [
+    {
+     "id": "icecream-cart",
+     "n": "아이스크림 수레",
+     "k": "가게",
+     "glow": 0,
+     "d": "분홍·하양 줄무늬 파라솔을 단 하늘색 아이스크림 수레예요. 계산대 위에 딸기·민트·초코 세 통이 놓여 있고, 앞판엔 콘 그림이 붙어 있어요.",
+     "px": [
+      "............kk............",
+      ".........kkkvpkkk.........",
+      ".....kkkkPVvvpppvkkkk.....",
+      "....kVVPPPvvvpppvvvpqk....",
+      "..kkVVVPPpvvvpppvvvqqqkk..",
+      "..kVVVVPppvvvpppvvvqqqqk..",
+      ".kPVVVVpppvvvpppvvwqqqqWk.",
+      ".kPVVVvpppvvvpppvwwqqqQWk.",
+      "kPPkVvkppkvvkppkwwkqqkQWkk",
+      ".kk.kk.kk.kk.kk.kk.kk.kk..",
+      "............kk............",
+      "....kkkkkkkkmk.kkkkk......",
+      "....kppqMmmnnk.khhjk......",
+      "....kpqQmmnNNk.khjJk......",
+      "..kkVVVVVVVVVVkVVVVVkkkk..",
+      "..kwwwwwwwwwwwwwwwwwwwwk.k",
+      "...kccccccccPcccccccccckkk",
+      "...kzbbbbbPPppqbbbbbbck..k",
+      "...kBbbbbbpppqQbbbbbbck...",
+      "...kbaaaabbOooobbbbbbck...",
+      "...kaaaaaabbrobbbbbbbck...",
+      "...kaaSSaaabbbbbbbbbbck...",
+      "...kaSsssaAckkkkkkkcckk...",
+      "..kaassTtAAk.......kk.....",
+      "...kasttTAk........kk.....",
+      "...kaatTAAk........kk.....",
+      "....kAAAAk.........kk.....",
+      ".....kkkk.........kkkk...."
+     ],
+     "pal": {
+      "A": "#3a3c48",
+      "B": "#d6eef8",
+      "J": "#48281c",
+      "M": "#d4f4e0",
+      "N": "#4a8c78",
+      "O": "#f0c878",
+      "P": "#ffd0d8",
+      "Q": "#a84c68",
+      "S": "#eef0f4",
+      "T": "#6c7282",
+      "V": "#fff8e4",
+      "W": "#b09a6c",
+      "a": "#565a68",
+      "b": "#a8d4ec",
+      "c": "#74a8cc",
+      "h": "#8a5636",
+      "j": "#663c26",
+      "k": "#20202c",
+      "m": "#a0e0c0",
+      "n": "#6cbc9c",
+      "o": "#d8a052",
+      "p": "#f4a0b4",
+      "q": "#d8708c",
+      "r": "#b07a38",
+      "s": "#c8ccd6",
+      "t": "#9aa0ae",
+      "v": "#f4e6c0",
+      "w": "#dcc896",
+      "z": "#ffffff"
+     },
+     "fit": "산책길 옆, 맑은 날",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "줄무늬 파라솔 꼭대기에 날아와 앉아 날개를 접어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "아이스크림 수레 파라솔 꼭대기에 날아와 앉아 날개를 접었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "수레 밑 파라솔 그늘로 들어가 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "아이스크림 수레 밑 그늘에 쏙 들어가 새근새근 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "수레 옆에서 냉기 기술을 써서 아이스크림 통을 시원하게 식혀 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "아이스크림 수레 옆에서 차가운 냉기를 불어 아이스크림 통을 꽁꽁 식혀 주었다."
+       ]
+      },
+      {
+       "w": "큰 격투·노말 타입",
+       "a": "손잡이를 잡고 수레를 끙차 밀어 줘요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "아이스크림 수레 손잡이를 잡고 끙차 밀어 주었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "giant-cone-sign",
+     "n": "왕 아이스크림 콘 간판",
+     "k": "장식",
+     "glow": 0,
+     "d": "딸기·바닐라·초코 세 덩이를 쌓은 커다란 와플 콘 간판이에요. 꼭대기엔 체리가, 초코 덩이엔 알록달록 스프링클이 박혀 있어요.",
+     "px": [
+      ".......kkkk.......",
+      ".....kkPPppkk.....",
+      "....kPzPpppppk....",
+      "....kPppppppqk....",
+      "....kpppppqqqk....",
+      "....kppppqqqQk....",
+      ".....kVVVVVvk.....",
+      "....kVVVvvvvvk....",
+      "...kpVvvvvvvvqk...",
+      "...kqvvvvvvwwQk...",
+      "...kvvvvvwwwwWk...",
+      "....kHHHHHhhhk....",
+      "..kkHHHPhhhhhhkk..",
+      "..kwhLhhhhhMjjWk..",
+      "..khhhhhXjjjjzJk..",
+      "...kbhhjjjjJJJk...",
+      "..korooorooorook..",
+      "...kororororork...",
+      "....korooorook....",
+      "....krorororok....",
+      ".....kooroook.....",
+      ".....kororork.....",
+      "......kooork......",
+      ".......kork.......",
+      ".......krok.......",
+      "........kk........",
+      "........kk........",
+      ".....kkkddkkk.....",
+      "....kddddddddk....",
+      "....kkkkkkkkkk....",
+      ".................."
+     ],
+     "pal": {
+      "H": "#c08a5e",
+      "J": "#48281c",
+      "L": "#fff0a0",
+      "M": "#d4f4e0",
+      "P": "#ffd0d8",
+      "Q": "#a84c68",
+      "V": "#fff8e4",
+      "W": "#b09a6c",
+      "X": "#f06060",
+      "b": "#a8d4ec",
+      "d": "#b07e48",
+      "h": "#8a5636",
+      "j": "#663c26",
+      "k": "#20202c",
+      "o": "#d8a052",
+      "p": "#f4a0b4",
+      "q": "#d8708c",
+      "r": "#b07a38",
+      "v": "#f4e6c0",
+      "w": "#dcc896",
+      "z": "#ffffff"
+     },
+     "fit": "가게 소품 옆, 길목",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "맨 위 딸기 덩이 체리 옆에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "왕 아이스크림 콘 꼭대기 체리 옆에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "콘 앞에서 맨 위 덩이를 올려다보며 침을 꼴깍 삼켜요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "왕 아이스크림 콘 앞에서 꼭대기를 올려다보며 침을 꼴깍 삼켰다.",
+        "왕 아이스크림 콘을 한참 올려다보다 혀로 입맛을 다셨다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "나무 받침에 등을 기대고 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "왕 아이스크림 콘 나무 받침에 등을 기대고 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "얼음·물 타입",
+       "a": "콘 옆에서 얼음 기술을 써서 녹아내리는 덩이를 다시 꽁꽁 얼려요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "왕 아이스크림 콘 옆에서 얼음 기술을 써서 녹아내리던 덩이를 다시 꽁꽁 얼렸다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "soft-serve-machine",
+     "n": "소프트크림 기계",
+     "k": "가게",
+     "glow": 0,
+     "d": "꼭대기에 커다란 바닐라 소프트크림 모형을 얹은 은색 기계예요. 딸기·민트·초코 손잡이를 당기면 아래 꼭지에서 크림이 뱅글뱅글 나와요.",
+     "px": [
+      "..........k.........",
+      ".........kk.........",
+      "........kvwk........",
+      "........kzvk........",
+      "........kvwk........",
+      ".......kVzWvk.......",
+      ".......kvvwwk.......",
+      ".......kvwwWk.......",
+      "........ktttk.......",
+      ".kkkkkkkSSSSSkkkkkk.",
+      ".kssssssssssssssstk.",
+      ".kscccccccccccccctk.",
+      ".kscBbbbbPpbbbbcctk.",
+      ".kscbbbbborbbbbcctk.",
+      ".kscccccccccccccctk.",
+      ".kssssXsssmsssHsstk.",
+      ".kssssTsssTsssTsstk.",
+      ".kssaAAAAAAAAAAastk.",
+      ".kssaaaaassaaaaastk.",
+      ".kssaaaaavwaaaaastk.",
+      ".kssaaaaawWaaaaastk.",
+      ".kssaaaaaoraaaaastk.",
+      ".ktttttttttttttttTk.",
+      "..kttkkkkkkkkkkTTk..",
+      "..ktk..........kTk..",
+      "..kkk..........kkk..",
+      "...................."
+     ],
+     "pal": {
+      "A": "#3a3c48",
+      "B": "#d6eef8",
+      "H": "#c08a5e",
+      "P": "#ffd0d8",
+      "S": "#eef0f4",
+      "T": "#6c7282",
+      "V": "#fff8e4",
+      "W": "#b09a6c",
+      "X": "#f06060",
+      "a": "#565a68",
+      "b": "#a8d4ec",
+      "c": "#74a8cc",
+      "k": "#20202c",
+      "m": "#a0e0c0",
+      "o": "#d8a052",
+      "p": "#f4a0b4",
+      "r": "#b07a38",
+      "s": "#c8ccd6",
+      "t": "#9aa0ae",
+      "v": "#f4e6c0",
+      "w": "#dcc896",
+      "z": "#ffffff"
+     },
+     "fit": "수레·진열장 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "꼭지 밑에 들어가 입을 벌리고 크림이 나오기를 기다려요",
+       "x": {
+        "at": [
+         0.5,
+         0.82
+        ],
+        "m": "peek",
+        "an": "Eat"
+       },
+       "l": [
+        "소프트크림 기계 꼭지 밑에서 입을 쩍 벌리고 크림이 나오기를 기다렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "손잡이를 꾹 눌러 당겨 크림을 뽑아 봐요",
+       "x": {
+        "at": "front",
+        "m": "push"
+       },
+       "l": [
+        "소프트크림 기계 손잡이를 꾹 당겨 크림을 뱅글뱅글 뽑아 보았다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "기계 옆에서 전기 기술로 전기를 넣어 윙 돌아가게 해요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "소프트크림 기계 옆에서 찌릿 전기를 넣어 기계를 윙 돌아가게 했다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "꼭대기 소프트크림 모형 위에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "소프트크림 기계 꼭대기 크림 모형 위에 날아와 살포시 앉았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gelato-case",
+     "n": "젤라토 진열장",
+     "k": "가게",
+     "glow": 0,
+     "d": "비스듬한 유리 덮개 아래 딸기·민트·초코·레몬·바닐라·소다 젤라토 여섯 통이 나란히 놓인 크림색 진열장이에요. 유리엔 반짝 빛줄기가 비쳐요.",
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "..kGGGzGGGGGGGGGGGGGGGGGGGk.",
+      "..kggzgGggggggggggggggggggk.",
+      ".ksgggggggggggggggggggggggk.",
+      ".ksPPpgMMmgHHhgLLlgVVvgBBbk.",
+      ".ksppqgmmnghhjgllygvvwgbbck.",
+      ".kspqQgmnNghjJglyYgvwWgbcCk.",
+      "..ktttttttttttttttttttttttk.",
+      ".kSSSSSSSSSSSSSSSSSSSSSSSSk.",
+      ".kttttttttttttttttttttttttk.",
+      ".kvvvvvvvvvvvvvvvvvvvvvvvwk.",
+      ".kvBBBBBBvvBBBBBBvvBBBBBBwk.",
+      ".kvbbbbbcvvbbbbbcvvbbbbbcwk.",
+      ".kvbbCCbcvvbbCCbcvvbbCCbcwk.",
+      ".kvbbbbbcvvbbbbbcvvbbbbbcwk.",
+      ".kvbbbbbcvvbbbbbcvvbbbbbcwk.",
+      ".kwwwwwwwwwwwwwwwwwwwwwwwWk.",
+      ".keeekkkkkkkkkkkkkkkkkkeeek.",
+      "..kkk..................kkk.."
+     ],
+     "pal": {
+      "B": "#d6eef8",
+      "C": "#4e7ca0",
+      "G": "#e4f4f8",
+      "H": "#c08a5e",
+      "J": "#48281c",
+      "L": "#fff0a0",
+      "M": "#d4f4e0",
+      "N": "#4a8c78",
+      "P": "#ffd0d8",
+      "Q": "#a84c68",
+      "S": "#eef0f4",
+      "V": "#fff8e4",
+      "W": "#b09a6c",
+      "Y": "#a08428",
+      "b": "#a8d4ec",
+      "c": "#74a8cc",
+      "e": "#845830",
+      "g": "#b8dce8",
+      "h": "#8a5636",
+      "j": "#663c26",
+      "k": "#20202c",
+      "l": "#f4d860",
+      "m": "#a0e0c0",
+      "n": "#6cbc9c",
+      "p": "#f4a0b4",
+      "q": "#d8708c",
+      "s": "#c8ccd6",
+      "t": "#9aa0ae",
+      "v": "#f4e6c0",
+      "w": "#dcc896",
+      "y": "#d0b040",
+      "z": "#ffffff"
+     },
+     "fit": "가게 소품 사이, 그늘",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "유리 앞에 얼굴을 바짝 대고 어떤 맛을 먹을지 골라요",
+       "x": {
+        "at": [
+         0.5,
+         0.45
+        ],
+        "m": "win"
+       },
+       "l": [
+        "젤라토 진열장 유리에 얼굴을 바짝 대고 어떤 맛을 고를지 한참 고민했다.",
+        "젤라토 진열장 유리 너머 민트 통을 뚫어지게 바라보았다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "차가운 진열장 위에 올라가 엎드려 시원하게 잠들어요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "an": "Sleep"
+       },
+       "l": [
+        "젤라토 진열장 위에 올라가 엎드려 시원하다는 듯 스르르 잠들었다."
+       ]
+      },
+      {
+       "w": "페어리 타입",
+       "a": "진열장 옆에서 반짝이는 기술을 써서 젤라토 위에 반짝이 토핑을 뿌려요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "젤라토 진열장 옆에서 반짝반짝 기술을 써서 젤라토 위에 반짝이 토핑을 뿌렸다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "popsicle-bench",
+     "n": "막대 아이스크림 벤치",
+     "k": "쉼터",
+     "glow": 0,
+     "d": "딸기·레몬·민트 막대 아이스크림 세 개를 나란히 꽂아 등받이로 만든 벤치예요. 가운데 레몬 맛은 누가 한 입 베어 먹은 자국이 있어요.",
+     "px": [
+      "...kkkkk...kkkk....kkkkk....",
+      "..kzpppqk.kzllk...kzmmmnk...",
+      "..kPpppqk.kLlllkk.kMmmmnk...",
+      "..kppppqk.kllllyk.kmmmmnk...",
+      "..kppppqk.kllllyk.kmmmmnk...",
+      "..kppppqk.kllllyk.kmmmmnk...",
+      "..kppppqk.kllllyk.kmmmmnk...",
+      "..kppppqk.kllllyk.kmmmmnk...",
+      "..kkpppkk.kklllkk.kkmmmkk...",
+      "....kwk.....kwk.....kwk.....",
+      "....kwk.....kwk.....kwk.....",
+      "kkkkVVVkkkkkVVVkkkkkVVVkkkkk",
+      "kvvvvvvvvvvvvvvvvvvvvvvvvvvk",
+      "kkwwwkkkkkkkkkkkkkkkkkkwwwkk",
+      "..kvk..................kvk..",
+      "..kvk..................kvk..",
+      "..kvk..................kvk..",
+      "..kkk..................kkk.."
+     ],
+     "pal": {
+      "L": "#fff0a0",
+      "M": "#d4f4e0",
+      "P": "#ffd0d8",
+      "V": "#fff8e4",
+      "k": "#20202c",
+      "l": "#f4d860",
+      "m": "#a0e0c0",
+      "n": "#6cbc9c",
+      "p": "#f4a0b4",
+      "q": "#d8708c",
+      "v": "#f4e6c0",
+      "w": "#dcc896",
+      "y": "#d0b040",
+      "z": "#ffffff"
+     },
+     "fit": "산책길 가, 나무 그늘",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "벤치에 앉아 다리를 흔들며 쉬어요",
+       "x": {
+        "at": [
+         0.5,
+         0.62
+        ]
+       },
+       "l": [
+        "막대 아이스크림 벤치에 앉아 다리를 달랑달랑 흔들며 쉬었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "벤치에 누워 꾸벅꾸벅 낮잠을 자요",
+       "x": {
+        "at": [
+         0.35,
+         0.62
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "막대 아이스크림 벤치에 누워 새근새근 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "등받이 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "막대 아이스크림 벤치 등받이 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "한 입 베어 문 레몬 막대 위에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "막대 아이스크림 벤치 레몬 막대 꼭대기에 날아와 앉았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sundae-cup",
+     "n": "왕 선데 유리컵",
+     "k": "장식",
+     "glow": 0,
+     "d": "다리 달린 커다란 유리컵에 딸기·바닐라·초코 층이 차곡차곡 담기고, 위엔 생크림이 봉긋, 꼭대기엔 체리와 웨이퍼가 꽂힌 선데예요.",
+     "px": [
+      "..........kkk.........",
+      ".........kXxk.........",
+      ".........kvvk....k....",
+      ".......kkvwWWkk..k....",
+      "......kVvvvvhwwk..k...",
+      "......kvvvvwwwWk..kk..",
+      "....kkVVvhwwWWhvkkrk..",
+      "...kVVVvvvvvvvvhwwk...",
+      "..kVvhvvvvvvvwwwwwWk..",
+      ".kGvvvhvvvwwwwwWhWWsk.",
+      "..kGzvwwwwwwWWWWWgsk..",
+      "..kGzpppppppppppqqsk..",
+      "..kGPpppppppppppqqsk..",
+      "...kGzvvvvvvvvvwwsk...",
+      "....kGVvvvvvvvwwsk....",
+      "....kGHhhhhhhhjjsk....",
+      ".....kkHhhhhhjjkk.....",
+      ".......kGggggsk.......",
+      "........kkggsk........",
+      "..........kgk.........",
+      "..........kgk.........",
+      "..........kgk.........",
+      "..........kgk.........",
+      "......kkkkgggkkkk.....",
+      "......ksssssssttk.....",
+      ".....kkkkkkkkkkkkk....",
+      "......................"
+     ],
+     "pal": {
+      "G": "#e4f4f8",
+      "H": "#c08a5e",
+      "P": "#ffd0d8",
+      "V": "#fff8e4",
+      "W": "#b09a6c",
+      "X": "#f06060",
+      "g": "#b8dce8",
+      "h": "#8a5636",
+      "j": "#663c26",
+      "k": "#20202c",
+      "p": "#f4a0b4",
+      "q": "#d8708c",
+      "r": "#b07a38",
+      "s": "#c8ccd6",
+      "t": "#9aa0ae",
+      "v": "#f4e6c0",
+      "w": "#dcc896",
+      "x": "#c83c48",
+      "z": "#ffffff"
+     },
+     "fit": "벤치·진열장 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "꼭대기 생크림 속에 폭 파묻혀 숨었다가 고개만 쏙 내밀어요",
+       "x": {
+        "at": "top",
+        "m": "hide peek"
+       },
+       "l": [
+        "왕 선데 유리컵 생크림 속에 폭 파묻혔다가 크림 묻은 얼굴만 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "꼭대기 체리 옆에 날아와 앉아 체리를 콕콕 쪼아요",
+       "x": {
+        "at": "top",
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "왕 선데 유리컵 꼭대기에 날아와 앉아 체리를 콕콕 쪼았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "컵 옆에 서서 흘러내린 생크림을 날름날름 핥아 먹어요",
+       "x": {
+        "an": "Eat"
+       },
+       "l": [
+        "왕 선데 유리컵 옆에서 흘러내린 생크림을 날름날름 핥아 먹었다."
+       ]
+      },
+      {
+       "w": "에스퍼·페어리 타입",
+       "a": "컵 옆에서 기술을 써서 웨이퍼를 둥실 띄웠다 다시 꽂아요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "왕 선데 유리컵 옆에서 염력으로 웨이퍼를 둥실 띄웠다가 다시 쏙 꽂았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "waffle-cone-iron",
+     "n": "와플 콘 굽는 틀",
+     "k": "가게",
+     "glow": 0,
+     "d": "뚜껑을 활짝 연 동그란 무쇠 와플 틀이에요. 안에서 바삭한 격자무늬 와플이 노릇노릇 익고 있어서 고소한 냄새가 솔솔 나요.",
+     "px": [
+      ".........k..........",
+      ".....kkkkakkkkk.....",
+      "...kkaRrRrRrRrakk...",
+      "...kaOOOrOrOrOrAk...",
+      "...kOrRrRrRrRrRrk...",
+      "...kaOrOrOrOrOrAk...",
+      "....kkkARrRrAkkk....",
+      ".......kaaaak.......",
+      "...kkkkOOOOookkkkk..",
+      "kkkaOOOoooooorrrAk..",
+      "kkkaorororrrrrRrAk..",
+      "...kkaaarRRRAAAkk...",
+      ".....kkkAAAAAkk.....",
+      "........kAAAk.......",
+      "........kAAAk.......",
+      ".....kkkaaaaakkk....",
+      ".....kaaaaaaaaak....",
+      "....kkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "A": "#3a3c48",
+      "O": "#f0c878",
+      "R": "#84562a",
+      "a": "#565a68",
+      "k": "#20202c",
+      "o": "#d8a052",
+      "r": "#b07a38"
+     },
+     "fit": "수레·기계 옆, 땅 위",
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "틀 밑에서 불꽃 기술로 무쇠 틀을 뜨겁게 달궈요",
+       "x": {
+        "at": "front",
+        "m": "skill"
+       },
+       "l": [
+        "와플 콘 굽는 틀 밑에 불꽃을 뿜어 무쇠 틀을 뜨끈하게 달궜다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "틀 옆에서 갓 구운 와플 조각을 받아 오물오물 먹어요",
+       "x": {
+        "an": "Eat"
+       },
+       "l": [
+        "와플 콘 굽는 틀 옆에서 갓 구운 와플 조각을 오물오물 먹었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "틀 옆으로 고개를 내밀어 고소한 냄새를 킁킁 맡아요",
+       "x": {
+        "m": "speek"
+       },
+       "l": [
+        "와플 콘 굽는 틀 옆으로 고개를 쭉 내밀고 고소한 냄새를 킁킁 맡았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "topping-jars",
+     "n": "토핑 병 삼총사",
+     "k": "장식",
+     "glow": 0,
+     "d": "코르크 뚜껑을 단 유리병 세 개예요. 알록달록 스프링클, 초코칩, 별사탕이 가득 차 있고 가운데 키 큰 병엔 분홍 하트 딱지가 붙어 있어요.",
+     "px": [
+      ".........kkkkkk.........",
+      ".........kddddk.........",
+      "........kGGGGGGk........",
+      "........kzhhhJjk........",
+      "........kzhhhhjk........",
+      ".kkkkkk.kHVhhhjk........",
+      ".kddddk.kHhVhhjk........",
+      "kGGGGGGkGHhhJhjk........",
+      "kzvbvvwsGHhhhVjk.kkkkkk.",
+      "kzvvmvwsGHhhhhjk.kddddk.",
+      "kVvvvXwsGHVhhhjskGGGGGGk",
+      "kVvvvvwsGVVXXVwsGzpppLqk",
+      "kVpvvvwsGVVxxVwsGzppppqk",
+      "kVvbvvwsGVVVVVwsGPBpppqk",
+      "kVvvmvwsGHhhhhjsGPpzppqk",
+      "kVvvvXwsGHJhhhjsGPppBpqk",
+      "kVvvvvwsGHhVhhjsGPpppzqk",
+      "kVpvvvwsGHhhVhjsGPppppqk",
+      "kVvbvvwsGHhhhJjsGPLpppqk",
+      "kkkkkkkkkkkkkkkkkkkkkkkk"
+     ],
+     "pal": {
+      "B": "#d6eef8",
+      "G": "#e4f4f8",
+      "H": "#c08a5e",
+      "J": "#48281c",
+      "L": "#fff0a0",
+      "P": "#ffd0d8",
+      "V": "#fff8e4",
+      "X": "#f06060",
+      "b": "#a8d4ec",
+      "d": "#b07e48",
+      "h": "#8a5636",
+      "j": "#663c26",
+      "k": "#20202c",
+      "m": "#a0e0c0",
+      "p": "#f4a0b4",
+      "q": "#d8708c",
+      "s": "#c8ccd6",
+      "v": "#f4e6c0",
+      "w": "#dcc896",
+      "x": "#c83c48",
+      "z": "#ffffff"
+     },
+     "fit": "진열장·선데 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "병 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "토핑 병 삼총사 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "작은 벌레 타입",
+       "a": "가운데 병 코르크 뚜껑 위로 기어 올라가 단내를 맡아요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "토핑 병 삼총사 가운데 병 뚜껑 위로 기어 올라가 달콤한 냄새를 맡았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "병을 톡 건드려 안의 토핑이 달그락 흔들리게 해요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "토핑 병 삼총사를 톡 건드려 달그락달그락 흔들어 보았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "icecream-freezer",
+     "n": "아이스크림 냉동고",
+     "k": "가게",
+     "glow": 0,
+     "d": "유리 미닫이 뚜껑을 단 하얀 아이스크림 냉동고예요. 유리 너머로 여러 맛 통이 보이고, 옆구리엔 하늘색 띠와 콘 그림 딱지, 하얀 서리가 붙어 있어요.",
+     "px": [
+      "..........................",
+      ".kkkkkkkkkkkkkkkkkkkkkkkk.",
+      ".kgzzgggggggttgzggggggggk.",
+      ".kgggpqgmnggttggghjglyggk.",
+      ".kSSSSSSSSSSSSSSSSSSSSSSk.",
+      ".kSSSSSSSSSSSSSSSSSSSSSsk.",
+      ".kSSSSSSSSSSSSSSSSSSSSSsk.",
+      ".kbbbbbbbbbbbbbbbbbbbbbbk.",
+      ".kcccccccccccccccccccccck.",
+      ".kSSSSSSSSSSSSSSSSSSSSSsk.",
+      ".kSBSSSSSSSPPpSSSSSSSBSsk.",
+      ".kSSBSSSSSPpppqSSSSSSSSsk.",
+      ".kSSSSSSSSppqqQSSSSSBSSsk.",
+      ".kSSSSSSSSSOoooSSSSSSSSsk.",
+      ".kSSSBSSSSSSooSSSSSSSSSsk.",
+      ".kSSSSSSSSSSSSSSSSSSSSSsk.",
+      ".ktttkkkkkkkkkkkkkkkktttk.",
+      "..kTk................kTk..",
+      "..kkk................kkk.."
+     ],
+     "pal": {
+      "B": "#d6eef8",
+      "O": "#f0c878",
+      "P": "#ffd0d8",
+      "Q": "#a84c68",
+      "S": "#eef0f4",
+      "T": "#6c7282",
+      "b": "#a8d4ec",
+      "c": "#74a8cc",
+      "g": "#b8dce8",
+      "h": "#8a5636",
+      "j": "#663c26",
+      "k": "#20202c",
+      "l": "#f4d860",
+      "m": "#a0e0c0",
+      "n": "#6cbc9c",
+      "o": "#d8a052",
+      "p": "#f4a0b4",
+      "q": "#d8708c",
+      "s": "#c8ccd6",
+      "t": "#9aa0ae",
+      "y": "#d0b040",
+      "z": "#ffffff"
+     },
+     "fit": "가게 소품 옆, 그늘",
+     "acts": [
+      {
+       "w": "얼음 타입",
+       "a": "차가운 냉동고 뚜껑 위에 올라가 엎드려 시원하게 잠들어요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "an": "Sleep"
+       },
+       "l": [
+        "아이스크림 냉동고 뚜껑 위에 올라가 엎드려 시원하게 잠들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "미닫이 뚜껑을 살짝 열고 안으로 쏙 들어가 숨었다가 고개를 내밀어요",
+       "x": {
+        "at": "in",
+        "m": "hide peek"
+       },
+       "l": [
+        "아이스크림 냉동고 뚜껑을 살짝 열고 쏙 들어갔다가 \"추워!\" 하며 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "냉동고에 다가갔다가 차가운 냉기에 깜짝 놀라 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "아이스크림 냉동고에 다가갔다가 차가운 냉기에 깜짝 놀라 뒤로 물러났다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "유리 뚜껑에 얼굴을 대고 안의 아이스크림 통을 들여다봐요",
+       "x": {
+        "at": [
+         0.5,
+         0.15
+        ],
+        "m": "win"
+       },
+       "l": [
+        "아이스크림 냉동고 유리 뚜껑에 얼굴을 대고 안의 아이스크림을 들여다보았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cone-slide",
+     "n": "아이스크림 콘 미끄럼틀",
+     "k": "놀이",
+     "glow": 0,
+     "d": "딸기 덩이를 지붕으로 얹은 와플 콘 탑에서 녹아내린 초콜릿 같은 미끄럼틀이 길게 흘러내려요. 왼쪽 나무 사다리로 올라가 탑 아래 아치 문으로 지나갈 수도 있어요.",
+     "px": [
+      ".......kkk......................",
+      "....kkkXxukk....................",
+      "...kPzPPppppk...................",
+      "..kPPPppppMppk..................",
+      "..kPPLppppppqk..................",
+      ".kPpppppppqqqqk.................",
+      ".kpppppppXqqbQk.................",
+      "..kpppLqqqqQQk..................",
+      "...kpqqqqqQQk...................",
+      "...kqqqqQQQQk...................",
+      "...koqrooqrRk.k.................",
+      "kkkQororororHk..................",
+      "kDdOrooorooRhhkk................",
+      "kEdOororororhhhhkk..............",
+      "kEdOoorooorRjjhhhhk.............",
+      "kDdOororororJkjjhhhkk...........",
+      "kEdOrooorooRk.kkjjhhhk..........",
+      "kEdOorororork.k.kkjhhhk.........",
+      "kDdOoorooorRk.k...kjjhhk........",
+      "kEdOorororork.....kkkjhhk.......",
+      "kEdOrooorooRk.....k..kjhhk......",
+      "kDdOorororork.........kjhhk.....",
+      "kEdOookkkkrRk.........ktjhhk....",
+      "kEdOok....krk.........ktkjhhk...",
+      "kDdOrk....kRk.........kk.kjhhk..",
+      "kEdOok....krk.........kk..kjhhk.",
+      "kEdOok....kRk.........kk..kkjhhk",
+      "kDdOok....krk.........kk..k.kjhk",
+      "kkkkkk....kkk.........kk.....kjk",
+      "......................kk......kk",
+      "............................kkkk"
+     ],
+     "pal": {
+      "D": "#d8a868",
+      "E": "#5c3c22",
+      "H": "#c08a5e",
+      "J": "#48281c",
+      "L": "#fff0a0",
+      "M": "#d4f4e0",
+      "O": "#f0c878",
+      "P": "#ffd0d8",
+      "Q": "#a84c68",
+      "R": "#84562a",
+      "X": "#f06060",
+      "b": "#a8d4ec",
+      "d": "#b07e48",
+      "h": "#8a5636",
+      "j": "#663c26",
+      "k": "#20202c",
+      "o": "#d8a052",
+      "p": "#f4a0b4",
+      "q": "#d8708c",
+      "r": "#b07a38",
+      "t": "#9aa0ae",
+      "u": "#8c2838",
+      "x": "#c83c48",
+      "z": "#ffffff"
+     },
+     "fit": "넓은 풀밭",
+     "acts": [
+      {
+       "w": "작은 포켓몬 / 보통 크기 포켓몬",
+       "a": "사다리로 탑에 올라가 초콜릿 미끄럼틀을 쭉 타고 내려와요",
+       "x": {
+        "m": "climb slide"
+       },
+       "l": [
+        "아이스크림 콘 미끄럼틀에 올라가 초콜릿 길을 따라 쭈욱 미끄러져 내려왔다.",
+        "아이스크림 콘 미끄럼틀을 신나게 타고 내려와 데굴 한 바퀴 굴렀다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "탑 아래 아치 문으로 쏙 들어가 반대쪽으로 지나가요",
+       "x": {
+        "at": [
+         0.24,
+         1
+        ],
+        "m": "through"
+       },
+       "l": [
+        "아이스크림 콘 미끄럼틀 탑 아래 아치 문으로 쏙 지나갔다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "딸기 지붕 꼭대기 체리 옆에 날아와 앉아요",
+       "x": {
+        "at": [
+         0.26,
+         0.05
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "아이스크림 콘 미끄럼틀 딸기 지붕 꼭대기에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "미끄럼틀 아래에서 내려오는 친구를 받아 주듯 힘껏 받쳐요",
+       "x": {
+        "at": [
+         0.92,
+         1
+        ],
+        "m": "push"
+       },
+       "l": [
+        "아이스크림 콘 미끄럼틀 끝에서 내려오는 친구를 덥석 받아 주었다."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": 1796424417143,
    "theme": "숲속 꼬마 우주 기지",
    "note": "오늘은 숲속에 꼬마 우주 기지를 차려 봤어요! 로켓·착륙선·탐사차처럼 실루엣만 봐도 우주인 걸 알 수 있게 그렸고, 관제 콘솔과 비행접시는 밤에 불빛이 나요. 깃발엔 몬스터볼 무늬를 넣었어요.",
