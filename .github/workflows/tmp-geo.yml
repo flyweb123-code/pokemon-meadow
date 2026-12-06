@@ -1,0 +1,13 @@
+# 임시: 전설 대체 명소 좌표 찾기. 끝나면 지움.
+name: tmp geo
+on:
+  push:
+    branches: [claude/project-thread-rcsbkh]
+    paths: [.github/workflows/tmp-geo.yml]
+jobs:
+  g:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests || true
+      - run: python3 tools/ev-map.py --geo 롯데타워 83타워 동북아무역타워 진주성 울돌목 우수영 세계무술공원 태권도원 화랑마을 해운대 || true
