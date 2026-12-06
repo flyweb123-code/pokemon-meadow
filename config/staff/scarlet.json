@@ -1,6 +1,911 @@
 {
  "days": [
   {
+   "at": 1796597268649,
+   "theme": "숲속 꼬마 수족관",
+   "note": "오늘은 숲속에 작은 수족관을 열었어요! 물빛 파랑·산호 분홍·놋쇠 금빛 세 가지 색을 모든 소품에 맞춰 한데 놓으면 수족관 마당처럼 보이게 했고, 해파리 수조는 밤에 보랏빛으로 은은하게 빛나요. 물 타입은 물을 채우고 씻어 주고, 불꽃 타입은 물보라에 놀라 피하는 반응을 넣었어요.",
+   "items": [
+    {
+     "id": "aq-fish-tank",
+     "n": "나무장 어항",
+     "k": "수족관",
+     "glow": 0,
+     "d": "나무 수납장 위에 올린 커다란 유리 어항이에요. 모래 바닥에 수초와 작은 바위 굴이 있고, 주황 물고기와 분홍 물고기가 헤엄쳐요.",
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kwwwwwwwwwwwwwwwwwwwwwwwwwWk",
+      "kWWWWWWWWWWWWWWWWWWWWWWWWWWk",
+      "khaaaaaaaaaaaaaaaaaaaaaaaaHk",
+      "khbbbbbbbbbbbbzbbbbbbbbbbbHk",
+      "khcaagObboobbbbbcbbbbbbcbbHk",
+      "khbagGOOoykobzbcbbbbbbcbzbHk",
+      "khbabgrrOooObbcbbbbbbGgbbbHk",
+      "khcagGrccOrccczcccPppqGzccHk",
+      "khcacgGccccccccccckPPqgcccHk",
+      "khddgGdddddddddMndddddGdddHk",
+      "khdddgGssssssdMNNndddGgdddHk",
+      "khssssSSnSSSSsMNNMssssnsssHk",
+      "khSSSSSSSSSSSSSSSSSnSSSSSSHk",
+      "kWhhhhhhhhhhhhhhhhhhhhhhhhHk",
+      ".kkwwwwwwwwwwwwwwwwwwwwwwkk.",
+      "..kWWhWWWhWWWhHWWhWWWhWWWk..",
+      "..kWWhWWWhWyWhHWyhWWWhWWWk..",
+      "..kWWWWWWWWWWhHWWWWWWWWWWk..",
+      "..khhhhhhhhhhhhhhhhhhhhhhk..",
+      "..khhkkkkkkkkkkkkkkkkkkhhk..",
+      "...kk..................kk..."
+     ],
+     "pal": {
+      "G": "#5c9a44",
+      "H": "#603c24",
+      "M": "#bcc4cc",
+      "N": "#58606c",
+      "O": "#e87430",
+      "P": "#f088a6",
+      "S": "#caa86c",
+      "W": "#c48c56",
+      "a": "#d4f0f6",
+      "b": "#8fd0e4",
+      "c": "#58a8cc",
+      "d": "#3a7ca8",
+      "g": "#9ccc64",
+      "h": "#94603a",
+      "k": "#20202c",
+      "n": "#88929e",
+      "o": "#ffb454",
+      "p": "#ffc4d4",
+      "q": "#c4507a",
+      "r": "#a84626",
+      "s": "#f2dea4",
+      "w": "#e8bc84",
+      "y": "#fae49a",
+      "z": "#ffffff"
+     },
+     "fit": "수족관 입구, 벤치 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "나무장 앞에 붙어 서서 유리에 얼굴을 대고 물고기를 따라 고개를 돌려요",
+       "x": {
+        "at": "front",
+        "m": "speek"
+       },
+       "l": [
+        "나무장 어항 유리에 얼굴을 바짝 대고 물고기를 따라 고개를 돌렸다.",
+        "나무장 어항 앞에서 주황 물고기와 눈싸움을 했다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "어항 뚜껑 가장자리에 날아와 앉아 물속을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "나무장 어항 뚜껑에 날아와 앉아 물속을 한참 내려다봤다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "어항 옆에서 물 기술을 살짝 써서 줄어든 물을 채워 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "나무장 어항 옆에서 물 기술을 살짝 써서 줄어든 물을 채워 줬다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "나무장 문짝에 등을 기대고 보글보글 소리를 들으며 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "나무장 어항 문짝에 등을 기대고 보글보글 소리를 들으며 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-jelly-tube",
+     "n": "해파리 원통 수조",
+     "k": "수족관",
+     "glow": 1,
+     "d": "보랏빛 조명이 아래에서 비추는 기다란 원통 수조예요. 분홍·보라 해파리가 둥실둥실 떠 있어서 밤에 은은하게 빛나요.",
+     "px": [
+      "...kkkkkkkkkk...",
+      "..kMmmmMnnNNNk..",
+      ".kMMmmmMnnNNNNk.",
+      ".kMNNNNNNNNNNNk.",
+      "..kbvvvvvvvvDk..",
+      "..kbaaabcdDDDk..",
+      "..kbaaabcdDzDk..",
+      "..kbaapppdDDDk..",
+      "..kbapzpppDDDk..",
+      "..kbaPppPPDDDk..",
+      "..kbaPaPcPDDDk..",
+      "..kbaPaPcPDDDk..",
+      "..kbaaqqcqDzDk..",
+      "..kbaaqbcdDDDk..",
+      "..kbaaabcdDDDk..",
+      "..kbaaabcdDDDk..",
+      "..kbaaabvzvDDk..",
+      "..kbaaabVvVDDk..",
+      "..kbaaabuduDDk..",
+      "..kbappbcuDDDk..",
+      "..kbaPqbcdDDDk..",
+      "..kbaqabcdzDDk..",
+      "..kbaaabcdDDDk..",
+      "..kbbaabcdDDDk..",
+      ".kMMmmmMnnNNNNk.",
+      ".kMvVvVvVvVvVNk.",
+      ".kMMmmmMnnNNNNk.",
+      "knnMMMMnnNNNNNNk",
+      "knnMMMMnnNNNNNNk",
+      ".kkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "D": "#285878",
+      "M": "#bcc4cc",
+      "N": "#58606c",
+      "P": "#f088a6",
+      "V": "#a088d8",
+      "a": "#d4f0f6",
+      "b": "#8fd0e4",
+      "c": "#58a8cc",
+      "d": "#3a7ca8",
+      "k": "#20202c",
+      "m": "#eef0f2",
+      "n": "#88929e",
+      "p": "#ffc4d4",
+      "q": "#c4507a",
+      "u": "#6e5cb0",
+      "v": "#d6c4f4",
+      "z": "#ffffff"
+     },
+     "fit": "어두운 구석, 밤 산책길",
+     "acts": [
+      {
+       "w": "나는 포켓몬",
+       "a": "수조 둘레를 해파리처럼 천천히 둥실둥실 빙빙 돌아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "해파리 원통 수조 둘레를 해파리처럼 둥실둥실 돌았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "수조 앞에 서서 오르내리는 해파리를 따라 위아래로 고개를 들었다 내려요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "해파리 원통 수조 앞에서 오르내리는 해파리를 따라 고개를 들었다 내렸다."
+       ]
+      },
+      {
+       "w": "고스트·에스퍼 타입",
+       "a": "수조 뒤로 스르르 사라졌다가 반대편에서 스르르 나타나요",
+       "x": {
+        "m": "blink",
+        "back": true
+       },
+       "l": [
+        "해파리 원통 수조 뒤로 스르르 사라졌다가 반대편에서 나타났다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "보랏빛 받침에 기대 앉아 불빛을 받으며 잠들어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "해파리 원통 수조 보랏빛 받침에 기대 불빛을 받으며 새근새근 잠들었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-turtle-pool",
+     "n": "거북 얕은 풀",
+     "k": "수족관",
+     "glow": 0,
+     "d": "돌 테두리를 두른 낮고 넓은 물웅덩이예요. 가운데 햇볕 쬐기 좋은 바위 섬과 떠 있는 물풀이 있어요.",
+     "px": [
+      ".........kkkkkkkkkkkk.........",
+      ".....kkkkeeefeeeeeefEkkkk.....",
+      "...kkefeeeeeeeeeeeeeEEEEEkk...",
+      "..keeeeeddddddddddddddEEEfEk..",
+      ".keeebbbbbbbbbbbbbbbbbbbbEEEk.",
+      "keeecccccccczcccMmMcccczccEffk",
+      "kEeeccccaacccccMMnnnccccccfffk",
+      "kEEfcccccccccccnNNNNccccccfffk",
+      ".kEEEEcggccaccccccccccaaffffk.",
+      "..kEEEGgGEccccccccccfffffffk..",
+      "...kkfEEEEEEEEEffffffffffkk...",
+      ".....kkkkffffffffffffkkkk.....",
+      ".........kkkkkkkkkkkk........."
+     ],
+     "pal": {
+      "E": "#d8ccb0",
+      "G": "#5c9a44",
+      "M": "#bcc4cc",
+      "N": "#58606c",
+      "a": "#d4f0f6",
+      "b": "#8fd0e4",
+      "c": "#58a8cc",
+      "d": "#3a7ca8",
+      "e": "#f6f0e0",
+      "f": "#a8987c",
+      "g": "#9ccc64",
+      "k": "#20202c",
+      "m": "#eef0f2",
+      "n": "#88929e",
+      "z": "#ffffff"
+     },
+     "fit": "양지바른 곳, 연못 옆",
+     "acts": [
+      {
+       "w": "헤엄치는 포켓몬",
+       "a": "풀 안을 빙글빙글 헤엄치며 물풀 사이를 지나가요",
+       "x": {
+        "at": "in",
+        "m": "walk"
+       },
+       "l": [
+        "거북 얕은 풀 안을 빙글빙글 헤엄치며 물풀 사이를 지나갔다."
+       ]
+      },
+      {
+       "w": "물·바위 타입",
+       "a": "바위 섬 위에 올라가 등을 말리며 햇볕을 쬐어요",
+       "x": {
+        "at": [
+         0.57,
+         0.55
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "거북 얕은 풀 바위 섬에 올라가 등을 말리며 햇볕을 쬐었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "돌 테두리를 따라 끝에서 끝까지 조심조심 걸어가요",
+       "x": {
+        "at": "top",
+        "m": "walk wobble"
+       },
+       "l": [
+        "거북 얕은 풀 돌 테두리를 따라 조심조심 끝까지 걸어갔다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "물가에 다가왔다가 물이 튀자 깜짝 놀라 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "거북 얕은 풀에 다가갔다가 물이 튀자 깜짝 놀라 물러났다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-diver-helmet",
+     "n": "잠수부 헬멧",
+     "k": "수족관",
+     "glow": 0,
+     "d": "반짝이는 놋쇠로 만든 옛날 잠수부 헬멧이에요. 앞의 둥근 유리창으로 안을 들여다볼 수 있고, 둘레에 볼트가 박혀 있어요.",
+     "px": [
+      "........kkMnkk........",
+      "......kkyynNyYkk......",
+      ".....kyyyyyyyyYYk.....",
+      "....kyyyyyyyyyYYYk....",
+      "...kyyyyyyyJyyYYYYk...",
+      "..kyyyyyyymmMYYYYYYk..",
+      "..kyyyyJmmmmmMMYJYYk..",
+      ".kkyyyymmbbbbcMMYYYk..",
+      "kjYyyyymbbzbbccMYYjk..",
+      "kJjyyyymbaabcccMYYjk..",
+      ".kkYYYYmcbccccdnYjjk..",
+      "..kYYYYMcccccdDnjjJk..",
+      "..kYYYJMMccddDnNjJJk..",
+      "...kYYYYnMMnnnNjjJk...",
+      "....kYYYYYNNNjjjJk....",
+      "...kYYjjjjjjjjJJYYk...",
+      "...kYYyyjjjJJJJJJJk...",
+      "..kYYYyyyYYYjjJJJJJk..",
+      "..kYyJyyyJYYjJJJJJJk..",
+      ".kYYYYyyyYYYjjJJJJJYk.",
+      ".kYJJJJJJJJJJJJJJJJYk.",
+      "..kkkkkkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "D": "#285878",
+      "J": "#7a5022",
+      "M": "#bcc4cc",
+      "N": "#58606c",
+      "Y": "#e6b654",
+      "a": "#d4f0f6",
+      "b": "#8fd0e4",
+      "c": "#58a8cc",
+      "d": "#3a7ca8",
+      "j": "#b47e34",
+      "k": "#20202c",
+      "m": "#eef0f2",
+      "n": "#88929e",
+      "y": "#fae49a",
+      "z": "#ffffff"
+     },
+     "fit": "수족관 마당 한가운데",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "헬멧 안에 쏙 들어가 둥근 유리창으로 얼굴만 내밀어요",
+       "x": {
+        "at": [
+         0.52,
+         0.5
+        ],
+        "m": "win"
+       },
+       "l": [
+        "잠수부 헬멧 안에 쏙 들어가 둥근 유리창으로 얼굴만 내밀었다.",
+        "잠수부 헬멧 유리창 너머로 눈을 깜빡이며 밖을 구경했다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "헬멧을 통통 두드려 울리는 소리를 들어요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "잠수부 헬멧을 통통 두드려 웅웅 울리는 소리를 들었다."
+       ]
+      },
+      {
+       "w": "강철·전기 타입",
+       "a": "헬멧 옆에서 기술을 써 놋쇠를 반짝반짝 닦아요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "잠수부 헬멧 옆에서 기술을 써서 놋쇠를 반짝반짝 닦았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-giant-clam",
+     "n": "대왕 조개",
+     "k": "수족관",
+     "glow": 0,
+     "d": "입을 벌린 커다란 보랏빛 조개예요. 분홍 속살 위에 동그란 진주가 하나 놓여 있어요.",
+     "px": [
+      ".........kkkkkkkk.........",
+      "......kkkvvvvvvvvkkk......",
+      "....kkvvuvvvvuvvvvuvkk....",
+      "...kvvvvuvvvvuvvvvuvvVk...",
+      "..kvuvvvvuvvvuvvvuvvvVuk..",
+      ".kvvuvvvvuvvvuvvvuvvVVuVk.",
+      ".kvvvuvpppppzzpppppVVuVVk.",
+      ".kvvpppppppzzzzpppppPPVVk.",
+      "..kpppppppzzzzeEpppPPPPk..",
+      "..kppppppppzzeEpPPPPPPqk..",
+      ".kkkPPppppPPEEPPPPPPqqkkk.",
+      "kVvvvvveeeeeeeeeeeeevvvvvk",
+      ".kVVuVVVuVVVVuVVVVuuuuuuk.",
+      "..kkuVVVuVVVVuVuuuuuuukk..",
+      "....kkuuuuuuuuuuuuuukk....",
+      "......kkkkkkkkkkkkkk......",
+      ".........................."
+     ],
+     "pal": {
+      "E": "#d8ccb0",
+      "P": "#f088a6",
+      "V": "#a088d8",
+      "e": "#f6f0e0",
+      "k": "#20202c",
+      "p": "#ffc4d4",
+      "q": "#c4507a",
+      "u": "#6e5cb0",
+      "v": "#d6c4f4",
+      "z": "#ffffff"
+     },
+     "fit": "물가, 산호 아치 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "조개 안에 쏙 들어가 진주를 끌어안고 잠들어요",
+       "x": {
+        "at": "in",
+        "an": "Sleep"
+       },
+       "l": [
+        "대왕 조개 안에 쏙 들어가 진주를 끌어안고 잠들었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "조개 옆에서 진주를 신기한 듯 고개를 내밀어 들여다봐요",
+       "x": {
+        "m": "speek"
+       },
+       "l": [
+        "대왕 조개 옆에서 고개를 내밀어 반짝이는 진주를 들여다봤다."
+       ]
+      },
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "조개 앞에서 물 기술을 쏘아 조개를 깨끗이 씻어 줘요",
+       "x": {
+        "at": "front",
+        "m": "skill"
+       },
+       "l": [
+        "대왕 조개 앞에서 물 기술을 쏘아 조개를 깨끗이 씻어 줬다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-coral-arch",
+     "n": "산호 아치",
+     "k": "수족관",
+     "glow": 0,
+     "d": "분홍 산호 가지가 둥글게 휘어 만든 문이에요. 노란 산호 폴립이 콕콕 박혀 있고, 가지가 사방으로 뻗어 있어요.",
+     "px": [
+      "..........kk.....kk.........",
+      ".........kppkkkkkPpk........",
+      ".........kpppypppPPk........",
+      "....kk..kppppppppppk...kk...",
+      "...kppkkppyppppppyppk.kqqk..",
+      "....kpppppppppppppppPkkqqk..",
+      ".kk.kpppppppppppppppyPqqk...",
+      "kPPk.kpppppppppppppppPqk....",
+      ".kPPkpppppppkkkkpppppPPk.kk.",
+      ".kPQkpppppQk....kQpppPPkkQqk",
+      "..kPpppppQk......kQppPPPkQqk",
+      "...kppppQk........kQpPPPqqk.",
+      "..kpppppQk........kQpPPPPk..",
+      "..kppppQk..........kQPPPPk..",
+      ".kkppppQk..........kQPPPPk..",
+      "kPpppppQk..........kQPPPPPk.",
+      ".kpppppQk..........kQPPPPPk.",
+      ".kppypQk............kQPPPPPk",
+      ".kypppQk............kQPPPPk.",
+      ".kppppQk............kQPPPPk.",
+      ".kppppQk............kQPPPPk.",
+      ".kppppQk............kQPPPPk.",
+      ".kppppQk............kQPPPPk.",
+      ".kppppQk............kQPPPqk.",
+      "..kkkkk..............kkkkk.."
+     ],
+     "pal": {
+      "P": "#f088a6",
+      "Q": "#8a3058",
+      "k": "#20202c",
+      "p": "#ffc4d4",
+      "q": "#c4507a",
+      "y": "#fae49a"
+     },
+     "fit": "수족관 길목, 입구",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "아치 밑을 지나 반대편으로 걸어가요",
+       "x": {
+        "m": "through"
+       },
+       "l": [
+        "산호 아치 밑을 지나 반대편으로 걸어갔다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "아치 꼭대기에 날아와 앉아 날개를 접어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "산호 아치 꼭대기에 날아와 앉아 날개를 접었다."
+       ]
+      },
+      {
+       "w": "벌레·풀 타입",
+       "a": "뻗은 산호 가지를 타고 위쪽까지 올라가요",
+       "x": {
+        "at": [
+         0.15,
+         0.45
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "산호 아치 가지를 타고 위쪽까지 기어 올라갔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "아치 기둥 뒤에 숨어 고개만 빼꼼 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "산호 아치 기둥 뒤에 숨어 고개만 빼꼼 내밀었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-feed-bucket",
+     "n": "물고기 먹이 양동이",
+     "k": "수족관",
+     "glow": 0,
+     "d": "파랑·주황 물고기 꼬리가 삐죽 튀어나온 양철 양동이예요. 수족관 친구들 밥 시간에 쓰는 먹이통이에요.",
+     "px": [
+      ".................",
+      "....k...k........",
+      "..kkck.kck...kk..",
+      ".knkbckcdok.kOnk.",
+      "knk.kbcdkookOrknk",
+      "knk..kck.koOrkknk",
+      "knkkkcbdkkoOrkknk",
+      "kMNNNNNNNNNNNNNnk",
+      "kmmmmmmmmMMMMMMMk",
+      "kMMMmmmMMMnNNNNNk",
+      "kMMMmmmMMMnNNNNNk",
+      "kMMMmmmMMMnNNNNNk",
+      ".knnnnnnnnnnnnnk.",
+      ".kMMmmmMMMnNNNNk.",
+      ".kMMmmmMMMnNNNNk.",
+      ".kMMmmmMMMnNNNNk.",
+      "..kNNNNNNNNNNNk..",
+      "...kkkkkkkkkkk..."
+     ],
+     "pal": {
+      "M": "#bcc4cc",
+      "N": "#58606c",
+      "O": "#e87430",
+      "b": "#8fd0e4",
+      "c": "#58a8cc",
+      "d": "#3a7ca8",
+      "k": "#20202c",
+      "m": "#eef0f2",
+      "n": "#88929e",
+      "o": "#ffb454",
+      "r": "#a84626"
+     },
+     "fit": "어항·고래 분수 옆",
+     "acts": [
+      {
+       "w": "물·얼음 타입",
+       "a": "양동이에 고개를 넣고 물고기를 하나 꺼내 맛있게 먹어요",
+       "x": {
+        "an": "Eat"
+       },
+       "l": [
+        "물고기 먹이 양동이에서 물고기를 하나 꺼내 맛있게 먹었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "양동이 옆에서 킁킁 냄새를 맡고 고개를 쭉 내밀어 안을 들여다봐요",
+       "x": {
+        "m": "peek"
+       },
+       "l": [
+        "물고기 먹이 양동이 냄새를 킁킁 맡고 안을 들여다봤다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "양동이 손잡이에 날아와 앉아 꼬리 하나를 노려요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "물고기 먹이 양동이 손잡이에 날아와 앉아 물고기 꼬리를 노렸다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-whale-fountain",
+     "n": "고래 분수",
+     "k": "수족관",
+     "glow": 0,
+     "d": "돌 물받이 위에 앉은 파란 고래 조각이에요. 등의 숨구멍에서 물줄기가 퐁퐁 솟아 물보라가 흩어져요.",
+     "px": [
+      "..........kkkk..................",
+      ".........kzzzzk.................",
+      "........kzkazkzk................",
+      ".......kakkazkkak............k..",
+      ".......kkakazkakk.......kk..kbk.",
+      "......kakkkabkkkak.....kbbkkcck.",
+      ".......k..kabk..k.......kkbcck..",
+      "..........kabk...........kcck...",
+      ".......kkkkabckkkkkk.....kcck...",
+      ".....kkbbbbDDbbbbccckk..kcck....",
+      "....kbbbbbbbbbbbbbcccck.kcck....",
+      "...kbbbbbbbbbbbbbcccccckcck.....",
+      "..kbbbbbbbbbbbbbcccccccccck.....",
+      ".kbbbbzbbbbbbbbcccccccccdk......",
+      ".kcbbbkbbbbbcccccccccccddk......",
+      ".kccccbcccccccccccccccddDk......",
+      "..kDDDDDDcccccccccccdddDk.......",
+      "...kccccccccccccccddddDk........",
+      "....kaEaEaEaEaEaEdddDDkkkk......",
+      "..kkeeeEEEEEEEEEEEEDEEEEEEkk....",
+      ".keeeebbbbbbbEbbbbbbbbbbbEEEk...",
+      "kEfcccccccccccccccccccccccccfk..",
+      ".kEEEEEeeeeeeEEEEEfffffffffffk..",
+      ".kEEEEEeeeeeeEEEEEfffffffffffk..",
+      ".kEEEEEeeeeeeEEEEEfffffffffffk..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "D": "#285878",
+      "E": "#d8ccb0",
+      "a": "#d4f0f6",
+      "b": "#8fd0e4",
+      "c": "#58a8cc",
+      "d": "#3a7ca8",
+      "e": "#f6f0e0",
+      "f": "#a8987c",
+      "k": "#20202c",
+      "z": "#ffffff"
+     },
+     "fit": "광장 가운데, 길이 모이는 곳",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "솟는 물줄기 위에서 날갯짓하며 물보라를 맞아요",
+       "x": {
+        "at": "top",
+        "m": "flap"
+       },
+       "l": [
+        "고래 분수 물줄기 위에서 날갯짓하며 물보라를 맞았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "고래 등에 기어올라 숨구멍 옆에서 물줄기를 맞아요",
+       "x": {
+        "at": [
+         0.4,
+         0.35
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "고래 분수 등에 기어 올라가 숨구멍 옆에서 물줄기를 맞았다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "물받이 앞에서 물 기술을 쏘아 고래와 물줄기 시합을 해요",
+       "x": {
+        "at": "front",
+        "m": "skill"
+       },
+       "l": [
+        "고래 분수 앞에서 물 기술을 쏘아 고래와 물줄기 시합을 했다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "분수 곁에 왔다가 물보라에 놀라 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "고래 분수 곁에 왔다가 물보라에 놀라 물러났다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-fish-sign",
+     "n": "물고기 간판",
+     "k": "수족관",
+     "glow": 0,
+     "d": "나무 기둥 꼭대기에 주황 물고기 모양 판을 단 수족관 간판이에요. 비늘과 지느러미까지 칠해 놨어요.",
+     "px": [
+      "..k.......kk..........",
+      ".kbk.....kOOk.........",
+      ".kk..kkkkOkkOk........",
+      "kbkkkoooooooookk....k.",
+      ".kkooooooooooooOk..kok",
+      ".kooooorooOooOoOOkkOOk",
+      ".koozoorooooooOOOOOOk.",
+      "koookkoroooOoOOOOrrrk.",
+      ".krooooroOooOOOOOrrrk.",
+      ".koroooooOOOOOOOrkkrrk",
+      "..kOyyyyyyyyyyyrk..krk",
+      "...kkOYYYYYYYrkk....k.",
+      ".....kkkkrwhHk........",
+      "........kWwhHk........",
+      "........kWwhHk........",
+      "........kWwhHk........",
+      "........kWhhHk........",
+      "........kWwhHk........",
+      "........kWwhHk........",
+      "........kWwhHk........",
+      "........kWwhHk........",
+      "........kWhhHk........",
+      "........kWwhHk........",
+      "........kWwhHk........",
+      ".......kkWwhHkk.......",
+      "......khWWhhHHHk......",
+      "......khWWhhHHHk......",
+      ".......kkkkkkkk......."
+     ],
+     "pal": {
+      "H": "#603c24",
+      "O": "#e87430",
+      "W": "#c48c56",
+      "Y": "#e6b654",
+      "b": "#8fd0e4",
+      "h": "#94603a",
+      "k": "#20202c",
+      "o": "#ffb454",
+      "r": "#a84626",
+      "w": "#e8bc84",
+      "y": "#fae49a",
+      "z": "#ffffff"
+     },
+     "fit": "수족관 입구, 길가",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "물고기 간판 등지느러미 위에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "물고기 간판 등지느러미 위에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "간판 기둥에 기대 서서 물고기 그림을 올려다봐요",
+       "x": {
+        "at": "under",
+        "m": "peek"
+       },
+       "l": [
+        "물고기 간판 기둥에 기대 서서 물고기 그림을 올려다봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "기둥 밑동에 등을 기대고 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "물고기 간판 기둥 밑에 등을 기대고 꾸벅꾸벅 낮잠을 잤다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aq-octopus-slide",
+     "n": "문어 미끄럼틀",
+     "k": "수족관",
+     "glow": 0,
+     "d": "커다란 분홍 문어 머리 밑에 작은 문이 있고, 긴 다리 하나가 미끄럼틀이 되어 땅까지 이어져요. 다리엔 빨판이 콕콕 붙어 있어요.",
+     "px": [
+      "........kkkkk.....................",
+      ".....kkkppppPkkk..................",
+      "....kppppppppPPPk.................",
+      "...kppppppppppPPPk................",
+      "..kpppzppppppqPPPPk...............",
+      "..kppzqqppppppPPPPk...............",
+      ".kpppppppppppPPPPPPk..............",
+      ".kpppppppppppPPPPPPk..............",
+      "kpppppppppppPPPqPPPqk.............",
+      "kppppqpppppPPPPPqPPqk.............",
+      "kpppppppppPPPPPPPPqqpkk...........",
+      "kPpppppppPPPPPPPPPqqppPk..........",
+      "kPPpppzzPPPPPzzPPqqqpppPk.........",
+      "kPPPPPzkPPPPPzkPPqqQppppPk........",
+      ".kPPPPekPPPPPekPqqqPpppppPk.......",
+      ".kPPPPPPPPPPPPPqqqQkPPepppPk......",
+      "..kPPPPPPPPPPPqqqQk.kkPppppPk.....",
+      "..kPPPPPPHHHqqqqQQk...kPepppk.....",
+      "...kqPPPPHHHqqqQQk.....kPppppk....",
+      "...kkqqqHHHHHQQQk.......kPeppPk...",
+      "..kpppPkHHHHHpppPk.......kppppPk..",
+      ".kpppPPqHHHHHppPPqk.......kppppk..",
+      ".kPPPPPpppPPPPPPPQk.......kPepppk.",
+      "..kPPPqPPPPPQPPPqkk........kPpppPk",
+      ".kqkkkkkPPPqkkkkkkqk........kPPPqk",
+      "..kqk...kkkk......kqk........kqqk.",
+      "...k...............k..........kk.."
+     ],
+     "pal": {
+      "H": "#603c24",
+      "P": "#f088a6",
+      "Q": "#8a3058",
+      "e": "#f6f0e0",
+      "k": "#20202c",
+      "p": "#ffc4d4",
+      "q": "#c4507a",
+      "z": "#ffffff"
+     },
+     "fit": "놀이터 쪽, 넓은 자리",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "문어 머리 꼭대기에서 다리 미끄럼틀을 타고 쭉 미끄러져 내려와요",
+       "x": {
+        "m": "slide"
+       },
+       "l": [
+        "문어 미끄럼틀 다리를 타고 쭉 미끄러져 내려왔다.",
+        "문어 미끄럼틀을 신나게 미끄러져 내려와 데굴 굴렀다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "문어 머리 밑 작은 문 안에 숨었다가 고개를 빼꼼 내밀어요",
+       "x": {
+        "at": [
+         0.3,
+         0.78
+        ],
+        "m": "hide peek"
+       },
+       "l": [
+        "문어 미끄럼틀 머리 밑 작은 문에 숨었다가 고개를 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "미끄럼틀 다리를 영차 밀어 흔들어 봐요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "문어 미끄럼틀 다리를 영차 밀어 흔들어 봤다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "미끄럼틀 위에 물 기술을 뿌려 더 미끌미끌하게 만들어요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "문어 미끄럼틀에 물 기술을 뿌려 더 미끌미끌하게 만들었다."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": 1796510849864,
    "theme": "숲속 꼬마 아이스크림 가게",
    "note": "오늘은 달콤한 아이스크림 가게를 열었어요! 딸기·바닐라·초코·민트 네 가지 맛 색을 모든 소품에 똑같이 써서 한데 놓으면 진짜 가게 골목처럼 보이게 맞췄고, 얼음 타입은 시원하게 쉬고 불꽃 타입은 냉기에 놀라 피하는 반응을 넣었어요.",
