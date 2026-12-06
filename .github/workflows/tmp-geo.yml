@@ -10,4 +10,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests || true
-      - run: python3 tools/ev-map.py --geo 롯데타워 83타워 동북아무역타워 진주성 울돌목 우수영 세계무술공원 태권도원 화랑마을 해운대 || true
+      - run: python3 tools/ev-map.py --geo 83타워 동북아무역타워 진주성 울돌목 전라우수영 충주세계무술공원 세계무술공원 태권도원 화랑마을 명량대첩비 해남우수영관광지 || true
