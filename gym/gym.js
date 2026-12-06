@@ -234,7 +234,7 @@ const gradeOf = (rep, gm = st()?.gmax ?? 99) => { let i = 0; GRADES.forEach(([v]
 
 // ---------- 저장 ----------
 const st = () => S.gym;
-const myTypes = () => { const c = Array(19).fill(0); S.box.forEach(p => GA.pTy(p).forEach(t => c[t]++)); return c; };
+const myTypes = () => { const c = Array(19).fill(0); S.box.forEach(p => !window.trCp?.(p) && GA.pTy(p).forEach(t => c[t]++)); return c; };
 const trName = () => (trOf().n || '').trim();
 const NK = () => trName() || '관장님';   // 경완 2026-11-12 '왜 관장님이라고 해? 닉네임 안 부르고': 강박사는 닉네임으로 부름 (닉네임 없을 때만 관장님)
 const defName = ty => `${TYPE_KO[ty]} 체육관`;   // 이름 8자 제한에 맞춰 (경완 2026-10-29)

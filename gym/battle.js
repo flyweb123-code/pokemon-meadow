@@ -2662,7 +2662,7 @@ function boxWin(add, tmId, done, O) { bxTy = 0; bxLu = false; bxSort = O?.view ?
     const lu = new Set(O?.view ? [] : curLu()), q = bxQ.toLowerCase();
     const key = { st: x => statsOf(x.P.sp != null ? x.P : x.m?.sp, x.m?.lv || 1, x.P.iv || [0, 0, 0, 0, 0, 0], x.m?.nat || 'hardy', x.m?.ev).reduce((a, b) => a + b, 0) * 1e3 + (x.m?.lv || 0), lv: x => (x.m?.lv || 0) * 1e3 + GA.ivSum(x.P), rank: x => (RK_ORD[GA.rankOf(x.P)] || 0) * 1e5 + (x.m?.lv || 0), new: x => +x.P.t || +x.P.id || 0 }[bxSort] || (x => (x.m?.lv || 0));
     // 라인업 고르기는 가진 포켓몬 전부: 다른 타입은 흐리게(못 고름), 고를 수 있는 포켓몬이 앞에 (경완 2026-10-28)
-    const all = O ? O.list() : S.box.filter(tyOk), tys = P => GA.pTy(P), luAll = new Set((S.gym?.lu || []).flat());
+    const all = (O ? O.list() : S.box.filter(tyOk)).filter(P => !window.trCp?.(P)), tys = P => GA.pTy(P), luAll = new Set((S.gym?.lu || []).flat());
     // 타입 필터: 목록에 있는 타입만 아이콘으로, 고르면 그 타입이 들어간 포켓몬만 (경완 2026-10-29)
     const gt = S.gym?.ty || 0, TY = [...new Set(all.flatMap(tys))].filter(t => t !== gt).sort((a, b) => a - b); if (bxTy && !TY.includes(bxTy)) bxTy = 0;   // 체육관 타입은 기본, 나머지 한 타입을 팝업에서 고르기 (경완 2026-10-29)
     bxTyAll = TY;
