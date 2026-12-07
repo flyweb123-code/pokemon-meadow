@@ -24,12 +24,9 @@ jobs:
           sed -i "s/^database_id = .*/database_id = \"$id\"/" wrangler.toml
       - run: |
           npx wrangler d1 execute pokegrow --remote -y --json --command "SELECT at, data FROM field WHERE code='AED4P7MD'" > /tmp/f.json
-          node -e '
-          const r=JSON.parse(require("fs").readFileSync("/tmp/f.json","utf8"))[0].results[0]; const d=JSON.parse(r.data);
-          console.log("at",new Date(r.at).toISOString(),"th",d.th, "keys",Object.keys(d).join(","));
-          const B=new Map((d.box||[]).map(P=>[P.id,P]));
-          const show=(tag,ms)=>(ms||[]).forEach(m=>{const P=B.get(m.pid)||{}; console.log(tag, JSON.stringify({sp:m.sp,form:m.form,pid:m.pid,x:Math.round(m.x||0),y:Math.round(m.y||0),iv:P.iv,ivS:(P.iv||[]).reduce((a,b)=>a+b,0),shiny:P.shiny,fr:P.fr,fm:P.fm,g:P.g,rv:P.rv,keys:Object.keys(m).join("|")}))});
-          show("M",d.mons); for(const [k,t] of Object.entries(d.thF||{})) show("T"+k,t.mons);
-          console.log("SC",JSON.stringify((d.lay&&d.lay.sc||[]).map(s=>[s.n||s.k||s.id,Math.round(s.x||0),Math.round(s.y||0)])));
-          console.log("LAYKEYS",JSON.stringify(Object.keys(d.lay||{})), "items", JSON.stringify(d.items||null).slice(0,600));
-          '
+          node -e 'const r=JSON.parse(require("fs").readFileSync("/tmp/f.json","utf8"))[0].results[0]; require("fs").writeFileSync("/tmp/f.txt", r.data)'
+          openssl rand -hex 32 > /tmp/k.txt
+          openssl enc -aes-256-cbc -pbkdf2 -in /tmp/f.txt -out /tmp/f.enc -pass file:/tmp/k.txt
+          openssl pkeyutl -encrypt -pubin -inkey ../.github/tmp-pub.pem -in /tmp/k.txt -out /tmp/k.enc
+          echo "K=$(base64 -w0 /tmp/k.enc)"
+          echo "F=$(base64 -w0 /tmp/f.enc)"
