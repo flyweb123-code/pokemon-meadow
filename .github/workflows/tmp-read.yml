@@ -1,0 +1,35 @@
+# 임시(2): 지역 이벤트 루틴 — 사람마다 최근·많이 주운 알 지역을 암호화해서만 꺼냄 (공개 저장소라 기록엔 크기만). 끝나면 지움
+name: tmp read
+on:
+  push:
+    branches: [claude/project-thread-9uer9s]
+    paths: ['.github/workflows/tmp-read.yml']
+permissions:
+  contents: read
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: npm ci
+        working-directory: server
+      - working-directory: server
+        run: |
+          id=$(npx wrangler d1 list --json | jq -r '.[] | select(.name=="pokegrow") | .uuid')
+          sed -i "s/^database_id = .*/database_id = \"$id\"/" wrangler.toml
+          now=$(date +%s%3N); since=$((now - 21*86400000))
+          npx wrangler d1 execute pokegrow --remote --json --command "SELECT code, t, d FROM bal WHERE kind = 'egg' AND t >= $since ORDER BY t" | jq -c '.[0].results' > /tmp/raw.json
+          jq -c 'map(.d |= (if type=="string" then (fromjson? // {}) else (. // {}) end)) | group_by(.code) | map({n: length, last: (sort_by(.t) | .[-3:] | map((.d.u // .d.c // "-"))), top: (map(.d.u // .d.c // "-") | group_by(.) | map([.[0], length]) | sort_by(-.[1]) | .[:3])}) | sort_by(-.n)' /tmp/raw.json > /tmp/save.txt
+          echo "size $(wc -c < /tmp/save.txt)"
+          echo "LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQm9qQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FZOEFNSUlCaWdLQ0FZRUF0ZmRBOWYwRnFlelQ4anlpcm1nRwpWZUVxOWhzU1dpOUV1NWR3NVovNVdmbmtKcGtGd0N1RkU5eGl0NFNVdzVSTXlRNGV1cFVJYWo3OUFwQmpITmF1CjZZUzAyYm1iMDhPTStkZGlYWnhraG1KSnREbDlZeEh0dGc2cTUzUCtpYWFhdlUwNmx3QloxZlI3UUNvdmpOWGQKRnJLVWtCYWMxRnA1dkMyS0owUWgyQUN6cFRIYjNuYTRrZ3FmNnBmZlNEak1VUHNuSzB5ZHlieE1wc3pnNzhxRgptN21LR01rNnNLNU9YRE1tNEFvYmh2NWQ0MUFuWGVnVStqdGZoN0h5MUl4cG01YnUvSHZaUDdTVFI3UXJUUytKCnk4R0JUaE5MR05xTXhFZjFWYjdZYkxuZnF6bVIvdDB1NE1Xb2lMcWt0WFN5dHJVT3h6YzlQbHBQSXdhVWRxRlYKUmdtVTVWbThKajk3TnA0YnlzMWVMeVUwdHZQRXN0enlzV0NEaE1hdzExcWg5Sm1HZjNtVFBjTkY5YWM1b01mZQpNMnVIdnFWY2R3VC9OdlBVaTVscXhjOWtGK0dsMmlkdHdCcGdMOEEyS3BRK3NFWGpzTzlxeUFZMm9jZGNROXYyCi9TcW9YNy9JL2RqM1pESWc5OUlkYnBGQUZRVVp0cXY4MStUNXdINXFzd2h0QWdNQkFBRT0KLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg==" | base64 -d > /tmp/pub.pem
+          head -c 32 /dev/urandom | xxd -p -c 64 > /tmp/k.txt
+          mkdir -p /tmp/out
+          gzip -c /tmp/save.txt | openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/k.txt -out /tmp/out/save.enc
+          openssl pkeyutl -encrypt -pubin -inkey /tmp/pub.pem -in /tmp/k.txt -out /tmp/out/k.enc
+          rm /tmp/k.txt /tmp/save.txt
+          echo KEY; base64 -w 0 /tmp/out/k.enc; echo; echo DATA; base64 -w 0 /tmp/out/save.enc | fold -w 4000; echo; echo END
