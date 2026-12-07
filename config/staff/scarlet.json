@@ -1,6 +1,895 @@
 {
  "days": [
   {
+   "at": 1796683618585,
+   "theme": "숲속 꼬마 낚시터",
+   "note": "오늘은 연못가에 작은 낚시터를 꾸몄어요! 나무 갈색·찌 빨강·물빛 파랑을 모든 소품에 맞춰 한데 놓으면 선착장처럼 보이게 했고, 꼬마 등대는 밤에 등불 방이 켜져요. 물 타입은 배를 씻어 주고, 벌레 타입은 찢어진 그물을 기워 주는 반응을 넣었어요.",
+   "items": [
+    {
+     "id": "fsh-pier-post",
+     "n": "밧줄 말뚝",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "선착장 끝에 박힌 굵은 나무 말뚝이에요. 허리에 밧줄을 칭칭 감았고, 발치엔 둥글게 사려 둔 밧줄 더미와 배를 묶는 쇠고리가 있어요.",
+     "px": [
+      "..................",
+      ".....kkkkkkkk.....",
+      "....kwwwwwwwwk....",
+      "....kWwwwwwwWk....",
+      ".....kwWWhhHk.....",
+      ".....kwWWhhHk.....",
+      "....krrrrrrrrk....",
+      "....kRqRqRqRRk....",
+      "....kqqqqqqqqk....",
+      ".....kwWWhhHk.....",
+      ".....kwWhhhHkk....",
+      ".....kwWhhhHMMk...",
+      ".....kwWWhhHknk...",
+      ".....kwWWhhHnnk...",
+      ".....kwWhhhHkk....",
+      "...kkkrrrrrrkkk...",
+      "..krrrrrrrRRRRRk..",
+      ".krrrrHHHHHHRRRqk.",
+      "krrqRHHHHHHHHqqqqk",
+      ".kRRqRRRHHqqqqqqk.",
+      "..kRRRqqqqqqqqqk..",
+      "...kkqqqqqqqqkk...",
+      ".....kkkkkkkk....."
+     ],
+     "pal": {
+      "w": "#e8bc84",
+      "W": "#c48c56",
+      "h": "#94603a",
+      "H": "#603c24",
+      "r": "#ecdcae",
+      "R": "#c8a66c",
+      "q": "#8a6c42",
+      "M": "#9aa4b2",
+      "n": "#5c6472",
+      "k": "#20202c"
+     },
+     "fit": "연못가, 나룻배 옆",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "말뚝 꼭대기에 날아와 앉아 물 쪽을 바라봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "밧줄 말뚝 꼭대기에 날아와 앉아 물 쪽을 한참 바라봤다.",
+        "밧줄 말뚝 위에 앉아 깃털을 고르며 쉬었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "발치에 사려 둔 밧줄 더미 앞에 몸을 말고 낮잠을 자요",
+       "x": {
+        "at": "front",
+        "an": "Sleep"
+       },
+       "l": [
+        "밧줄 말뚝 발치의 둥근 밧줄 더미 앞에 몸을 말고 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "말뚝에 감긴 밧줄을 잡아당기며 힘겨루기를 해요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "밧줄 말뚝에 감긴 밧줄을 힘껏 잡아당기며 힘겨루기를 했다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "말뚝에 등을 기대고 물결 소리를 들어요",
+       "x": {
+        "at": "under"
+       },
+       "l": [
+        "밧줄 말뚝에 등을 기대고 찰랑이는 물결 소리를 들었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-rowboat",
+     "n": "꼬마 나룻배",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "물가에 끌어 올려 둔 작은 나무 나룻배예요. 빨간 띠를 두르고, 뱃전 위에 노 하나를 비스듬히 걸쳐 두었어요.",
+     "px": [
+      ".k...kkkkkkkkkkk..........kkkk..k.",
+      "kwkkkqRRRRRRRRRRkkkkkkkkkkRRRRkkWk",
+      "kwwwkkkkkkkkkkkkRRRRRRRRRRqRRqWWhk",
+      "kwwwwwwwwwwwwwwwwwwwwwwwwwwwwwWWWk",
+      ".kwWWWWWWWhWWWWWWWWWWWhWWWWWWWWWk.",
+      ".kwWWWWWWWhWWWWWWWWWWWhWWWWWWWWWk.",
+      ".kwEeEEEeEEEeEEEeEEEeEEEeEEEeEEWk.",
+      "..kwWWWWWWWWWWWWWWWWWWWWWWWWWWWk..",
+      "...kwWWWWWWWWWWWWWWWWWWWWWWWWWk...",
+      "....kHHHHHHHHHHHHHHHHHHHHHHHHk....",
+      ".....kWhhhhhhhhhhhhhhhhhhhhhk.....",
+      "......kWhhhhhhhhhhhhhhhhhhhk......",
+      ".......kWHHHHHHHHHHHHHHHHHk.......",
+      "........kWHHHHHHHHHHHHHHHk........",
+      ".........kkkkkkkkkkkkkkkk.........",
+      ".................................."
+     ],
+     "pal": {
+      "w": "#e8bc84",
+      "W": "#c48c56",
+      "h": "#94603a",
+      "H": "#603c24",
+      "R": "#c8a66c",
+      "q": "#8a6c42",
+      "e": "#f08a70",
+      "E": "#d04c3c",
+      "k": "#20202c"
+     },
+     "fit": "연못가",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "배 안에 들어가 앉아 노 젓는 시늉을 하며 흔들려요",
+       "x": {
+        "at": "in",
+        "m": "ride",
+        "back": true
+       },
+       "l": [
+        "꼬마 나룻배 옆에서 노 젓는 시늉을 하며 몸을 흔들흔들했다."
+       ],
+       "li": [
+        "꼬마 나룻배 안에 들어가 앉아 노를 저으며 뱃놀이 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "뱃머리 옆에서 물 기술을 뿜어 배를 씻어 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "꼬마 나룻배 뱃머리에 물을 뿜어 진흙을 깨끗이 씻어 줬다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "배 꽁무니를 두 손으로 밀어 물 쪽으로 조금씩 옮겨요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "꼬마 나룻배 꽁무니를 힘껏 밀어 물 쪽으로 한 뼘 옮겼다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "배 옆구리에 기대 앉아 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "꼬마 나룻배 옆구리에 기대 앉아 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-rod-rack",
+     "n": "낚싯대 거치대",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "나무 상자에 기둥 두 개를 세운 낚싯대 걸이예요. 빨강·초록·쇠색 낚싯대 네 개가 나란히 꽂혀 있고 손잡이마다 작은 릴이 달렸어요.",
+     "px": [
+      "......k.......k.........",
+      ".....knk.....knk..k.....",
+      ".....kEZk.k..kGZkknk....",
+      ".....kEkZknk.kGkZkEk....",
+      ".....kEkZknk.kGkkkEk....",
+      ".....kEkkknk.kGk.kEk....",
+      "...kkkEkkknkkkGkkkEkk...",
+      "..kwwwEwwwnwwwGwwwEwwk..",
+      "..kHHHEHHHnHHHGHHHEHHk..",
+      "...kwWEkkknkkkGkkwEHk...",
+      "...kwWEk.knk.kGkkwEHk...",
+      "...kwWEk.knk.kGkkwEHk...",
+      "...kwWEk.knk.kGkkwEHk...",
+      "...kwWEk.knk.kGkkwEHk...",
+      "...kwWEMkknMkkGMkwEMk...",
+      "...kwWEnkknnkkGnkwEnk...",
+      "...kwWEk.knk.kGkkwEHk...",
+      "...kwWEk.knk.kGkkwEHk...",
+      "..kkwWEkkknkkkGkkwEHkk..",
+      ".kwwwWHwwwwwwwwwwwWHwWk.",
+      ".kwWWWWhWWWWhWWWWhWWWhk.",
+      ".kwWWWWhWWWWhWWWWhWWWhk.",
+      ".kwWWWWhWWWWhWWWWhWWWhk.",
+      ".kwWWWWhWWWWhWWWWhWWWhk.",
+      ".kwWWWWhWWWWhWWWWhWWWhk.",
+      ".kwWWWWhWWWWhWWWWhWWWhk.",
+      ".khHHHHHHHHHHHHHHHHHHHk.",
+      "..kkkkkkkkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "w": "#e8bc84",
+      "W": "#c48c56",
+      "h": "#94603a",
+      "H": "#603c24",
+      "E": "#d04c3c",
+      "M": "#9aa4b2",
+      "n": "#5c6472",
+      "G": "#5c9a44",
+      "Z": "#e6e4ec",
+      "k": "#20202c"
+     },
+     "fit": "연못가, 선착장 입구",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "가로대 위에 날아와 앉아 낚싯줄을 부리로 콕콕 쪼아요",
+       "x": {
+        "at": [
+         0.5,
+         0.28
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "낚싯대 거치대 가로대에 날아와 앉아 낚싯줄을 부리로 콕콕 쪼았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "아래 상자 뒤에 숨었다가 고개만 쏙 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "낚싯대 거치대 상자 뒤에 숨었다가 고개만 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "낚싯대를 하나 골라 들고 휘두르는 흉내를 내요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "낚싯대 거치대에서 빨간 낚싯대를 골라 휙 휘두르는 흉내를 냈다.",
+        "낚싯대 거치대 앞에서 어떤 낚싯대가 좋을지 하나씩 살펴봤다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "쇠 낚싯대에 찌릿 전기를 흘려 릴을 빙글 돌려요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "낚싯대 거치대의 쇠 낚싯대에 찌릿 전기를 흘려 릴을 빙글빙글 돌렸다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-tackle-box",
+     "n": "낚시 도구 상자",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "뚜껑을 활짝 연 초록 낚시 도구 상자예요. 위 칸 칸막이마다 빨강·노랑·하양·파랑 미끼 장난감이 꽂혀 있고, 앞에 쇠 잠금쇠가 반짝여요.",
+     "px": [
+      "....kkkkkkkkkkkkkkkkkkk.",
+      "...kgggggggggggggggggGGk",
+      "....kgGGGGGGGGGGGGGGGGGk",
+      "...kgGGGGGMMMMMGGGGGGGk.",
+      "...kgGGGGGnGGGnGGGGGGGk.",
+      "..kgGGGGGGGGGGGGGGGGGkk.",
+      "..kgGffffffffffffffffffk",
+      ".kHEHoHzHEHbHoHzHEHbHHk.",
+      ".kHHMHMHMHMHMHMHMHMHMHk.",
+      ".kgggggggggggggggggggGk.",
+      ".kgGGGGGGGGGGGGGGGGGGfk.",
+      ".kgGGGGGGGMmMMGGGGGGGfk.",
+      ".kgGGGGGGGMMMnGGGGGGGfk.",
+      ".kgGGGGGGGGGGGGGGGGGGfk.",
+      ".kffffffffffffffffffffk.",
+      ".knMMMMMMMMMMMMMMMMMMnk.",
+      "..kkkkkkkkkkkkkkkkkkkk..",
+      "........................"
+     ],
+     "pal": {
+      "H": "#603c24",
+      "E": "#d04c3c",
+      "m": "#dce0e8",
+      "M": "#9aa4b2",
+      "n": "#5c6472",
+      "g": "#8cc870",
+      "G": "#5c9a44",
+      "f": "#3c6a34",
+      "o": "#ffd45c",
+      "z": "#ffffff",
+      "b": "#5aa8cc",
+      "k": "#20202c"
+     },
+     "fit": "낚싯대 거치대 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "상자 앞에 쪼그려 앉아 반짝이는 미끼를 하나씩 꺼내 구경해요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "낚시 도구 상자 앞에 쪼그려 앉아 반짝이는 미끼를 하나씩 꺼내 구경했다."
+       ]
+      },
+      {
+       "w": "벌레 타입",
+       "a": "열린 뚜껑 뒤에 숨어 있다가 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "낚시 도구 상자 뚜껑 뒤에 숨어 있다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "상자 옆에 앉아 미끼 색깔을 맞춰 보며 정리해요",
+       "x": {
+        "m": "speek"
+       },
+       "l": [
+        "낚시 도구 상자 옆에 앉아 미끼를 색깔별로 가지런히 정리했다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-bobber-buoy",
+     "n": "왕 낚시찌",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "빨강·하양 반반 낚시찌를 크게 만든 장식이에요. 꼭대기 노란 끝이 멀리서도 눈에 띄고, 나무 받침 위에 동그랗게 올라앉아 있어요.",
+     "px": [
+      "........kk........",
+      ".......kook.......",
+      ".......kook.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".....kkkeekkk.....",
+      "....keeeeeeeEk....",
+      "...keeezeeEEEEk...",
+      "...keezeeEEEEEk...",
+      "..keeeeeEEEEEEEk..",
+      "..keeeeEEEEEEExk..",
+      ".keeeeEEEEEEExxxk.",
+      ".kzEEEEEEExxxxxxk.",
+      ".kzZZZZZZZZyyyyyk.",
+      ".kZZZZZZZyyyyyyyk.",
+      "..kZZZZZyyyyyyyk..",
+      "..kZZZZyyyyyyyyk..",
+      "...kZZyyyyyyyyk...",
+      "...kZyyyyyyyyyk...",
+      "....kyyyyyyyyk....",
+      "....kkhhhhhhkk....",
+      "...kwwwwwwwwwWk...",
+      "...kwWWWWWWWWhk...",
+      "...khHHHHHHHHHk...",
+      "....kkkkkkkkkk....",
+      ".................."
+     ],
+     "pal": {
+      "w": "#e8bc84",
+      "W": "#c48c56",
+      "h": "#94603a",
+      "H": "#603c24",
+      "e": "#f08a70",
+      "E": "#d04c3c",
+      "x": "#8e2c2a",
+      "z": "#ffffff",
+      "Z": "#e6e4ec",
+      "y": "#b4b8c6",
+      "m": "#dce0e8",
+      "n": "#5c6472",
+      "o": "#ffd45c",
+      "k": "#20202c"
+     },
+     "fit": "연못가",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "찌 꼭대기 노란 끝에 날아와 앉아 균형을 잡아요",
+       "x": {
+        "at": "top",
+        "m": "fly wobble"
+       },
+       "l": [
+        "왕 낚시찌 꼭대기에 날아와 앉아 날개를 펴고 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "둥근 찌를 톡 건드려 오뚝이처럼 흔들리게 해요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "왕 낚시찌를 톡 건드려 오뚝이처럼 흔들흔들하게 했다.",
+        "왕 낚시찌를 콕 밀고는 흔들리는 걸 신기하게 쳐다봤다."
+       ]
+      },
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "찌 둘레를 빙글빙글 돌며 물고기가 물었나 살펴요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "왕 낚시찌 둘레를 빙글빙글 돌며 물고기가 물었나 살폈다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-net-rack",
+     "n": "그물 말리는 틀",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "나무 기둥 두 쌍에 가로대를 걸고 고기 그물을 널어 말리는 틀이에요. 그물 아래 끝엔 빨간 찌가 줄줄이 달렸고, 작은 물고기 한 마리가 그물코에 걸려 있어요.",
+     "px": [
+      "..............................",
+      "....kkkkkkkkkkkkkkkkkkkkkk....",
+      "...kwwwwwwwwwwwwwwwwwwwwwwk...",
+      "...kHHHHHHHHHHHHHHHHHHHHHHk...",
+      "....kkrqqrqqrqqrqqrqqrqqkk....",
+      ".....krqqrqqrqqrqqrqqrqqk.....",
+      ".....kqrrqrrqrrqrrqrrqrrk.....",
+      "....kWrqqrqqrqqrqqrqqrqqhk....",
+      "....kWrqqrqqrqqrqqrqqrqqhk....",
+      "....kWqrrqrrqbbcrrqrrqrrhk....",
+      "....kWhqqrqqbqqrqqrqqrqWhk....",
+      "....kWhqqrqqrqqrqqrqqrqWhk....",
+      "....kWhrrqrrqrrqrrqrrqrWhk....",
+      "....kWhqqrqqrqqrqqrqqrqWhk....",
+      "...kWhkqqrqqrqqrqqrqqrqkWhk...",
+      "...kWhkrrqrrqrrqrrqrrqrkWhk...",
+      "...kWhkkqrqqrqqrqqrqqrkkWhk...",
+      "...kWhkeEhreErkeEkreEkkrWhk...",
+      "...kWhkEEhkEEkkEEkkEEk.kWhk...",
+      "...kWhkkkhkkk..kk..kWk.kWhk...",
+      "...kWhk.khk........kWk.kWhk...",
+      "..kWhk...khk......kWk...kWhk..",
+      "..kWhk...khk......kWk...kWhk..",
+      "..kWhk...khk......kWk...kWhk..",
+      "..kWhk...khk......kWk...kWhk..",
+      "...kk.....k........k.....kk..."
+     ],
+     "pal": {
+      "w": "#e8bc84",
+      "W": "#c48c56",
+      "h": "#94603a",
+      "H": "#603c24",
+      "r": "#ecdcae",
+      "q": "#8a6c42",
+      "e": "#f08a70",
+      "E": "#d04c3c",
+      "b": "#8cc4e0",
+      "c": "#3a78a4",
+      "k": "#20202c"
+     },
+     "fit": "연못가, 선착장 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "걸어 놓은 그물 뒤로 숨어 그물코 사이로 얼굴을 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.6
+        ],
+        "m": "hide win",
+        "back": true
+       },
+       "l": [
+        "그물 말리는 틀 뒤에 숨어 그물코 사이로 얼굴을 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "가로대에 날아와 앉아 그물에 걸린 물고기를 노려봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "그물 말리는 틀 가로대에 날아와 앉아 그물에 걸린 물고기를 노려봤다."
+       ]
+      },
+      {
+       "w": "벌레 타입",
+       "a": "실을 뿜어 찢어진 그물코를 꼼꼼히 기워 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "그물 말리는 틀 앞에서 실을 뿜어 찢어진 그물코를 꼼꼼히 기워 줬다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "그물 아래 빨간 찌를 톡톡 쳐서 흔들어요",
+       "x": {
+        "at": "front",
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "그물 말리는 틀 아래 빨간 찌를 톡톡 쳐서 흔들었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-fish-trap",
+     "n": "대나무 통발",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "대나무를 엮어 만든 길쭉한 통발이에요. 깔때기 입구로 들어간 물고기가 못 나오게 되어 있고, 마디마다 밧줄로 단단히 묶었어요.",
+     "px": [
+      "............................",
+      "....kkk.....................",
+      "...kTTTkkkkkkkkkkkkkkkkkkk..",
+      "..kTTTTtttRttttttRtttttRttk.",
+      "..kUUUTtTtqtTtttTqttTttqTuuk",
+      ".kUUUUTtTtqtTtttTqttTttqTuUk",
+      ".kUUUUTtTtqtTtttTqttTttqTuUk",
+      ".kUUHUUtTtqtTtttTqttTttqTuUk",
+      ".kUUHUUtTtqtTtttTqttTttqTuUk",
+      ".kUUUUuTuTqTuTTTuqTTuTTquuUk",
+      ".kUUUUuTuTqTuTTTuqTTuTTquuUk",
+      "..kUUuuuuuquuuuuuquuuuuquuuk",
+      "..kuuuuuuuquuuuuuquuuuuquuk.",
+      "...kuuukkkkkkkkkkkkkkkkkkk..",
+      "....kkk.....................",
+      "............................"
+     ],
+     "pal": {
+      "t": "#e4cc80",
+      "T": "#b89a4c",
+      "u": "#7c6630",
+      "U": "#4e4020",
+      "R": "#c8a66c",
+      "q": "#8a6c42",
+      "H": "#2e2618",
+      "k": "#20202c"
+     },
+     "fit": "연못가, 나룻배 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "깔때기 입구로 쏙 들어갔다가 반대편으로 기어 나와요",
+       "x": {
+        "m": "through"
+       },
+       "l": [
+        "대나무 통발 깔때기 입구로 쏙 들어갔다가 낑낑대며 반대편으로 기어 나왔다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "통발을 굴려 보려고 옆에서 밀어요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "대나무 통발을 굴려 보려고 옆에서 영차영차 밀었다."
+       ]
+      },
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "통발 입구에 얼굴을 대고 안을 들여다봐요",
+       "x": {
+        "at": "side",
+        "m": "speek"
+       },
+       "l": [
+        "대나무 통발 입구에 얼굴을 대고 물고기가 들었나 들여다봤다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-bait-bucket",
+     "n": "미끼 양동이",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "흙을 담은 작은 양철 양동이예요. 손잡이 아래로 분홍 지렁이 미끼 두 마리가 꼬물꼬물 고개를 내밀고 있어요.",
+     "px": [
+      ".......kkkk.......",
+      "......kMMMMk......",
+      ".....kMkkkkMk.....",
+      "....kMPk..kPMk....",
+      "....kpkpkkpkpk....",
+      "..kkMpkkkkpkkMkk..",
+      ".kmmmmmmpmmmmmMMk.",
+      ".kmHHHHHHHHHHHHMk.",
+      "..kmmmMMMMnnnnnk..",
+      "..kmmmMMMMnnnnnk..",
+      "..kmmmMMMMnnnnnk..",
+      "...knnnnnnnnnnk...",
+      "...kmmMMMMnnnnk...",
+      "...kmmMMMMnnnnk...",
+      "...kmmMMMMnnnnk...",
+      "....knnnnnnnnk....",
+      "....kmmMMMnnnk....",
+      "....kmmMMMnnnk....",
+      ".....kkkkkkkk.....",
+      ".................."
+     ],
+     "pal": {
+      "m": "#dce0e8",
+      "M": "#9aa4b2",
+      "n": "#5c6472",
+      "H": "#5a3c24",
+      "p": "#f0a0b0",
+      "P": "#c86478",
+      "k": "#20202c"
+     },
+     "fit": "낚시 도구 상자 옆",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "양동이 테두리에 날아와 앉아 지렁이를 노려봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "미끼 양동이 테두리에 날아와 앉아 꼬물대는 지렁이를 노려봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "양동이 앞에 앉아 고개를 내민 지렁이와 눈을 맞춰요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "미끼 양동이 앞에 앉아 고개를 내민 지렁이와 눈을 맞췄다."
+       ]
+      },
+      {
+       "w": "풀·땅 타입",
+       "a": "양동이 흙을 앞발로 토닥여 지렁이 집을 다져 줘요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "미끼 양동이 흙을 앞발로 토닥토닥 다져 지렁이 집을 고쳐 줬다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-record-board",
+     "n": "월척 기록판",
+     "k": "낚시터",
+     "glow": 0,
+     "d": "낚시터에서 제일 큰 물고기를 그려 두는 나무 기록판이에요. 크림색 판에 파란 물고기 그림과 노란 자가 그려져 있고, 귀퉁이에 빨간 리본 메달이 걸려 있어요.",
+     "px": [
+      "................kEEk....",
+      "..kkkkkkkkkkkkkkkEEkkk..",
+      ".kwwwwwwwwwwwwwwwoowwWk.",
+      ".kwWWWWWWWWWWWWWWooWWhk.",
+      ".kwWsssssssssssssssSWhk.",
+      ".kwWsssssbbbbbbsssbSWhk.",
+      ".kwWsssbbaaaabbbsbbSWhk.",
+      ".kwWssbkbaaaabbbbbbSWhk.",
+      ".kwWssbbbbbbbbbbbbbSWhk.",
+      ".kwWsssbccccccccsccSWhk.",
+      ".kwWsssssccccccssscSWhk.",
+      ".kwWsssssssssssssssSWhk.",
+      ".kwWsssssssssssssssSWhk.",
+      ".kwWoHoHoHoHoHoHoHooWhk.",
+      ".kwWoHoooHoooHoooHooWhk.",
+      ".kwWsssssssssssssssSWhk.",
+      ".kwWSSSSSSSSSSSSSSSSWhk.",
+      ".kwWWWWWWWWWWWWWWWWWWhk.",
+      ".khHHHHHHHHHHHHHHHHHHHk.",
+      "..kkkwHkkkkkkkkkkwHkkk..",
+      "....kwHk........kwHk....",
+      "....kwHk........kwHk....",
+      "....kwHk........kwHk....",
+      "....kwHk........kwHk....",
+      "....kwHk........kwHk....",
+      "....kwHk........kwHk....",
+      "....kwHk........kwHk....",
+      "....kwHk........kwHk....",
+      "....kwHk........kwHk....",
+      ".....kk..........kk....."
+     ],
+     "pal": {
+      "w": "#e8bc84",
+      "W": "#c48c56",
+      "h": "#94603a",
+      "H": "#603c24",
+      "E": "#d04c3c",
+      "s": "#f4e6c0",
+      "S": "#d8c494",
+      "a": "#a4dcec",
+      "b": "#5aa8cc",
+      "c": "#3a78a4",
+      "o": "#ffd45c",
+      "k": "#20202c"
+     },
+     "fit": "낚시터 입구",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "기록판 앞에 서서 물고기 그림에 몸을 대고 키를 재 봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "월척 기록판 앞에 서서 물고기 그림 옆에 몸을 대고 키를 재 봤다.",
+        "월척 기록판 앞에서 물고기 그림보다 크다고 으스댔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "판 뒤에 숨었다가 옆으로 빼꼼 내다봐요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "월척 기록판 뒤에 숨었다가 옆으로 빼꼼 내다봤다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "판 꼭대기에 날아와 앉아 리본 메달을 부리로 만져요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "월척 기록판 꼭대기에 날아와 앉아 리본 메달을 부리로 콕콕 건드렸다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fsh-lighthouse",
+     "n": "꼬마 등대",
+     "k": "낚시터",
+     "glow": 1,
+     "d": "빨강·하양 줄무늬 탑 꼭대기에 노란 등불 방이 있는 작은 등대예요. 밤이면 등불 방이 환하게 켜져 물가 둘레를 비춰 줘요.",
+     "px": [
+      ".........kk.........",
+      "........kxxk........",
+      ".......keEEEk.......",
+      "......keEEEEEk......",
+      ".....keEEEEEEEk.....",
+      "....keEEEEEEEEEk....",
+      "....kMMlllnllMMk....",
+      "....kMMzLLnLlMMk....",
+      "....kMMlLLnLlMMk....",
+      "....kMMlLLnLlMMk....",
+      "....kMMlllnllMMk....",
+      "...kMMMMMMMMMMMMk...",
+      "...knnnnnnnnnnnnk...",
+      "....kkeeEEExxxkk....",
+      ".....keeEEExxxk.....",
+      ".....keeEEExxxk.....",
+      ".....keeEEExxxk.....",
+      ".....kzzZZZyyyk.....",
+      "....kzzZZZZyyyyk....",
+      "....kzzZZZZyyyyk....",
+      "....kzzZZZZyyyyk....",
+      "....keeEEEExxxxk....",
+      "....keeEEMnxxxxk....",
+      "...keeeEEnnxxxxxk...",
+      "...keeeEEnnxxxxxk...",
+      "...kzzzZZZZyyyyyk...",
+      "...kzzzZZZZyyyyyk...",
+      "...kzzzZZZZyyyyyk...",
+      "..kzzzZZZZZyyyyyyk..",
+      "..keeeEEEEExxxxxxk..",
+      ".kmmmmmmmmmmmmmmmmk.",
+      ".kMMMMnMMMMnMMMnMMk.",
+      ".knnnnnnnnnnnnnnnnk.",
+      "..kkkkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "e": "#f08a70",
+      "E": "#d04c3c",
+      "x": "#8e2c2a",
+      "z": "#ffffff",
+      "Z": "#e6e4ec",
+      "y": "#b4b8c6",
+      "m": "#dce0e8",
+      "M": "#9aa4b2",
+      "n": "#5c6472",
+      "l": "#fff4b0",
+      "L": "#ffd45c",
+      "k": "#20202c"
+     },
+     "fit": "연못가, 낚시터 끝",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "등불 방 지붕 꼭대기에 날아와 앉아 멀리 물가를 내다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "꼬마 등대 지붕 꼭대기에 날아와 앉아 멀리 물가를 내다봤다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "등불 방 높이에 떠서 불빛 둘레를 빙글빙글 돌아요",
+       "x": {
+        "at": [
+         0.5,
+         0.25
+        ],
+        "m": "flap circ"
+       },
+       "l": [
+        "꼬마 등대 등불 방 둘레를 빙글빙글 돌며 불빛을 구경했다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "등대 문 앞에서 전기를 보내 등불을 반짝 켜 줘요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "꼬마 등대 문 앞에서 찌릿 전기를 보내 등불을 반짝 켜 줬다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "돌 받침에 등을 기대고 앉아 쉬어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "꼬마 등대 돌 받침에 등을 기대고 앉아 새근새근 쉬었다."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": 1796597268649,
    "theme": "숲속 꼬마 수족관",
    "note": "오늘은 숲속에 작은 수족관을 열었어요! 물빛 파랑·산호 분홍·놋쇠 금빛 세 가지 색을 모든 소품에 맞춰 한데 놓으면 수족관 마당처럼 보이게 했고, 해파리 수조는 밤에 보랏빛으로 은은하게 빛나요. 물 타입은 물을 채우고 씻어 주고, 불꽃 타입은 물보라에 놀라 피하는 반응을 넣었어요.",
