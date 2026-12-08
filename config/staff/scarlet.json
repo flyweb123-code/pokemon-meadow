@@ -1,6 +1,987 @@
 {
  "days": [
   {
+   "at": 1796770010296,
+   "theme": "숲속 꼬마 빨래터",
+   "note": "오늘은 볕 좋은 날 숲속 빨래터를 꾸몄어요! 함지·다듬잇돌·항아리로 우리 빨래터 느낌을 살리고, 분홍·파랑·노랑 빨래 색을 모든 소품에 맞춰 한데 놓으면 빨랫줄 풍경처럼 보이게 했어요. 우산 건조대는 바람에 빙글 흔들리고, 불꽃 타입은 빨래를 말려 주고 격투 타입은 이불을 팡팡 털어요.",
+   "items": [
+    {
+     "id": "lnd-wash-tub",
+     "n": "나무 빨래 함지",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "쇠테를 두 줄 두른 둥근 나무 함지예요. 비눗물 거품이 동동 떠 있고, 골이 파인 나무 빨래판을 한쪽에 비스듬히 꽂아 두었어요.",
+     "px": [
+      ".....kkkkk................",
+      "....kwwwwwk...............",
+      "....kwhhhhk...............",
+      "....kwWWWhkkkkkkkkk.......",
+      "....kwhhhhWWWWWWWWWkkk....",
+      "...kkwWWWhAAAAAAAAAWWWkk..",
+      "..kWWAAaZaaacaZZZaaaAAWWk.",
+      "..kWAaaZaZaaaaaZacaZaaAWk.",
+      "..kWWAAaaaaZaaaaaaZaAAWWk.",
+      "...kkWWWAAAAAAAAAAAWWWkk..",
+      "..khhhhhhhhhhhhhhhhhhhhhk.",
+      "..knMMMMMnnnnnnnnnnnnnnnk.",
+      "...kwwWhWWhWWhWWhWWhWhHk..",
+      "...kwwWhWWhWWhWWhWWhWhHk..",
+      "....kwwWhWWhWWhWWhWWhHk...",
+      "....knMMMMnnnnnnnnnnnnk...",
+      ".....kwwWhWWhWWhWWhhHk....",
+      "......kkkkkkkkkkkkkkk....."
+     ],
+     "pal": {
+      "A": "#6aa6cc",
+      "H": "#603c24",
+      "M": "#9aa4b2",
+      "W": "#c48c56",
+      "Z": "#f2f0f4",
+      "a": "#a8dcec",
+      "c": "#c8c8d6",
+      "h": "#94603a",
+      "k": "#20202c",
+      "n": "#5c6472",
+      "w": "#e8bc84"
+     },
+     "fit": "빨래터 가운데, 연못 옆",
+     "acts": [
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "함지 안에 들어가 앉아 비눗물 거품 속에서 몸을 씻어요",
+       "x": {
+        "at": "in",
+        "m": "ride",
+        "back": true
+       },
+       "l": [
+        "나무 빨래 함지 옆에서 비눗물을 끼얹으며 몸을 씻었다."
+       ],
+       "li": [
+        "나무 빨래 함지 안에 쏙 들어가 앉아 비눗물 거품 속에서 몸을 씻었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "빨래판 앞에 서서 빨래를 북북 문지르는 흉내를 내요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "나무 빨래 함지의 빨래판에 대고 빨래를 북북 문지르는 흉내를 냈다.",
+        "나무 빨래 함지 앞에서 빨래판 골을 손으로 쓱쓱 문질러 봤다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "함지 가장자리에 날아와 앉아 거품을 부리로 톡톡 터뜨려요",
+       "x": {
+        "at": [
+         0.75,
+         0.38
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "나무 빨래 함지 가장자리에 날아와 앉아 비눗방울을 부리로 톡톡 터뜨렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "함지 뒤에 숨었다가 거품 위로 고개만 쏙 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "나무 빨래 함지 뒤에 숨었다가 거품 위로 고개만 쏙 내밀었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lnd-laundry-basket",
+     "n": "버들 빨래 바구니",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "버드나무 가지로 촘촘히 엮은 손잡이 달린 바구니예요. 파란 셔츠·분홍 수건·노란 양말이 넘칠 듯 수북이 담겨 있어요.",
+     "px": [
+      "...............kkk....",
+      "......kkkkkkkkkyyyk...",
+      ".....kZbbbbbZZpyyyk...",
+      ".....kZZZbbbZZpyyyk...",
+      "....kcZZZbbbpppyyYk...",
+      "..kkkbbbBbbbppPPPkkk..",
+      ".kuyyyyYYYYYYYYYYYYuk.",
+      "kYuuuuuuuuuuuuuuuuuuuk",
+      "kYyYyYyYyYyYyYyYyYYuuk",
+      "YYyyYyYyYyYyYyYyYyuuuu",
+      "kkyYyYyYyYyYyYyYyYYukk",
+      ".kyyYyYyYyYyYyYyYyuuk.",
+      "..kyyYyYyYyYyYyYyuuk..",
+      "..kyYyYyYyYyYyYyYYuk..",
+      "...kyYyYyYyYyYyYYuk...",
+      "....kkkkkkkkkkkkkk...."
+     ],
+     "pal": {
+      "B": "#5a82b8",
+      "P": "#d07484",
+      "Y": "#d0a044",
+      "Z": "#f2f0f4",
+      "b": "#8ab4dc",
+      "c": "#c8c8d6",
+      "k": "#20202c",
+      "p": "#f2a8b4",
+      "u": "#9c7028",
+      "y": "#f2d47a"
+     },
+     "fit": "빨래 함지 옆, 건조대 아래",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "빨래 더미 속에 들어가 앉아 포근하게 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "in",
+        "m": "ride",
+        "an": "Sleep",
+        "back": true
+       },
+       "l": [
+        "버들 빨래 바구니 옆에 기대 앉아 꾸벅꾸벅 졸았다."
+       ],
+       "li": [
+        "버들 빨래 바구니 속 보송한 빨래 더미에 파묻혀 새근새근 잠들었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "바구니에서 양말을 하나씩 꺼내 짝을 맞춰 봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "버들 빨래 바구니에서 양말을 하나씩 꺼내 짝을 맞춰 봤다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "바구니 손잡이를 잡고 영차 들어 올렸다 내려놓아요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "버들 빨래 바구니 손잡이를 잡고 영차 들어 올렸다 내려놓았다."
+       ]
+      },
+      {
+       "w": "풀·벌레 타입",
+       "a": "바구니 옆에 서서 풀린 버들가지를 엮어 고쳐 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "버들 빨래 바구니의 풀린 버들가지를 다시 촘촘히 엮어 고쳤다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lnd-rotary-dryer",
+     "n": "우산 빙글 건조대",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "쇠기둥 꼭대기에 우산살처럼 팔이 뻗은 빙글빙글 도는 빨래 건조대예요. 팔마다 빨간 집게로 셔츠·양말·수건을 매달아 바람에 돌며 말려요.",
+     "px": [
+      "............kkkk............",
+      "...........keeeEk...........",
+      ".........kkkEEEEkkk.........",
+      "......kkkZZZMMnnMMMkkk......",
+      "...kkkZZZMMMkMnknnnMMMkkk...",
+      ".kkZZZMMMkkkkMnkpppnnnMMMkk.",
+      "kZZMMMkyyYZZkMnkpppPkEnnnMMk",
+      "kMMbbBkyyYZZkMnkpppPkZZZcnnk",
+      ".kbbbBkyyYZZkMnkpppPkZZZckk.",
+      ".kbbbBkYYYkkkMnkppPPkZZZck..",
+      ".kbbbBkkkyk.kMnkppkkkZZZck..",
+      ".kbbbBk.kYk.kMnkkk..kZZZck..",
+      ".kBBBBk..k..kMnk....kZZZck..",
+      "..kkkk......knnk....kcccck..",
+      "............kMnk.....kkkk...",
+      "............kMnk............",
+      "............kMnk............",
+      "............kMnk............",
+      "............kMnk............",
+      "............kMnk............",
+      "............kMnk............",
+      "............kMnk............",
+      "............kMnk............",
+      "............kMnk............",
+      "............kMnk............",
+      ".........kkkkMnkkkk.........",
+      "........knMMMMMMMMnk........",
+      ".......kknnnnnnnnnnkk.......",
+      "......knMMMMMnnnnnnnnk......",
+      ".......kkkkkkkkkkkkkk......."
+     ],
+     "pal": {
+      "B": "#5a82b8",
+      "E": "#d04c3c",
+      "M": "#9aa4b2",
+      "P": "#d07484",
+      "Y": "#d0a044",
+      "Z": "#f2f0f4",
+      "b": "#8ab4dc",
+      "c": "#c8c8d6",
+      "e": "#f08a70",
+      "k": "#20202c",
+      "n": "#5c6472",
+      "p": "#f2a8b4",
+      "y": "#f2d47a"
+     },
+     "fit": "빨래터 한가운데, 볕 잘 드는 곳",
+     "acts": [
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "건조대 옆에서 날갯짓으로 바람을 일으켜 우산살을 빙글 돌려요",
+       "x": {
+        "m": "flap",
+        "fx": "spin"
+       },
+       "l": [
+        "우산 빙글 건조대 옆에서 날갯짓으로 바람을 일으켜 빨래를 빙글빙글 돌렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "매달린 수건 뒤에 숨었다가 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "우산 빙글 건조대에 매달린 수건 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "건조대 둘레를 빙글빙글 돌며 펄럭이는 빨래를 쫓아가요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "우산 빙글 건조대 둘레를 빙글빙글 돌며 펄럭이는 빨래를 쫓아다녔다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "건조대 아래에서 따뜻한 열기를 내뿜어 빨래를 보송하게 말려요",
+       "x": {
+        "m": "skill",
+        "fx": "spin"
+       },
+       "l": [
+        "우산 빙글 건조대 아래에서 따뜻한 열기를 뿜어 빨래를 보송보송하게 말렸다."
+       ]
+      }
+     ],
+     "mv": {
+      "st": [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "mp": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "o": [
+       14,
+       3
+      ],
+      "k": "swing",
+      "amp": 1.2
+     }
+    },
+    {
+     "id": "lnd-ironing-board",
+     "n": "꽃무늬 다리미판",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "파란 물방울무늬 천을 씌운 X자 다리 다리미판이에요. 위에는 빨간 손잡이 다리미가 놓여 있어서 김이 폴폴 날 것 같아요.",
+     "px": [
+      "................kEeeeeEk....",
+      "......kkkkkkkkkkEEEEEEEEkkk.",
+      ".kkkkkZZZZZZZZZZMZZZZZZMZZZk",
+      "kZZbZZbZZbZZbZZbZZbZZbZZbZZZ",
+      "cZbZZbZZbZZbZZbZZbZZbZZbZZZZ",
+      "kccccccccccccccccccccccccccZ",
+      ".kCCCCCCCCCCCCCCCCCCCCCCCCZk",
+      "..kkkkknMkkkkkkkkkMnkkkkkkk.",
+      ".......knMk.....kMnk........",
+      "........knMk...kMnk.........",
+      ".........knMk.kMnk..........",
+      "..........knMkMnk...........",
+      "...........knMnk............",
+      "...........kMnMk............",
+      "..........kMnknMk...........",
+      ".........kMnk.knMk..........",
+      "........kMnk...knMk.........",
+      ".....kkkMnk.....knMkkk......",
+      "....knnnnnk.....knnnnnk.....",
+      ".....kkkkk.......kkkkk......"
+     ],
+     "pal": {
+      "C": "#9a9ab0",
+      "E": "#d04c3c",
+      "M": "#9aa4b2",
+      "Z": "#f2f0f4",
+      "b": "#8ab4dc",
+      "c": "#c8c8d6",
+      "e": "#f08a70",
+      "k": "#20202c",
+      "n": "#5c6472"
+     },
+     "fit": "빨래 건조대 옆, 그늘",
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "다리미판 앞에서 다리미에 열기를 불어넣어 셔츠 주름을 쫙 펴요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "꽃무늬 다리미판 앞에서 다리미에 열기를 불어넣어 셔츠 주름을 쫙 폈다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "다리미판 아래 X자 다리 사이로 쏙 지나가요",
+       "x": {
+        "m": "through"
+       },
+       "l": [
+        "꽃무늬 다리미판 X자 다리 사이로 몸을 낮춰 쏙 지나갔다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "다리미판 끝에 날아와 앉아 날개를 활짝 펴고 깃털을 다려요",
+       "x": {
+        "at": [
+         0.12,
+         0.25
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "꽃무늬 다리미판 끝에 날아와 앉아 날개를 쫙 펴고 깃털을 매만졌다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "다리미판 다리에 등을 기대고 쉬어요",
+       "x": {
+        "at": "under"
+       },
+       "l": [
+        "꽃무늬 다리미판 다리에 등을 기대고 한숨 돌렸다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lnd-quilt-rack",
+     "n": "이불 너는 대나무 건조대",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "대나무 두 쌍을 사람 인(人) 자로 세우고 긴 장대를 걸친 건조대예요. 노란 꽃무늬가 박힌 분홍 솜이불을 반으로 접어 널어 두었어요.",
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kyyyuyyyyyuyyyyyuyyyyyuyyyyyyk",
+      "kYYYuYYYYYuYYYYYuYYYYYuYYYYYYk",
+      ".kkyYkPPPPPPPPPPPPPPPPPPkkyYk.",
+      "..kyYkeeppppppppppppppPPkkyYk.",
+      "..kyYkeeppypppppypppppPPkkyYk.",
+      "..kyYkeepyZypppyZyppppPPkkyYk.",
+      "..kyYkeeppypppppypppppPPkkyYk.",
+      "..kuukeeppppppppppppppPPkkuuk.",
+      "..kyYkeeppppppppppppppPPkkyYk.",
+      "..kyYkPPPPPPPPPPPPPPPPPPkkyYk.",
+      "..kyYkeeppppppppppppppPPkkyYk.",
+      ".kykYYYYYYYYYYYYYYYYYYYYYYkkYk",
+      ".kykkYeepyppyZypppyZypPPkykkYk",
+      ".kykkYeeyZyppypppppyppPPkykkYk",
+      ".kyuuYeepyppppppppppppPPkyuuYk",
+      ".kykkYeeppppppppppppppPPkykkYk",
+      ".kykkYPPPPPPPPPPPPPPPPPPkykkYk",
+      ".kykkYqPqqPqqPqqPqqPqqPqkykkYk",
+      ".kykkYkkkkkkkkkkkkkkkkkkkykkYk",
+      ".kykkYk.................kykkYk",
+      ".kyuuYk.................kyuuYk",
+      "kykkkkYk...............kykkkkY",
+      "kyk..kYk...............kyk..kY",
+      ".k....k.................k....k",
+      ".............................."
+     ],
+     "pal": {
+      "P": "#d07484",
+      "Y": "#d0a044",
+      "Z": "#f2f0f4",
+      "e": "#f08a70",
+      "k": "#20202c",
+      "p": "#f2a8b4",
+      "q": "#a04c60",
+      "u": "#9c7028",
+      "y": "#f2d47a"
+     },
+     "fit": "볕 잘 드는 풀밭 가장자리",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "이불 앞에 서서 먼지를 팡팡 털어내요",
+       "x": {
+        "at": "front",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "이불 너는 대나무 건조대 앞에서 솜이불을 팡팡 두드려 먼지를 털었다.",
+        "이불 너는 대나무 건조대의 이불을 힘차게 두들겨 볕에 부풀렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "늘어진 이불 뒤에 숨었다가 아래로 고개만 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "이불 너는 대나무 건조대의 솜이불 뒤에 숨었다가 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "대나무 장대 위에 날아와 앉아 볕을 쬐어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "이불 너는 대나무 건조대 장대 위에 날아와 앉아 따뜻한 볕을 쬐었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "이불 아래 그늘에 들어가 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep",
+        "back": true
+       },
+       "l": [
+        "이불 너는 대나무 건조대 아래 그늘에 들어가 포근하게 낮잠을 잤다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lnd-soap-crate",
+     "n": "비누 상자",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "분홍·노랑·파랑 비누를 차곡차곡 쌓아 둔 나무 상자예요. 위로 동글동글 비눗방울이 떠오르고, 옆면엔 하얀 상표 딱지를 붙였어요.",
+     "px": [
+      "....kkk...kkk....k..",
+      "...kaaak.kaaak..kak.",
+      "..kaZaaakkaZakkk.k..",
+      "..kaaaaakkaaaaaak...",
+      "..kaaaaak.kkaZaaak..",
+      "...kaaak.kkkaaaaak..",
+      "...kkkkkkZZZZYaaak..",
+      "..kZZZZPkyyyyYZZbk..",
+      "..kPPPPPkYYYYYBBBk..",
+      ".kwwwwwwwhwwwwwwwHk.",
+      ".kwWWWWWWhhWWWWWWHk.",
+      ".kwWWWWWWhhWWWWWWHk.",
+      ".kwWWWWWWhhWWWWWWHk.",
+      ".kwhhhhhhhhhhhhhhhk.",
+      ".kwWWWWWWhhWWWWWWHk.",
+      ".kwWZEZZWhhWZBZZWHk.",
+      ".kwWZZZZWhhWZZZZWHk.",
+      ".kwWWWWWWhhWWWWWWHk.",
+      ".kHHHHHHHHHHHHHHHHk.",
+      "..kkkkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "B": "#5a82b8",
+      "E": "#d04c3c",
+      "H": "#603c24",
+      "P": "#d07484",
+      "W": "#c48c56",
+      "Y": "#d0a044",
+      "Z": "#f2f0f4",
+      "a": "#a8dcec",
+      "b": "#8ab4dc",
+      "h": "#94603a",
+      "k": "#20202c",
+      "w": "#e8bc84",
+      "y": "#f2d47a"
+     },
+     "fit": "빨래 함지 옆",
+     "acts": [
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "상자 앞에서 물을 뿜어 비눗방울을 잔뜩 만들어요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "비누 상자 앞에서 물을 뿜어 동글동글 비눗방울을 잔뜩 피워 올렸다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "떠오르는 비눗방울을 따라 상자 위를 둥실둥실 맴돌아요",
+       "x": {
+        "at": "top",
+        "m": "flap"
+       },
+       "l": [
+        "비누 상자 위로 떠오르는 비눗방울을 따라 둥실둥실 맴돌았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "상자 위 비누에 코를 대고 킁킁 향기를 맡아요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "비누 상자에 코를 대고 분홍 비누 향기를 킁킁 맡았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "상자 뒤에 숨어서 비눗방울 사이로 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "비누 상자 뒤에 숨어 비눗방울 사이로 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lnd-dadeumi",
+     "n": "다듬잇돌과 방망이",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "매끈하게 깎은 넓적한 다듬잇돌이에요. 위에 곱게 갠 파란 천을 올려 두고, 나무 방망이 두 자루를 양쪽에 걸쳐 놓았어요.",
+     "px": [
+      "..kkkkkkkkwwwwwhk.........",
+      ".khhWWWWWWWWWWWhkkkk......",
+      "..kkkkwwwwwhBaaaaaaBkkkk..",
+      "....kkWWWWWhwWWWWWWWWWhhk.",
+      "...kssBBBBBBBBBBBBBBsskk..",
+      "..kZZZZZZZZZZZZZZZZZZZTk..",
+      "..kZssssssssssssssssssTk..",
+      "..kZsssssssssssSssssssTk..",
+      "..kZssSsssssssssssssssTk..",
+      "..kZssssssssssssssTsssTk..",
+      "..kSSSSSSSSSSSSSSSSSSSTk..",
+      "..kTTTTTTTTTTTTTTTTTTTTk..",
+      "...kkkkkkkkkkkkkkkkkkkk...",
+      ".........................."
+     ],
+     "pal": {
+      "B": "#5a82b8",
+      "S": "#a8a292",
+      "T": "#78725f",
+      "W": "#c48c56",
+      "Z": "#f2f0f4",
+      "a": "#a8dcec",
+      "h": "#94603a",
+      "k": "#20202c",
+      "s": "#d4cfc0",
+      "w": "#e8bc84"
+     },
+     "fit": "빨래 함지 옆, 마루 아래",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "방망이 두 자루로 천을 똑딱똑딱 리듬 맞춰 두드려요",
+       "x": {
+        "at": "front",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "다듬잇돌 위 천을 방망이 두 자루로 똑딱똑딱 장단 맞춰 두드렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "다듬잇돌 위에 올라가 앉아 다리를 달랑달랑 흔들어요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "다듬잇돌 위에 올라가 앉아 다리를 달랑달랑 흔들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "매끈하고 시원한 다듬잇돌에 기대 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "매끈하고 시원한 다듬잇돌에 볼을 대고 새근새근 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "바위·땅 타입",
+       "a": "다듬잇돌을 쓰다듬으며 돌결을 살펴봐요",
+       "x": {
+        "at": "side",
+        "m": "peek"
+       },
+       "l": [
+        "다듬잇돌의 매끈한 돌결을 쓰다듬으며 한참 들여다봤다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lnd-water-jar",
+     "n": "물 항아리와 바가지",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "빨래할 물을 길어 담아 둔 볼록한 갈색 옹기 항아리예요. 아가리에 물이 찰랑찰랑 차 있고, 반으로 쪼갠 노란 박 바가지를 걸쳐 두었어요.",
+     "px": [
+      "...........kkkkkkkk....",
+      "..........kuuuuuyyyk...",
+      ".....kkkkkkkuuuuZyyyk..",
+      "....kwoAaaaaAAoyyyyYk..",
+      "....kwOOOOOOOOOyyyYYk..",
+      ".....kOOOOOOOOOkyYyk...",
+      "....kkoooooooOkkkkk....",
+      "...koowooooooooOkk.....",
+      "..koowooooooooooOOk....",
+      ".kooowoooooooooooOHk...",
+      "koooowooooooooooooHk...",
+      "koooowooooooooooooHOk..",
+      "koooowooooooooooooHOk..",
+      "koooowooooooooooooHOk..",
+      "koooooooooooooooooHOk..",
+      "kOOOOOOOOOOOOOOOOOHOk..",
+      ".kOHHHHHHHHHHHHHHHHk...",
+      ".kOooooooooooooOOHOk...",
+      "..koOOoooooooOOOOHk....",
+      "...kkOOOOOOOOOOOkk.....",
+      "....kHHHHHHHHHHHk......",
+      ".....kkkkkkkkkkk......."
+     ],
+     "pal": {
+      "A": "#6aa6cc",
+      "H": "#603c24",
+      "O": "#8a6236",
+      "Y": "#d0a044",
+      "Z": "#f2f0f4",
+      "a": "#a8dcec",
+      "k": "#20202c",
+      "o": "#b88a5a",
+      "u": "#9c7028",
+      "w": "#e8bc84",
+      "y": "#f2d47a"
+     },
+     "fit": "빨래터 물가, 함지 옆",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "바가지로 물을 떠서 꿀꺽꿀꺽 마셔요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "물 항아리에서 바가지로 시원한 물을 떠서 꿀꺽꿀꺽 마셨다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "항아리에 물 기술을 뿜어 넘치도록 채워 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "물 항아리에 물을 뿜어 찰랑찰랑 넘치도록 가득 채웠다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "항아리 입구에 날아와 앉아 물을 콕콕 찍어 마셔요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "물 항아리 입구에 날아와 앉아 물을 콕콕 찍어 마셨다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "항아리 뒤에 숨었다가 옆으로 고개를 쏙 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "물 항아리 뒤에 숨었다가 옆으로 고개를 쏙 내밀었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lnd-laundry-cart",
+     "n": "수건 나르는 손수레",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "바퀴 두 개 달린 나무 손수레예요. 하양·분홍·파랑·노랑 수건을 반듯하게 개어 층층이 쌓았고, 빨간 손잡이를 밀면 덜컹덜컹 굴러가요.",
+     "px": [
+      "..........................",
+      "......kkkkkkkkkkkkk....kk.",
+      ".....kyyyyyyyyyyyyYk.kkeEk",
+      ".....kYYYYYYYYYYYYYkkMnEEk",
+      "....kbbbbbbbbbbbbbbBknnkk.",
+      "....kBBBBBBBBBBBBBBBkknk..",
+      ".....kppppppppppppPk.knk..",
+      ".....kPPPPPPPPPPPPPk.knk..",
+      "....kZZZZZZZZZZZZZZckknk..",
+      "..kkkccccccccccccccckknk..",
+      ".kwwwwwwwwwwwwwwwwwwwHnk..",
+      ".kwWWhWWWhWWWhWWWhWWWHk...",
+      ".kwWWhWWWhWWWhWWWhWWWHk...",
+      ".kwhhhhhhhhhhhhhhhhhhHk...",
+      ".kwWWhWWWhWWWhWWWhWWWHk...",
+      ".kwWWnnnWhWWWhWWnnnWWHk...",
+      ".kHHnMMMnHHHHHHnMMMnHHk...",
+      "..knMZMMMnkkkknMZMMMnk....",
+      "..knMMnMMnk..knMMnMMnk....",
+      "..knMMMMMnk..knMMMMMnk....",
+      "...knMMMnk....knMMMnk.....",
+      "....knnnk......knnnk......"
+     ],
+     "pal": {
+      "B": "#5a82b8",
+      "E": "#d04c3c",
+      "H": "#603c24",
+      "M": "#9aa4b2",
+      "P": "#d07484",
+      "W": "#c48c56",
+      "Y": "#d0a044",
+      "Z": "#f2f0f4",
+      "b": "#8ab4dc",
+      "c": "#c8c8d6",
+      "e": "#f08a70",
+      "h": "#94603a",
+      "k": "#20202c",
+      "n": "#5c6472",
+      "p": "#f2a8b4",
+      "w": "#e8bc84",
+      "y": "#f2d47a"
+     },
+     "fit": "빨래터 입구, 건조대 옆",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "손잡이를 잡고 수레를 끝에서 끝까지 밀고 다녀요",
+       "x": {
+        "m": "walk push",
+        "an": "Attack"
+       },
+       "l": [
+        "수건 나르는 손수레 손잡이를 잡고 덜컹덜컹 끝에서 끝까지 밀고 다녔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "수레에 올라타 쌓인 수건 위에 앉아 흔들흔들 실려 가요",
+       "x": {
+        "at": "top",
+        "m": "ride"
+       },
+       "l": [
+        "수건 나르는 손수레 옆에서 수건을 한 장씩 반듯하게 갰다."
+       ],
+       "li": [
+        "수건 나르는 손수레에 올라타 보송한 수건 위에 앉아 흔들흔들 실려 갔다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "수레 앞에서 수건을 한 장 꺼내 얼굴을 닦아요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "수건 나르는 손수레에서 분홍 수건을 한 장 꺼내 얼굴을 쓱쓱 닦았다."
+       ]
+      },
+      {
+       "w": "노말 타입 / 나머지 포켓몬",
+       "a": "수레 바퀴에 기대 앉아 쉬어요",
+       "x": {
+        "at": "under"
+       },
+       "l": [
+        "수건 나르는 손수레 바퀴에 기대 앉아 쉬었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lnd-wringer",
+     "n": "손잡이 빨래 짜개",
+     "k": "빨래터",
+     "glow": 0,
+     "d": "하얀 롤러 두 개 사이로 젖은 빨래를 넣고 옆 손잡이를 돌려 물을 꾹 짜는 옛날 탈수기예요. 아래 양철 대야로 짜낸 물이 떨어져요.",
+     "px": [
+      "....................kEEE",
+      ".....kkkkkkkkkkkkkk.knkk",
+      "....knMMMMMMMMMMMMnkknk.",
+      "....knnnnnnnnnnnnnnknnnk",
+      "...khhZZZZZZZZZZZZhnnnnn",
+      "...khhcccccccccccchnMMnn",
+      "...khhCCCCCCCCCCCChnnnnn",
+      "...khhcccccccccccchhnnnk",
+      "...kwWkaabbbbbbbBkWhkkk.",
+      "...kwWkaabBbbBbbBkWhk...",
+      "...kwWkaabBbbBbbBkWhk...",
+      "...kwWkaabBbbBbbBkWhk...",
+      "...kwWkaabBbbBbbBkWhk...",
+      "...kwWkaabBbbBbbBkWhk...",
+      "...kwWkaabBbbBbbBkWhk...",
+      "...kwWkBBBBBBBBBBkWhk...",
+      "...kwWkkkkkkkkkkkkWhk...",
+      "...kwWk..........kWhk...",
+      "...kwWk..........kWhk...",
+      "...kwWkkkkkkkkkkkkWhk...",
+      "...khhhhhhhhhhhhhhhhk...",
+      "...kwHHHHHHHHHHHHHHhk...",
+      "...kwZZZZZZZZZZZZZnhk...",
+      "...kwZMaaaaaaaaaaMnhk...",
+      "...kwZMMMMMMMMMMMMnhk...",
+      "...kwnnnnnnnnnnnnnnhk...",
+      "...kHHkkkkkkkkkkkkHHk...",
+      "....kk............kk...."
+     ],
+     "pal": {
+      "B": "#5a82b8",
+      "C": "#9a9ab0",
+      "E": "#d04c3c",
+      "H": "#603c24",
+      "M": "#9aa4b2",
+      "W": "#c48c56",
+      "Z": "#f2f0f4",
+      "a": "#a8dcec",
+      "b": "#8ab4dc",
+      "c": "#c8c8d6",
+      "h": "#94603a",
+      "k": "#20202c",
+      "n": "#5c6472",
+      "w": "#e8bc84"
+     },
+     "fit": "빨래 함지 옆",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "옆 손잡이를 힘껏 돌려 파란 천을 꾹꾹 짜요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "손잡이 빨래 짜개 손잡이를 힘껏 돌려 파란 천의 물을 꾹꾹 짜냈다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "롤러에 전기를 흘려 손잡이를 저절로 빙글빙글 돌려요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "손잡이 빨래 짜개 롤러에 찌릿 전기를 흘려 손잡이를 저절로 빙글빙글 돌렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "다리 사이 대야 옆에 숨어 떨어지는 물방울을 올려다봐요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "손잡이 빨래 짜개 다리 사이에 숨어 똑똑 떨어지는 물방울을 올려다봤다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "롤러 위에 날아와 앉아 고개를 갸웃거려요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "손잡이 빨래 짜개 롤러 위에 날아와 앉아 고개를 갸웃갸웃했다."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": 1796683618585,
    "theme": "숲속 꼬마 낚시터",
    "note": "오늘은 연못가에 작은 낚시터를 꾸몄어요! 나무 갈색·찌 빨강·물빛 파랑을 모든 소품에 맞춰 한데 놓으면 선착장처럼 보이게 했고, 꼬마 등대는 밤에 등불 방이 켜져요. 물 타입은 배를 씻어 주고, 벌레 타입은 찢어진 그물을 기워 주는 반응을 넣었어요.",
