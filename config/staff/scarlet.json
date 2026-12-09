@@ -1,6 +1,1045 @@
 {
  "days": [
   {
+   "at": 1796856454462,
+   "theme": "숲속 꼬마 크리스마스 선물 공방",
+   "note": "12월이 왔으니 숲속에 산타의 선물 공방을 차렸어요! 빨강·초록·금 세 가지 색을 모든 소품에 맞춰 한데 놓으면 공방 풍경이 되게 했고, 벽난로는 밤에 둘레를 따뜻하게 밝혀요. 썰매는 격투 타입이 밀어 주고, 스노볼은 흔들면 눈이 흩날려요.",
+   "items": [
+    {
+     "id": "xms-gift-pile",
+     "n": "선물 상자 더미",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "빨강·초록·파랑 상자가 계단처럼 쌓인 선물 더미예요. 상자마다 금·빨강·흰 리본이 다른 방향으로 묶여 있어 멀리서도 선물인 걸 알 수 있어요.",
+     "px": [
+      "....kk..kk...........",
+      "...kabkkbak..........",
+      "...kkaccakk..........",
+      "..kdddbadddk.........",
+      "..keeebaeeek.........",
+      "..kdffbaffek.........",
+      "..kdffbaffek.........",
+      ".kkgggccgggk.k....k..",
+      "khhhhijhhhhhkhkkkklk.",
+      "kmmmmijmmmmmkklmmlkk.",
+      "khhllijllllmnoohloook",
+      "khlllijllllmnpphlpppk",
+      "kjjjjiijjjjjnoqhlqqpk",
+      "krrrrrrrrrrrnqqhlqqpk",
+      "khlllijllllmnlllllllk",
+      "khlllijllllmnmmmmmmmk",
+      "khlllijllllmnqqhlqqpk",
+      "kssssttsssssnnnssnnnk",
+      ".kkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#f2eee8",
+      "b": "#ffffff",
+      "c": "#d4ccd0",
+      "d": "#a8d0f0",
+      "e": "#4a72b0",
+      "f": "#6a9ad8",
+      "g": "#34528a",
+      "h": "#f0806a",
+      "i": "#fff0a0",
+      "j": "#f0c850",
+      "l": "#d0443a",
+      "m": "#a8302e",
+      "n": "#563e80",
+      "o": "#c8a8e8",
+      "p": "#7656a4",
+      "q": "#9a74c8",
+      "r": "#c8963a",
+      "s": "#7a2228",
+      "t": "#946830"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "선물 상자 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "선물 상자 더미 뒤에 숨어 있다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "맨 위 파란 상자의 리본 위에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "선물 상자 더미 꼭대기 리본 위에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "상자 앞에 앉아 리본을 이리저리 당겨 보며 무엇이 들었을까 궁금해해요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "선물 상자 더미 앞에서 리본을 당겨 보며 무엇이 들었을지 궁금해했다."
+       ]
+      },
+      {
+       "w": "큰 격투·노말 타입",
+       "a": "상자 더미를 몸으로 툭 밀어 흔들어 봐요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "선물 상자 더미를 몸으로 툭 밀어 덜그럭 흔들어 봤다."
+       ]
+      }
+     ],
+     "fit": "트리 옆, 벽난로 앞"
+    },
+    {
+     "id": "xms-fireplace",
+     "n": "양말 벽난로",
+     "k": "크리스마스",
+     "glow": 1,
+     "d": "빨간 벽돌 벽난로에 장작불이 타닥타닥 타고, 선반 아래 초록 가랜드에 빨간 양말 두 짝이 걸려 있어요. 선반 위엔 작은 선물과 금빛 종이 놓였어요.",
+     "px": [
+      "......kkk..........k........",
+      ".....kabak........kck.......",
+      ".....kadek.......kbdk.......",
+      ".kkkkkfffkkkkkkkkbdggkkkkkk.",
+      "khhhhhhhhhhhhhhhhhhhhhhhhhhk",
+      "khiiiiiiiiiiiiiiiiiiiiiiiijk",
+      "kllllllllllllllllllllllllllk",
+      ".kemcmemcmemcmemcmemcmemcmk.",
+      "..kknopqqooroooroooropqqkk..",
+      "...knrsctrruuuuuurrrrsctk...",
+      "...knrsctrouvvvvvrooosctk...",
+      "...knrcctruvvvvvvuooocctk...",
+      "...kncccwuvvvvvvvvurcccwk...",
+      "...kntcwouvvvvxvvvurtcwyk...",
+      "...knoorouvvvxzvvvurooyyk...",
+      "...knrrrruvvzzAxvvurrryyk...",
+      "...knrooouvvzABzvvuooryyk...",
+      "...knrooouvxABBAxvuooryyk...",
+      "...knrrrruvzBBABzvurrryyk...",
+      "...knoorouvAAAAAAvurooyyk...",
+      "...knoorouhiiiiiijurooyyk...",
+      "..kkuuuuuuvllllllluuuuuukk..",
+      ".kCCCCCCCCCCCCCCCCCCCCCCCCk.",
+      ".kDDDDDDDDDDDDDDDDDDDDDDDDk.",
+      "..kkkkkkkkkkkkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#8cc46a",
+      "b": "#fff0a0",
+      "c": "#d0443a",
+      "d": "#f0c850",
+      "e": "#3e7a3c",
+      "f": "#2c5a32",
+      "g": "#c8963a",
+      "h": "#e0a868",
+      "i": "#b87a44",
+      "j": "#8e5632",
+      "l": "#683c26",
+      "m": "#5a9a4a",
+      "n": "#d88a6a",
+      "o": "#b05a44",
+      "p": "#ffffff",
+      "q": "#f2eee8",
+      "r": "#e8c8a8",
+      "s": "#f0806a",
+      "t": "#a8302e",
+      "u": "#6a2e2a",
+      "v": "#3a2a2e",
+      "w": "#7a2228",
+      "x": "#c83c2a",
+      "y": "#8a4034",
+      "z": "#f07830",
+      "A": "#f8c040",
+      "B": "#fff2a0",
+      "C": "#e4e2ea",
+      "D": "#6a687c"
+     },
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "벽난로 앞에 앉아 불꽃을 크게 키워 줘요",
+       "x": {
+        "at": "front",
+        "m": "skill"
+       },
+       "l": [
+        "양말 벽난로 앞에 앉아 장작불을 활활 키워 줬다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "벽난로 앞에 웅크리고 앉아 불을 쬐며 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "front",
+        "an": "Sleep"
+       },
+       "l": [
+        "양말 벽난로 앞에 웅크리고 앉아 불을 쬐며 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "벽난로 선반 위에 날아와 앉아 걸린 양말을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "양말 벽난로 선반 위에 날아와 앉아 걸린 양말을 내려다봤다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "다가갔다가 뜨거운 열기에 화들짝 놀라 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "양말 벽난로에 다가갔다가 뜨거운 열기에 화들짝 놀라 물러났다."
+       ]
+      }
+     ],
+     "fit": "마당 가장자리, 추운 밤"
+    },
+    {
+     "id": "xms-candy-cane",
+     "n": "지팡이 사탕 기둥",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "빨강·흰 줄무늬가 사선으로 감긴 커다란 지팡이 사탕이에요. 손잡이 아래에 초록 리본과 금 방울을 달았어요.",
+     "px": [
+      ".....kkkk.....",
+      "....kabbck....",
+      "...kdbbeeck...",
+      "..kdbfkkabfk..",
+      "..kdackkdbfk..",
+      "..kdeckkdbck..",
+      "..kaeckkdeck..",
+      "..kaefk.kkk...",
+      "..kabfk.......",
+      ".kkdbfkk......",
+      "kghggghik.....",
+      "khihihijk.....",
+      ".kialcik......",
+      ".kjamfjk......",
+      "..kabfk.......",
+      "..kdbfk.......",
+      "..kdbck.......",
+      "..kdeck.......",
+      "..kaeck.......",
+      "..kaefk.......",
+      "..kabfk.......",
+      "..kdbfk.......",
+      "..kdbck.......",
+      "..kdeck.......",
+      "..kaeck.......",
+      "..kaefk.......",
+      "..kabfk.......",
+      "...kkk........"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#ffffff",
+      "b": "#d03a3a",
+      "c": "#d4ccd0",
+      "d": "#f07a70",
+      "e": "#f2eee8",
+      "f": "#a42a30",
+      "g": "#8cc46a",
+      "h": "#5a9a4a",
+      "i": "#3e7a3c",
+      "j": "#2c5a32",
+      "l": "#f0c850",
+      "m": "#c8963a"
+     },
+     "acts": [
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "둥근 손잡이 꼭대기에 날아와 앉아요",
+       "x": {
+        "at": [
+         0.55,
+         0.06
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "지팡이 사탕 기둥 둥근 손잡이 꼭대기에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "기둥에 등을 기대고 앉아 달콤한 냄새를 맡으며 쉬어요",
+       "x": {
+        "at": "under"
+       },
+       "l": [
+        "지팡이 사탕 기둥에 등을 기대고 앉아 달콤한 냄새를 맡으며 쉬었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "기둥 둘레를 빙글빙글 돌며 줄무늬를 쫓아가요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "지팡이 사탕 기둥 둘레를 빙글빙글 돌며 줄무늬를 쫓아갔다."
+       ]
+      }
+     ],
+     "fit": "길가, 입구 표지 대신"
+    },
+    {
+     "id": "xms-gingerbread-house",
+     "n": "과자집",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "생강빵 벽에 초콜릿 지붕을 얹고, 지붕 끝엔 하얀 아이싱이 흘러내린 과자집이에요. 지붕에 알록달록 젤리가 박혀 있고 사탕 문과 노란 창이 있어요.",
+     "px": [
+      ".................kkkkk......",
+      "............kkkkkaaaaak.....",
+      "...........kabcdkkefgk......",
+      ".........kkabhhcdkefgk......",
+      "........kabhhihhhcefgk......",
+      "......kkabhhhhhhhhjjjk......",
+      ".....kabhhhhhhhhhhhhcdk.....",
+      "....kabhhhlhhhhhhmhhhcdk....",
+      "..kkabhhhhhhhhhhhhhhhhcdkk..",
+      ".kabhhhhnhhhhhmhhhhlhhhhcdk.",
+      "kabhhhhhhhhhhhhhhhhhhhhhhcdk",
+      "boadaadaadaadaadaadaadaadaac",
+      "kkakkappappappappappappakkkk",
+      "..k.kpqiqqqqqqqqqqqqnqrk....",
+      "....kpqqqqqqqqqqqqqqqqrk....",
+      "....kpqaaaaqqqqqqqaaaark....",
+      "....kpqastaqaaaaaqastark....",
+      "....kpqattaqauvwaqattark....",
+      "....kpqaaaaqallwaqaaaark....",
+      "....kpqqqqqqalvwaqqqqqrk....",
+      "....kpqqqqqqalliaqqqqmrk....",
+      "....kplqqmqqalvwaqqlqqrk....",
+      "....kpqqqqqqallwaqqqqqrk....",
+      "....kldldldldldldldldldk....",
+      ".....kkkkkkkkkkkkkkkkkk.....",
+      "............................"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#f2eee8",
+      "b": "#8a5a3e",
+      "c": "#52302a",
+      "d": "#d4ccd0",
+      "e": "#e0e0e8",
+      "f": "#c06048",
+      "g": "#8a4034",
+      "h": "#6a4030",
+      "i": "#f0c850",
+      "j": "#6a2e2a",
+      "l": "#d0443a",
+      "m": "#5a9a4a",
+      "n": "#6a9ad8",
+      "o": "#ffffff",
+      "p": "#e8b47a",
+      "q": "#c88a52",
+      "r": "#a0663a",
+      "s": "#fff0b0",
+      "t": "#f8d070",
+      "u": "#f0806a",
+      "v": "#f8f0f0",
+      "w": "#a8302e"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "사탕 문 앞에 앉아 벽에 박힌 사탕을 조금씩 떼어 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "과자집 사탕 문 앞에 앉아 벽에 박힌 사탕을 조금씩 떼어 먹었다."
+       ]
+      },
+      {
+       "w": "보통 크기 포켓몬",
+       "a": "과자집 뒤에 숨었다가 지붕 위로 고개를 쏙 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.95
+        ],
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "과자집 뒤에 숨어 있다가 지붕 위로 고개를 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "굴뚝 옆 지붕에 날아와 앉아 젤리를 콕콕 쪼아요",
+       "x": {
+        "at": [
+         0.68,
+         0.15
+        ],
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "과자집 굴뚝 옆에 날아와 앉아 지붕 젤리를 콕콕 쪼았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "노란 창문으로 얼굴을 바짝 대고 안을 들여다봐요",
+       "x": {
+        "at": [
+         0.3,
+         0.62
+        ],
+        "m": "win"
+       },
+       "l": [
+        "과자집 노란 창문에 얼굴을 바짝 대고 안을 들여다봤다."
+       ]
+      }
+     ],
+     "fit": "숲 가장자리, 트리 근처"
+    },
+    {
+     "id": "xms-nutcracker",
+     "n": "호두까기 병정",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "높은 남색 모자에 빨간 깃털, 하얀 수염, 금 단추 빨간 제복을 입은 나무 호두까기 병정이에요. 입을 딱딱 벌려 호두를 깨요.",
+     "px": [
+      ".......kk.......",
+      "......kabk......",
+      ".....kabckk.....",
+      "....kddddddk....",
+      "....kdeeeefk....",
+      "....kdeghefk....",
+      "....kdeeeefk....",
+      "....kghhhhik....",
+      "....kjjjjjjk....",
+      "...klmnnnnolk...",
+      "...klmknnkolk...",
+      "...klmpnnpolk...",
+      "...klqrrrrqlk...",
+      "....kqqssqqk....",
+      "....klqqqqlk....",
+      "..kkkkllllkkkk..",
+      ".kaghaabbaaiitk.",
+      ".kabaqbgbbbcctk.",
+      ".kababqbbbbcctk.",
+      ".kababbqgbbcctk.",
+      ".kababbbqbbcctk.",
+      ".kabuuuhiuuuctk.",
+      ".kqqtttbbtqtllk.",
+      ".knnkvwxyxykook.",
+      "..kkkwwxxxykkk..",
+      "....kwwxxxyk....",
+      "....kwwxxxyk....",
+      "....kzAABBBk....",
+      "...kAAAABBBBk...",
+      "....kkkkkkkk....",
+      "................"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#f0806a",
+      "b": "#d0443a",
+      "c": "#a8302e",
+      "d": "#5a5e8e",
+      "e": "#3e4270",
+      "f": "#2e3258",
+      "g": "#fff0a0",
+      "h": "#f0c850",
+      "i": "#c8963a",
+      "j": "#262844",
+      "l": "#d4ccd0",
+      "m": "#ffe0c8",
+      "n": "#f4c4a0",
+      "o": "#d89c7c",
+      "p": "#f0a0a0",
+      "q": "#f2eee8",
+      "r": "#ffffff",
+      "s": "#2a2028",
+      "t": "#7a2228",
+      "u": "#4a3a34",
+      "v": "#a8d0f0",
+      "w": "#6a9ad8",
+      "x": "#4a72b0",
+      "y": "#34528a",
+      "z": "#5a5a6e",
+      "A": "#3a3a4a",
+      "B": "#2e2e3c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "병정 옆에 나란히 서서 똑같이 차렷 자세를 흉내 내요",
+       "x": {
+        "at": "side"
+       },
+       "l": [
+        "호두까기 병정 옆에 나란히 서서 똑같이 차렷 자세를 흉내 냈다."
+       ]
+      },
+      {
+       "w": "격투·강철 타입",
+       "a": "병정 앞에서 팔을 휘둘러 씩씩하게 경례 겨루기를 해요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "호두까기 병정 앞에서 팔을 휘둘러 씩씩하게 경례 겨루기를 했다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "모자 꼭대기 깃털 옆에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "호두까기 병정 모자 꼭대기에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "병정 뒤에 숨었다가 옆으로 빼꼼 내다봐요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "호두까기 병정 뒤에 숨었다가 옆으로 빼꼼 내다봤다."
+       ]
+      }
+     ],
+     "fit": "문 옆, 길 양쪽에 한 쌍"
+    },
+    {
+     "id": "xms-wreath-stand",
+     "n": "리스 받침대",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "나무 받침대에 솔잎 리스를 세워 두었어요. 빨간 열매·금 방울이 군데군데 박혀 있고, 아래엔 커다란 빨간 리본이 묶여 있어요.",
+     "px": [
+      "..........kk..........",
+      "........kkabk.........",
+      ".......kckbbkkk.......",
+      "......kdefdghdhk......",
+      ".....kdddddihhdck.....",
+      "....kcdddddhhhhefk....",
+      "...kdefdhhhdhhhhdhk...",
+      "...kddddhkkkkhhhhjk...",
+      "..kdddhhk....khlclgk..",
+      "..kgdhhk......klefik..",
+      "..kihdhk......kjlllk..",
+      "..khchdk......kljcjk..",
+      "..khefhdk....klljefk..",
+      "...khhhhdkkkkjljjjk...",
+      "...kdhhhljlllljjjjk...",
+      "....kdhclljllcjjjk....",
+      "....kmjcelcejefjmk....",
+      "....kmbeffeeffnbmk....",
+      "....kmbkkekkfkkbmk....",
+      "....kbbbbfbbnbbbbk....",
+      "...kmmmmfmmmmnmmmmk...",
+      "...kmbkkkkkkkkkkbmk...",
+      "...kmbk........kbmk...",
+      "...kmbk........kbmk...",
+      "..kmbk..........kbmk..",
+      "..kmbk..........kbmk..",
+      "...kk............kk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#e0a868",
+      "b": "#b87a44",
+      "c": "#f0806a",
+      "d": "#8cc46a",
+      "e": "#d0443a",
+      "f": "#a8302e",
+      "g": "#f0c850",
+      "h": "#5a9a4a",
+      "i": "#c8963a",
+      "j": "#2c5a32",
+      "l": "#3e7a3c",
+      "m": "#8e5632",
+      "n": "#7a2228"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "리스 가운데 구멍으로 얼굴을 쏙 내밀어 사진 찍는 흉내를 내요",
+       "x": {
+        "at": [
+         0.5,
+         0.45
+        ],
+        "m": "win",
+        "back": true
+       },
+       "l": [
+        "리스 받침대 가운데 구멍으로 얼굴을 쏙 내밀고 사진 찍는 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "풀·벌레 타입",
+       "a": "리스 앞에 앉아 솔잎 냄새를 맡으며 빨간 열매를 하나 따 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "리스 받침대 앞에 앉아 솔잎 냄새를 맡으며 빨간 열매를 하나 따 먹었다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "리스 위에 날아와 앉아 날개를 고르게 다듬어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "리스 받침대 꼭대기에 날아와 앉아 날개를 다듬었다."
+       ]
+      }
+     ],
+     "fit": "입구, 길 끝"
+    },
+    {
+     "id": "xms-wrap-table",
+     "n": "선물 포장대",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "분홍 포장지 두루마리와 금·파랑 리본 실패가 놓인 나무 작업대예요. 아래 칸엔 다 싼 선물 두 개가 기다리고 있어요.",
+     "px": [
+      "...........................",
+      "...........................",
+      "...kkkkkkkkkkkk.kkkkk......",
+      "..kaaaaaaaaaaabkccccckk....",
+      "..kdeddeddeddefkkghikjjk...",
+      "..kddeddeddeddlkkghikmnk...",
+      ".kkooooooooooobkcccccppkkk.",
+      "kqqqqqqqqqqqqqqqqqqhhqqqqqk",
+      "kqrrrrrrrrrrrrrrrrrrrrrrrhk",
+      "ksssssssssssssssssssssssssk",
+      ".kkrskkkkkkkkkkkkkkkkkcshk.",
+      "..kcskkttutttkkkkk...kcsik.",
+      "..kcskkvvvvvvkjwjjk..kcskhk",
+      "..kcskktxuxxvkjwmnk..kcskk.",
+      "..kcskkyyuyyykpwppkkkkcsk..",
+      "..kcsccccccccccccccccccsk..",
+      "..kcskkkkkkkkkkkkkkkkkcsk..",
+      "..kcsk...............kcsk..",
+      "..kcsk...............kcsk..",
+      "...kk.................kk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#ffd0dc",
+      "b": "#a05a78",
+      "c": "#8e5632",
+      "d": "#f0a0b8",
+      "e": "#ffffff",
+      "f": "#f2e6c8",
+      "g": "#fff0a0",
+      "h": "#f0c850",
+      "i": "#c8963a",
+      "j": "#a8d0f0",
+      "l": "#c8b48c",
+      "m": "#6a9ad8",
+      "n": "#4a72b0",
+      "o": "#c87894",
+      "p": "#34528a",
+      "q": "#e0a868",
+      "r": "#b87a44",
+      "s": "#683c26",
+      "t": "#8cc46a",
+      "u": "#d0443a",
+      "v": "#3e7a3c",
+      "w": "#f2eee8",
+      "x": "#5a9a4a",
+      "y": "#2c5a32"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "포장대 앞에 서서 리본을 끌어당기며 선물 포장을 도와요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "선물 포장대 앞에서 리본을 끌어당기며 선물 포장을 도왔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "작업대 아래 칸으로 쏙 들어가 선물 사이에 숨어요",
+       "x": {
+        "at": "under",
+        "m": "hide"
+       },
+       "l": [
+        "선물 포장대 아래 칸으로 쏙 들어가 선물 사이에 숨었다."
+       ]
+      },
+      {
+       "w": "벌레 타입",
+       "a": "포장대 옆에서 실을 뿜어 리본처럼 선물을 묶어 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "선물 포장대 옆에서 실을 뿜어 리본처럼 선물을 꽁꽁 묶어 줬다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "포장지 두루마리 위를 떠서 날갯짓하며 지켜봐요",
+       "x": {
+        "at": "top",
+        "m": "flap"
+       },
+       "l": [
+        "선물 포장대 위에 떠서 포장지가 펼쳐지는 걸 지켜봤다."
+       ]
+      }
+     ],
+     "fit": "과자집·썰매 옆, 작업 공방 자리"
+    },
+    {
+     "id": "xms-snowglobe",
+     "n": "큰 스노볼",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "빨간 받침 위 둥근 유리 안에 전나무와 작은 빨간 지붕 집이 들어 있는 커다란 스노볼이에요. 흔들면 안에서 눈송이가 흩날려요.",
+     "px": [
+      ".........kkkkk........",
+      ".......kkaaaaakk......",
+      ".....kkaaaaabbbbkk....",
+      "....kacaaaabbcbbbbk...",
+      "....kacadabbbbbbbbk...",
+      "...kacaaebbbbbbbcbbk..",
+      "...kacafeebcbbbbbggk..",
+      "..kacabeeebbbbhhggggk.",
+      "..kaabeiiiibbhhhhgcgk.",
+      "..kabbiiiiibjjjjjjggk.",
+      "..kbbeiiiicillllllgmk.",
+      "..kbbiiiiiiillnlolmmk.",
+      "...kccccpcccllnlllck..",
+      "...kqqqqqqqqqqqqqqqk..",
+      "....kcqqqqqqqqqqqqk...",
+      "....kqqqqqqqqqqqqqk...",
+      "....kkkqqqqqqqqqkkk...",
+      "...kdddddddddddddddk..",
+      "...krrrrrrrrrrrrrrrk..",
+      "..khhhhhhhhhhhhhhhhhk.",
+      "..khjjjjsjjdjjsjjjjtk.",
+      "..kuuuuuuuuuuuuuuuuuk.",
+      "...kkkkkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#e8f6ff",
+      "b": "#bfe2f6",
+      "c": "#ffffff",
+      "d": "#fff0a0",
+      "e": "#5a9a4a",
+      "f": "#8cc46a",
+      "g": "#94c4e4",
+      "h": "#f0806a",
+      "i": "#3e7a3c",
+      "j": "#d0443a",
+      "l": "#e8c088",
+      "m": "#78a8cc",
+      "n": "#683c26",
+      "o": "#f8d070",
+      "p": "#8e5632",
+      "q": "#f2eee8",
+      "r": "#946830",
+      "s": "#f0c850",
+      "t": "#a8302e",
+      "u": "#7a2228"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "스노볼 앞에 앉아 유리 속 작은 집을 가만히 들여다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "큰 스노볼 앞에 앉아 유리 속 작은 집을 가만히 들여다봤다."
+       ]
+      },
+      {
+       "w": "큰 격투·노말 타입",
+       "a": "스노볼을 몸으로 살짝 밀어 흔들어 눈송이를 흩날려요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "큰 스노볼을 살짝 밀어 흔들어 유리 속에 눈송이를 흩날렸다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "스노볼 옆에서 차가운 바람을 불어 유리에 하얀 성에를 그려요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "큰 스노볼 옆에서 차가운 바람을 불어 유리에 하얀 성에를 그렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "유리 둘레를 빙글빙글 돌며 반짝이는 눈송이를 쫓아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "큰 스노볼 둘레를 빙글빙글 돌며 반짝이는 눈송이를 쫓았다."
+       ]
+      }
+     ],
+     "fit": "트리 옆, 눈 오는 날"
+    },
+    {
+     "id": "xms-present-sack",
+     "n": "선물 자루",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "금 끈으로 묶은 불룩한 삼베 자루예요. 입구로 빨강·파랑 선물 상자가 비죽 나와 있고, 옆구리엔 초록 헝겊을 덧댔어요.",
+     "px": [
+      "......kkkk..kkkk......",
+      ".....kabaakkcdcck.....",
+      ".....kaefghicdjlk.....",
+      ".....kaefgiicdjlk.....",
+      ".....kamfgiicdjlk.....",
+      ".....knoooooooopk.....",
+      "......kqqqqqqqqpk.....",
+      "......kbeeeeeeemk.....",
+      "....kkooooooqqqeqkk...",
+      "...koooooopqqqqqmqqk..",
+      "...kooooqqpqqqpqeqqk..",
+      "..kooooqqpqqqqqpqpppk.",
+      "..kooqqqqpqqqqqpppppk.",
+      ".koqqqqqpqqqqqpppppprk",
+      "..kqsttqqqqqppppppprk.",
+      "..kqtutqqqprppppprrrk.",
+      "...kttuqqpprppprrrrk..",
+      "...kqqqppppprprrrrrk..",
+      "....kkpppppprrrrrkk...",
+      "......kkpprrrrrkk.....",
+      "........kkkkkkk......."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#f0806a",
+      "b": "#fff0a0",
+      "c": "#a8d0f0",
+      "d": "#f2eee8",
+      "e": "#f0c850",
+      "f": "#d0443a",
+      "g": "#a8302e",
+      "h": "#8cc46a",
+      "i": "#5a9a4a",
+      "j": "#6a9ad8",
+      "l": "#4a72b0",
+      "m": "#c8963a",
+      "n": "#7a2228",
+      "o": "#e0c09a",
+      "p": "#987448",
+      "q": "#c09a6c",
+      "r": "#74563a",
+      "s": "#a8c47a",
+      "t": "#8aa860",
+      "u": "#6a8a4a"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "자루 뒤에 숨었다가 선물 상자 사이로 고개를 쏙 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.3
+        ],
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "선물 자루 뒤에 숨었다가 선물 상자 사이로 고개를 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "불룩한 자루에 기대어 앉아 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "불룩한 선물 자루에 기대어 앉아 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "큰 포켓몬",
+       "a": "자루를 몸으로 밀어 끌고 가 보려다 너무 무거워 멈춰요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "선물 자루를 밀어 끌고 가 보려다 너무 무거워 멈췄다."
+       ]
+      }
+     ],
+     "fit": "썰매 옆, 벽난로 앞"
+    },
+    {
+     "id": "xms-gift-sleigh",
+     "n": "선물 썰매",
+     "k": "크리스마스",
+     "glow": 0,
+     "d": "앞이 둥글게 말린 빨간 썰매예요. 금빛 썰매날과 금 장식 띠, 초록 방석 의자가 있고, 뒤 칸엔 선물 자루가 실려 있어요.",
+     "px": [
+      "...................kkkk..........",
+      "..................kaaaakk........",
+      "..................kbbbccck.......",
+      "....kk...........kdddacefkkkk....",
+      "...kggk.........khihaajjjlllmk...",
+      "...klgmk........khnoaaappgggmk...",
+      "..klgggmk.......kqqqaapppgggmk...",
+      "..klbbgkkkkkkkkkkkaaappprgggmk...",
+      "..klgsgkccccccccfkappprrrgggmk...",
+      "..klbggkeeeeeeeefkkkprrkkgggmk...",
+      "..klgggllllllllllllllllllllllk...",
+      "..klggggggggggggggggggggggggmk...",
+      "..klggggtbggtbggtbggtbggtbggmk...",
+      "..klggggggggggggggggggggggggmk...",
+      "..klggbbbbbbbbbbbbbbbbbbbbbbbk...",
+      "..kuuusssssssssssssssssssssssk...",
+      "..kvwkuuuuuuuuuuuuuuuuuuuuuuuk...",
+      ".ktkk.kkkvwkkkkkkkkkkkkvwkkkk.k..",
+      ".kvk....kwwk..........kwwk...kvk.",
+      "..kvkkkkkwwkkkkkkkkkkkkwwkkkkwwk.",
+      "..kwvvvvvvvvvvvvvvvvvvvvvvvvvwwk.",
+      "...kxxxxxxxxxxxxxxxxxxxxxxxxxxk..",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#c09a6c",
+      "b": "#f0c850",
+      "c": "#8cc46a",
+      "d": "#e0c09a",
+      "e": "#5a9a4a",
+      "f": "#3e7a3c",
+      "g": "#d0403a",
+      "h": "#a8d0f0",
+      "i": "#ffffff",
+      "j": "#2c5a32",
+      "l": "#f08070",
+      "m": "#a02c2e",
+      "n": "#6a9ad8",
+      "o": "#4a72b0",
+      "p": "#987448",
+      "q": "#34528a",
+      "r": "#74563a",
+      "s": "#c8963a",
+      "t": "#fff0a0",
+      "u": "#782028",
+      "v": "#e0b848",
+      "w": "#b08a36",
+      "x": "#86642c"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "썰매 앞자리 초록 방석에 앉아 고삐를 잡는 흉내를 내요",
+       "x": {
+        "at": [
+         0.38,
+         0.42
+        ]
+       },
+       "l": [
+        "선물 썰매 앞자리 초록 방석에 앉아 고삐를 잡는 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "썰매 뒤에서 힘껏 밀어 썰매를 앞으로 미끄러뜨려요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "선물 썰매 뒤에서 힘껏 밀어 앞으로 쭉 미끄러뜨렸다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "둥글게 말린 썰매 앞머리에 날아와 앉아 길잡이를 해요",
+       "x": {
+        "at": [
+         0.12,
+         0.25
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "선물 썰매 둥근 앞머리에 날아와 앉아 길잡이 노릇을 했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "뒤 칸 선물 자루 뒤에 숨었다가 고개를 빼꼼 내밀어요",
+       "x": {
+        "at": [
+         0.65,
+         0.3
+        ],
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "선물 썰매 뒤 칸 선물 자루 뒤에 숨었다가 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "fit": "마당 가운데, 눈 위"
+    }
+   ]
+  },
+  {
    "at": 1796770010296,
    "theme": "숲속 꼬마 빨래터",
    "note": "오늘은 볕 좋은 날 숲속 빨래터를 꾸몄어요! 함지·다듬잇돌·항아리로 우리 빨래터 느낌을 살리고, 분홍·파랑·노랑 빨래 색을 모든 소품에 맞춰 한데 놓으면 빨랫줄 풍경처럼 보이게 했어요. 우산 건조대는 바람에 빙글 흔들리고, 불꽃 타입은 빨래를 말려 주고 격투 타입은 이불을 팡팡 털어요.",
