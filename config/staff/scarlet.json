@@ -1,6 +1,942 @@
 {
  "days": [
   {
+   "at": 1796942765547,
+   "theme": "숲속 꼬마 과자집 마을",
+   "note": "오늘은 동화 속 과자집 마을이에요. 소품마다 포켓몬이 실제로 먹고·숨고·올라앉는 동작을 넣었고, 마시멜로 화로는 밤에 둘레를 밝혀요.",
+   "items": [
+    {
+     "id": "swt-gingerbread-house",
+     "n": "과자 집",
+     "k": "놀이",
+     "glow": 0,
+     "d": "생강 쿠키 벽에 흰 아이싱 지붕을 얹은 작은 과자 집이에요. 초콜릿 문과 노란 사탕 창, 벽엔 알록달록 젤리 단추를 박았어요.",
+     "px": [
+      "....................k......",
+      "...................kak.....",
+      ".............kk...kbcdk....",
+      "............keak..kbcdk....",
+      "...........keffak.kbcdk....",
+      "..........kefaafakkbcdk....",
+      ".........kefaggafakddhk....",
+      "........kefaggggafakkk.....",
+      ".......kefagiiiigafak......",
+      "......kefaggjjjjggafak.....",
+      ".....kefagggjjjjgggafak....",
+      "....kefaggggjjjjggggafak...",
+      "...kefagggggllllgggggafak..",
+      "..kefaggggggggggggggggafak.",
+      ".keffiiiiiiiiiiiiiiiiiiffak",
+      "kafffmmnmmnmmnmmnmmnmmnafok",
+      ".kaaamnannammanmamnannamok.",
+      "..kkpmjjjjmnnqqnnmjjjjmnk..",
+      "...kpmjrrjmqqqqqqmjrrjmnk..",
+      "...kpmjrjjmqqqqqqmjrjjmnk..",
+      "...kpmllllmqqqqqqmllllmnk..",
+      "...kpmmmnmmqqqqqqmmmmmmnk..",
+      "...kpmnmsmmqqqqqqmmnmmmnk..",
+      "...kpmdmmmmqqqqtqmmummmnk..",
+      "...kpmmmmnmqqqqqqmmmmmnnk..",
+      "...kpmmmmvmqqqqqqmmmnmsnk..",
+      "...kpmmmmmmqqqqqqmmmwmmnk..",
+      "...knnnnnnnxxxxxxnnnnnnyk..",
+      "....kkkkkkkkkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#d2cfd4",
+      "b": "#e68479",
+      "c": "#d8484a",
+      "d": "#ac3d43",
+      "e": "#f8f1e1",
+      "f": "#f4f0ea",
+      "g": "#9a6234",
+      "h": "#89343d",
+      "i": "#7f5033",
+      "j": "#ffd27a",
+      "l": "#c8a065",
+      "m": "#c8884a",
+      "n": "#a06b43",
+      "o": "#b7b5c2",
+      "p": "#dbae79",
+      "q": "#7a4a2e",
+      "r": "#c88a3a",
+      "s": "#bd788c",
+      "t": "#f0c850",
+      "u": "#bd9947",
+      "v": "#5d824e",
+      "w": "#6782af",
+      "x": "#683e2f",
+      "y": "#81543d"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "초콜릿 문 안으로 쏙 들어갔다가 사탕 창으로 얼굴을 내밀어요",
+       "x": {
+        "at": [
+         0.3,
+         0.65
+        ],
+        "m": "hide win"
+       },
+       "l": [
+        "과자 집 문으로 쏙 들어가더니 사탕 창으로 얼굴을 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "벽에 박힌 젤리 단추를 하나 떼어 오물오물 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "과자 집 벽에서 젤리 단추를 하나 떼어 오물오물 먹었다.",
+        "과자 집 쿠키 벽을 몰래 한 입 베어 물었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "아이싱 지붕 꼭대기로 날아올라 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "과자 집 아이싱 지붕 꼭대기에 날아올라 앉았다."
+       ]
+      }
+     ],
+     "fit": "꽃밭 옆, 나무 아래"
+    },
+    {
+     "id": "swt-candy-cane-arch",
+     "n": "사탕 지팡이 아치",
+     "k": "장식",
+     "glow": 0,
+     "d": "빨강·하양 줄무늬 사탕 지팡이 두 개를 둥글게 이어 만든 아치예요. 꼭대기엔 초록 리본을 묶었어요.",
+     "px": [
+      ".......kabcbabk........",
+      ".....kkkadedfbkkk......",
+      "....kddcbbebbbcghk.....",
+      "...kgiieeeddieeiihk....",
+      "..khhiieddhhhddiiidk...",
+      ".kceeihjkkkkkkhhhhedk..",
+      "kdddelkk......kkdeeehk.",
+      "kgiidk..........kdddhk.",
+      "khhhjk..........khiihk.",
+      "kcedk............khhhk.",
+      "kdddk............kceedk",
+      "kgihk............kdeedk",
+      "kghdk............kgdejk",
+      "khedk............kgidk.",
+      "kcedk............khihk.",
+      "kcdhk............kchhk.",
+      "kdihk............kcehk.",
+      "kgihk............kdedk.",
+      "kghdk............kgddk.",
+      "khedk............kgidk.",
+      "kcedk............khihk.",
+      "kcdhk............kchhk.",
+      "kdihk............kcehk.",
+      "kgihk............kdedk.",
+      "kghdk............kgddk.",
+      "khedk............kgidk.",
+      "kcedk............khihk.",
+      "kddlk............kdhlk.",
+      ".kkk..............kkk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#9ec383",
+      "b": "#5d824e",
+      "c": "#e68479",
+      "d": "#ac3d43",
+      "e": "#d8484a",
+      "f": "#6aa85a",
+      "g": "#f8f1e1",
+      "h": "#d2cfd4",
+      "i": "#f4f0ea",
+      "j": "#89343d",
+      "l": "#b7b5c2"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "아치 밑을 이쪽에서 저쪽으로 걸어서 지나가요",
+       "x": {
+        "at": [
+         0.5,
+         1
+        ],
+        "m": "through"
+       },
+       "l": [
+        "사탕 지팡이 아치 밑을 의젓하게 걸어 지나갔다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "아치 꼭대기 리본 둘레를 빙빙 돌아요",
+       "x": {
+        "at": "top",
+        "m": "circ"
+       },
+       "l": [
+        "사탕 지팡이 아치 리본 둘레를 빙글빙글 날았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "지팡이 기둥에 기대어 줄무늬를 할짝 핥아요",
+       "x": {
+        "at": [
+         0.12,
+         1
+        ],
+        "an": "Eat"
+       },
+       "l": [
+        "사탕 지팡이 기둥에 기대어 줄무늬를 할짝 핥았다."
+       ]
+      }
+     ],
+     "fit": "길 입구, 집 앞"
+    },
+    {
+     "id": "swt-giant-lollipop",
+     "n": "왕 막대사탕",
+     "k": "장식",
+     "glow": 0,
+     "d": "분홍·하양 소용돌이 사탕을 나무 막대에 꽂고 파랑 리본을 맸어요. 포켓몬 키보다 큰 왕 사탕이에요.",
+     "px": [
+      "......kkkkkk......",
+      "....kkabbbbckk....",
+      "...kaadddddbeck...",
+      "..kadcccccddbfck..",
+      "..kacfffffcddfbk..",
+      ".kacffbbbffddbfbk.",
+      ".kaffbdddbfcddfbk.",
+      "kacffddcddfbdcffck",
+      "kaffbdcfddbddffbck",
+      "kcffddbfcdddcffdgk",
+      ".kefcddffcccffbck.",
+      ".kbffddbfffffbdgk.",
+      "..kbfcddbbbbbdck..",
+      "..kcbfcdddddddgk..",
+      "...kcbbccccdcgk...",
+      "....kkcbbbbckk....",
+      ".....khiiiijk.....",
+      ".....kjjjjjlk.....",
+      "....klkkmnkklk....",
+      ".....k.kmnk.k.....",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......kmnk.......",
+      ".......knok.......",
+      "........kk........"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#f5babb",
+      "b": "#d2cfd4",
+      "c": "#bd788c",
+      "d": "#f09ab0",
+      "e": "#f8f1e1",
+      "f": "#f4f0ea",
+      "g": "#955d70",
+      "h": "#a7c3da",
+      "i": "#78a8e0",
+      "j": "#6782af",
+      "l": "#596488",
+      "m": "#f0e2c0",
+      "n": "#b7a492",
+      "o": "#917c74"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "막대를 잡고 발돋움해 소용돌이 사탕을 핥아요",
+       "x": {
+        "at": "front",
+        "m": "peek",
+        "an": "Eat"
+       },
+       "l": [
+        "발돋움해서 왕 막대사탕 소용돌이를 할짝 핥았다."
+       ]
+      },
+      {
+       "w": "페어리·노말 타입",
+       "a": "막대 밑에 기대 달콤한 냄새를 맡으며 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "왕 막대사탕 밑에 기대 달콤한 냄새를 맡으며 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "에스퍼 타입",
+       "a": "염력으로 사탕을 빙글빙글 돌려 소용돌이가 움직이게 해요",
+       "x": {
+        "m": "skill",
+        "fx": "spin"
+       },
+       "l": [
+        "염력으로 왕 막대사탕을 빙글빙글 돌려 소용돌이를 움직였다."
+       ]
+      }
+     ],
+     "fit": "꽃밭 사이, 길가"
+    },
+    {
+     "id": "swt-cupcake-stool",
+     "n": "컵케이크 의자",
+     "k": "쉼터",
+     "glow": 0,
+     "d": "분홍 주름 컵에 크림을 세 겹 짜 올린 왕 컵케이크예요. 꼭대기 체리와 색색 스프링클이 박혀 있어 올라앉기 좋아요.",
+     "px": [
+      ".......kabk.......",
+      "......kbccbk......",
+      ".....kdebbefk.....",
+      "....kkdeeeefkk....",
+      "...kddeeeeeedfk...",
+      "...kdeefeeeeefk...",
+      "..kdeeegeeeefefk..",
+      ".kdefeeeeeeeheefk.",
+      "kdeeieeeeefeeeeefk",
+      "kfeeeeeeeeieeefejk",
+      ".kfeeeeeeeeeeelfk.",
+      ".kmffeeeeeeeeffnk.",
+      ".knooffffffffoopk.",
+      "..kmqooqooqooqnk..",
+      "..kmoooooooooonk..",
+      "..kmqooqooqooqnk..",
+      "..kmoooooooooonk..",
+      "..knoqooqooqooqk..",
+      "...kmoooooooonk...",
+      "...knnnnnnnnnpk...",
+      "....kkkkkkkkkk...."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#e68479",
+      "b": "#ac3d43",
+      "c": "#d8484a",
+      "d": "#fff1da",
+      "e": "#fff0e0",
+      "f": "#e3cfc8",
+      "g": "#5d824e",
+      "h": "#bd9947",
+      "i": "#6782af",
+      "j": "#ccb5b5",
+      "l": "#9a7caf",
+      "m": "#f5babb",
+      "n": "#bd788c",
+      "o": "#f09ab0",
+      "p": "#955d70",
+      "q": "#c86a86"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "크림 위로 올라가 폭신하게 앉아요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "컵케이크 의자 크림 위에 올라가 폭신하게 앉았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "컵케이크 뒤에 숨었다가 크림 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "컵케이크 뒤에 숨었다가 크림 옆으로 고개를 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "날아와 꼭대기 체리를 콕콕 쪼아요",
+       "x": {
+        "at": "top",
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "컵케이크 꼭대기로 날아와 체리를 콕콕 쪼았다."
+       ]
+      }
+     ],
+     "fit": "과자 탁자 옆"
+    },
+    {
+     "id": "swt-donut-ring",
+     "n": "왕 도넛 굴렁쇠",
+     "k": "놀이",
+     "glow": 0,
+     "d": "초콜릿 받침에 세워 둔 분홍 딸기 도넛이에요. 가운데 둥근 틈으로 반대편이 보이고 스프링클이 콕콕 박혀 있어요.",
+     "px": [
+      "......kkkkkkkk......",
+      "....kkabccccdakk....",
+      "...kacefeeeeebcak...",
+      "..kaeeeeeeeeegeeak..",
+      ".kaebeeeeeeeeeeeeak.",
+      ".kceheeebbbbeeeeebk.",
+      "kaeeeeeikkkkbeeebeak",
+      "kceeeeik....kbeehebk",
+      "kceeebk......kceeebk",
+      "kceeebk......kceeebk",
+      "kceeebk......kceeebk",
+      "kbebebk......kceeebk",
+      "kjegeebk....kcebeeak",
+      "kabeeeebkkkkceefeblk",
+      ".kjbeeeecccceeeebak.",
+      ".kambeeeeeeeeeebmlk.",
+      "..kambbeeeeeebbmlk..",
+      "...kaambbbbbbmalk...",
+      "....kkaaaaaaalkk....",
+      "...kkkkkkkkkkkkkk...",
+      "..knnnnnnnnnnnnnok..",
+      ".kknppppppppppppokk.",
+      "knnppppppppppppppnok",
+      "knppppppppppppppppok",
+      "koooooooooooooooooqk",
+      ".kkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#a06b43",
+      "b": "#bd788c",
+      "c": "#f5babb",
+      "d": "#5d824e",
+      "e": "#f09ab0",
+      "f": "#6782af",
+      "g": "#d2cfd4",
+      "h": "#bd9947",
+      "i": "#955d70",
+      "j": "#dbae79",
+      "l": "#81543d",
+      "m": "#c8884a",
+      "n": "#a98668",
+      "o": "#683e30",
+      "p": "#7a4a30",
+      "q": "#5a3530"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "도넛 가운데 둥근 틈을 폴짝 뛰어 지나가요",
+       "x": {
+        "at": [
+         0.5,
+         0.55
+        ],
+        "m": "through"
+       },
+       "l": [
+        "왕 도넛 가운데 둥근 틈을 폴짝 뛰어 지나갔다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "도넛 가장자리를 한 입 베어 물어요",
+       "x": {
+        "at": "side",
+        "an": "Eat"
+       },
+       "l": [
+        "왕 도넛 가장자리를 몰래 한 입 베어 물었다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "도넛을 손바닥으로 탁 쳐서 흔들리게 해요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "왕 도넛을 손바닥으로 탁 쳐서 흔들흔들 흔들리게 했다."
+       ]
+      }
+     ],
+     "fit": "넓은 풀밭"
+    },
+    {
+     "id": "swt-choco-fountain",
+     "n": "초콜릿 분수",
+     "k": "장식",
+     "glow": 0,
+     "d": "은빛 3단 접시를 타고 따뜻한 초콜릿이 흘러내리는 분수예요. 맨 아래 접시엔 딸기 하나가 빠져 있어요.",
+     "px": [
+      "........k.........",
+      ".......kak........",
+      "......kbcak.......",
+      "......kacak.......",
+      ".......kdak.......",
+      ".......kbak.......",
+      ".....kkbcakk......",
+      "....keaaaaafk.....",
+      "....kffgggghk.....",
+      ".....kkeggfk......",
+      ".....kkffffk......",
+      "...kkbbccccakk....",
+      "..kebcccccccbfk...",
+      "..kfccccccccchk...",
+      "...kaaaaaaaaik....",
+      "....kkkeggfkk.....",
+      "...kkkkeggfkkkk...",
+      ".kkbbbbggggbbbjk..",
+      "kbbacccggggccccak.",
+      "kaalcccffffcccaik.",
+      ".kkaaaaaaaaaaafk..",
+      ".kkeggggggggggfkk.",
+      "keeggggggggggggefk",
+      "keggggggggggggggfk",
+      "kfffffffffffffffhk",
+      ".kkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#683e30",
+      "b": "#a98668",
+      "c": "#7a4a30",
+      "d": "#b07a50",
+      "e": "#d1d2d0",
+      "f": "#969eb1",
+      "g": "#b8c0d0",
+      "h": "#7c8498",
+      "i": "#5a3530",
+      "j": "#bd9947",
+      "l": "#ac3d43"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "아래 접시에 고인 초콜릿을 찍어 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "초콜릿 분수 아래 접시에서 초콜릿을 찍어 먹었다.",
+        "초콜릿 분수에서 딸기를 건져 초콜릿을 듬뿍 묻혀 먹었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "분수 꼭대기 위에서 날갯짓하며 흐르는 초콜릿을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "flap"
+       },
+       "l": [
+        "초콜릿 분수 위에서 날갯짓하며 흐르는 초콜릿을 내려다봤다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "물대포를 쏘았다가 초콜릿이 튀어 깜짝 놀라 물러나요",
+       "x": {
+        "m": "skill avoid"
+       },
+       "l": [
+        "초콜릿 분수에 물을 쏘았다가 초콜릿이 튀어 깜짝 놀라 물러났다."
+       ]
+      }
+     ],
+     "fit": "탁자 옆, 광장 가운데"
+    },
+    {
+     "id": "swt-macaron-tower",
+     "n": "마카롱 탑",
+     "k": "장식",
+     "glow": 0,
+     "d": "분홍·보라·노랑·하늘·민트 마카롱을 크림을 끼워 차곡차곡 쌓은 탑이에요. 꼭대기엔 체리 한 알.",
+     "px": [
+      "...kaaaaaaaak...",
+      "...kbccddccbk...",
+      "..kefbbggbbfhk..",
+      "..khffffffffik..",
+      "...khhhhhhhhk...",
+      "..kaaaaaaaaaak..",
+      "..khffffffffhk..",
+      "..kjhhhhhhhhlk..",
+      ".klmmmmmmmmmmnk.",
+      "..kllllllllllk..",
+      ".kjaaaaaaaaaalk.",
+      ".kllmmmmmmmmllk.",
+      ".kopllllllllpqk.",
+      ".kqpppppppppprk.",
+      "..kqqqqqqqqqqk..",
+      ".kaaaaaaaaaaaak.",
+      ".kqppppppppppqk.",
+      ".ksqqqqqqqqqqtk.",
+      "ktuuuuuuuuuuuuvk",
+      ".kttttttttttttk.",
+      "ksaaaaaaaaaaaatk",
+      "kttuuuuuuuuuuttk",
+      "kwcttttttttttcbk",
+      "kbccccccccccccxk",
+      ".kbbbbbbbbbbbbk.",
+      "kaaaaaaaaaaaaaak",
+      "kbbccccccccccbxk",
+      ".kkbbbbbbbbbxkk.",
+      "...kkkkkkkkkk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#e3cfc8",
+      "b": "#bd788c",
+      "c": "#f09ab0",
+      "d": "#d8484a",
+      "e": "#bde2c0",
+      "f": "#9ad8b8",
+      "g": "#ac3d43",
+      "h": "#7fa492",
+      "i": "#6a7c74",
+      "j": "#a7c3da",
+      "l": "#6782af",
+      "m": "#78a8e0",
+      "n": "#596488",
+      "o": "#f5d77d",
+      "p": "#f0c850",
+      "q": "#bd9947",
+      "r": "#957440",
+      "s": "#d6bdda",
+      "t": "#9a7caf",
+      "u": "#c0a0e0",
+      "v": "#7d6088",
+      "w": "#f5babb",
+      "x": "#955d70"
+     },
+     "acts": [
+      {
+       "w": "작은 비행 타입",
+       "a": "탑 꼭대기로 날아올라 체리 옆에 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "마카롱 탑 꼭대기로 날아올라 체리 옆에 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "맨 아래 마카롱을 살짝 빼 먹으려다 탑이 기우뚱해 멈춰요",
+       "x": {
+        "at": "front",
+        "m": "wobble",
+        "an": "Eat"
+       },
+       "l": [
+        "마카롱 탑 맨 아래 하나를 빼 먹으려다 탑이 기우뚱해서 멈췄다."
+       ]
+      },
+      {
+       "w": "큰 포켓몬",
+       "a": "탑을 몸으로 툭 건드려 흔들흔들하게 해요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "마카롱 탑을 툭 건드려 흔들흔들하게 만들었다."
+       ]
+      }
+     ],
+     "fit": "탁자 옆, 과자 집 앞"
+    },
+    {
+     "id": "swt-jellybean-jar",
+     "n": "젤리빈 유리병",
+     "k": "장식",
+     "glow": 0,
+     "d": "빨강 뚜껑을 덮은 큰 유리병에 알록달록 젤리빈이 가득 들어 있어요. 유리 왼쪽에 하얀 빛이 한 줄 비쳐요.",
+     "px": [
+      "...kkkkkkkk...",
+      "..kaaaaaaabk..",
+      "..kaccccccbk..",
+      ".kaccccccccbk.",
+      ".kaccccccccbk.",
+      ".kbbbbbbbbbbk.",
+      "kdeeeeeeeeefk.",
+      "kdeeeeeeeeeefk",
+      "kdgeeeeeeeeefk",
+      "kdgfefffeefefk",
+      "kdebfchiefjefk",
+      "kdglbbfffmnefk",
+      "kdgeffjhoilefk",
+      "kdgfmifffhiefk",
+      "kdgoiebipipefk",
+      "kdehefopefiefk",
+      "kdgbejfiebpefk",
+      "kdgifemqflfefk",
+      "kdgeoeiqchlefk",
+      "kdeeefoobofefk",
+      "kfffejbjhfofrk",
+      ".kkkffffrkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#e68479",
+      "b": "#ac3d43",
+      "c": "#d8484a",
+      "d": "#e0ece7",
+      "e": "#cfe8f4",
+      "f": "#abc4d4",
+      "g": "#ffffff",
+      "h": "#6782af",
+      "i": "#bd788c",
+      "j": "#9a7caf",
+      "l": "#d2cfd4",
+      "m": "#f09ab0",
+      "n": "#f4f0ea",
+      "o": "#bd9947",
+      "p": "#bd7c30",
+      "q": "#f0c850",
+      "r": "#90a8ba"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "병 뒤에서 유리 너머로 고개를 내밀어 젤리빈을 구경해요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "젤리빈 병 뒤에서 고개를 내밀어 젤리빈을 하나하나 구경했다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "병에 코를 대고 어떤 맛을 먹을지 골라요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "젤리빈 병에 코를 붙이고 어떤 맛을 먹을지 한참 골랐다."
+       ]
+      },
+      {
+       "w": "에스퍼·고스트 타입",
+       "a": "뚜껑을 염력으로 열어 젤리빈을 하나 꺼내 먹어요",
+       "x": {
+        "m": "skill",
+        "an": "Eat"
+       },
+       "l": [
+        "염력으로 젤리빈 병뚜껑을 열고 젤리빈 하나를 꺼내 먹었다."
+       ]
+      }
+     ],
+     "fit": "탁자 위 대신 풀밭에"
+    },
+    {
+     "id": "swt-cookie-table",
+     "n": "쿠키 탁자",
+     "k": "쉼터",
+     "glow": 0,
+     "d": "커다란 초코칩 쿠키를 상판으로 쓴 다리 셋 탁자예요. 한쪽엔 우유 컵이 놓여 있어요.",
+     "px": [
+      "................kkkkk....",
+      "...............kaaaabk...",
+      "...............kbbbbbk...",
+      ".......kkkkkkkkkcddddbk..",
+      "...kkkkeeeeeeeeedddddbk..",
+      ".kkeeeefffgfffffdddddgkk.",
+      "keeffgffffhfffffiiiiifegk",
+      "kefffhfffffffffffffffgfgk",
+      "keffgfffgffffgfffffffhfgk",
+      "kggfhfffhffffhgfffffffgjk",
+      ".kkggggffffggghfffggggkk.",
+      "..klmkkggggnnngggjkklmk..",
+      "..klmk.kkkklnmkkkk.klmk..",
+      "..klmk....klnmk....klmk..",
+      "..klmk....klnmk....klmk..",
+      "..klmk....klnmk....klmk..",
+      "..klmk....klnmk....klmk..",
+      "..klmk....klnmk....klmk..",
+      "..klmk....kmmok....klmk..",
+      "..kmok.....kkk.....kmok..",
+      "...kk...............kk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#e0ece7",
+      "b": "#abc4d4",
+      "c": "#f8f1e1",
+      "d": "#f4f0ea",
+      "e": "#dbae79",
+      "f": "#c8884a",
+      "g": "#a06b43",
+      "h": "#683e30",
+      "i": "#d2cfd4",
+      "j": "#81543d",
+      "l": "#bd956b",
+      "m": "#7f5033",
+      "n": "#9a6234",
+      "o": "#6a4132"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "탁자 앞에 앉아 쿠키 가장자리를 바삭 베어 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat",
+        "two": true
+       },
+       "l": [
+        "쿠키 탁자 앞에 앉아 가장자리를 바삭 베어 먹었다."
+       ],
+       "l2": [
+        "쿠키 탁자에 마주 앉아 쿠키를 반씩 나눠 먹었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "탁자 밑에 들어가 쿠키 부스러기를 맞으며 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep",
+        "back": true
+       },
+       "l": [
+        "쿠키 탁자 밑에서 떨어지는 부스러기를 맞으며 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "우유 컵 옆에 날아와 앉아 우유를 홀짝여요",
+       "x": {
+        "at": [
+         0.72,
+         0.25
+        ],
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "쿠키 탁자 우유 컵 옆에 날아와 앉아 우유를 홀짝였다."
+       ]
+      }
+     ],
+     "fit": "넓은 풀밭, 컵케이크 의자 옆"
+    },
+    {
+     "id": "swt-marshmallow-roaster",
+     "n": "마시멜로 화로",
+     "k": "쉼터",
+     "glow": 1,
+     "d": "무쇠 화로에 불을 지피고 꼬챙이에 마시멜로를 꽂아 두었어요. 밤엔 둘레를 따뜻하게 밝혀요.",
+     "px": [
+      "..............k...",
+      "........k....kak..",
+      ".......kbk..kcdak.",
+      "......kefbk.kadgk.",
+      ".....kefffbk.kgk..",
+      "....khfffffbkik...",
+      "....keffffffhjk...",
+      "...klfffffffmkik..",
+      "...klbfffffbmkjk..",
+      "...kmmbbbbbmmkkik.",
+      "..knooooooooohkjk.",
+      ".kkhhhhhhhhhhhkkjk",
+      "kppqqqmmmmmqqqprk.",
+      "ksqqqqqqqqqqqqsk..",
+      ".kpqqqqqqqqqqqsk..",
+      ".kpqqqqqqqqqqqrk..",
+      ".ksqqqqqqqqqqsk...",
+      "..ksqqssssssqsk...",
+      "...kpskkkkkkpsk...",
+      "...kpsk....kpsk...",
+      "...kpsk....kpsk...",
+      "...kpsk....kpsk...",
+      "...ksrk....ksrk...",
+      "....kk......kk...."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#e4dcd6",
+      "b": "#c8aa53",
+      "c": "#fff8e7",
+      "d": "#fffaf4",
+      "e": "#ffe787",
+      "f": "#ffe060",
+      "g": "#d0c5be",
+      "h": "#b24330",
+      "i": "#b7a492",
+      "j": "#917c74",
+      "l": "#f5bd68",
+      "m": "#bd7c30",
+      "n": "#eb8968",
+      "o": "#e05030",
+      "p": "#94908e",
+      "q": "#5a5a6a",
+      "r": "#353541",
+      "s": "#454553"
+     },
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "화로 곁에서 불을 쬐며 불꽃을 키워 줘요",
+       "x": {
+        "at": "side",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "마시멜로 화로 곁에서 불을 쬐며 불꽃을 활활 키웠다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "꼬챙이 마시멜로를 노릇하게 구워 호호 불어 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "마시멜로를 화로에 노릇하게 구워 호호 불어 먹었다.",
+        "마시멜로를 너무 오래 구워 까맣게 태우고 말았다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "화로 가까이 왔다가 뜨거워서 슬금슬금 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "마시멜로 화로 가까이 왔다가 뜨거워서 슬금슬금 물러났다."
+       ]
+      }
+     ],
+     "fit": "모닥불 대신, 밤 풀밭"
+    }
+   ]
+  },
+  {
    "at": 1796856454462,
    "theme": "숲속 꼬마 크리스마스 선물 공방",
    "note": "12월이 왔으니 숲속에 산타의 선물 공방을 차렸어요! 빨강·초록·금 세 가지 색을 모든 소품에 맞춰 한데 놓으면 공방 풍경이 되게 했고, 벽난로는 밤에 둘레를 따뜻하게 밝혀요. 썰매는 격투 타입이 밀어 주고, 스노볼은 흔들면 눈이 흩날려요.",
