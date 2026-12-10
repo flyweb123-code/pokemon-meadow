@@ -244,3 +244,4 @@
 | 소식 창·출석·이벤트·크리스마스 트리 | tools/ev/ev26.js (`calOpen`, `atTab`, `evDefs`, `XM_SC`, `dlbFly`) → inject.py |
 | 소품 밀기 | `pushCurve`, `pushGeo`, `scPA`, `scLog` |
 | 특훈(손맛 참고) | `gym/yact.js` |
+| 필드 관계 AI (성향·기억·관계 단계·이야기 📖) | `rxThink`, `rxScene`, `rxWatch`, `rxStory`, `S.rx`, TPL `rxhelp`·`rxsorry`·`rxcomf`·`rxwalk` |
