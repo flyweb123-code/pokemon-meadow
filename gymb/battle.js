@@ -722,7 +722,7 @@ function setSrc(img, u) {
   const abs = new URL(u, location.href).href; if (img.src === abs && img.complete && img.naturalWidth) { img.style.visibility = ''; return; }
   img.style.visibility = 'hidden'; img.onload = () => { img.onload = null; img.style.visibility = ''; }; img.src = u;
 }
-const kpKey = A => [A.sp, !!A.shiny, A.g === 'F', A.fm && A.fm !== toID(D?.sp?.[A.sp]?.id || '') ? A.fm : ''].join('|');   /* 배틀 중엔 fm 에 기본 폼 이름이 들어옴 */
+const kpKey = A => { const sp = A.tsp ?? A.sp; return [sp, !!A.shiny, A.g === 'F', A.fm && A.fm !== toID(D?.sp?.[sp]?.id || '') ? A.fm : ''].join('|'); };   /* 배틀 중엔 fm 에 기본 폼 이름이 들어옴 */   /* v29.26 경완 '수련탑 할 때 다음 스테이지 넘어가면 내 포켓몬 계속 볼에서 나오는 효과 반복되는데 이거 없애기로 하지 않았나?': 지역 폼은 배틀 중 sp 가 쇼다운 번호(팔데아 켄타로스 = 128)라 라인업 번호(10250)와 달라 매 층 볼이 나왔음 → 내 번호 tsp 로 */
 function showMon(side, A, on = true) {
   monEl(side)._kp = A ? kpKey(A) : null;   /* v27.89 이어지는 층에서 그대로 둘지 = 같은 포켓몬(종·이로치·성별·폼)인지. gif 없는 그림(PixelLab 칸 그림·느린 gif)도 */
   const m = monEl(side), img = m.querySelector('img');
@@ -730,7 +730,7 @@ function showMon(side, A, on = true) {
   if (A && A.gif) { m._fa = null; m.classList.remove('fa'); img.style.height = ''; img.onerror = null; setSrc(img, A.gif); img.alt = ''; m.classList.remove('pl2'); m.classList.add('gf'); img.style.transform = ''; m.style.left = m.style.top = '';
     // 블랙·화이트 뒷모습 gif 는 앞모습과 거의 같은 크기라 모두 같은 배율로 키운다: 종끼리 크기 비율은 그대로, 플래티나 뒷모습(2장 그림)과 비슷한 크기 (경완 2026-10-31 '밀탱크 뒷모습 너무 작아')
     /* v21.80 경완 '스프라이트 상하좌우 불필요한 여백·앞뒤 크기 다른 것': gif 의 아래 빈 줄·좌우 치우침만큼 옮기고(SOFF [가로, 아래 빈 줄, 뒷모습 배율]), 앞모습과 크기가 많이 다른 뒷모습은 앞모습 크기에 맞춤 (gym/img/pk/off.json, 기본 폼 그림만) */
-    const so = A.gif === gifUrl(A.sp, side[0] === 'p', A.shiny, A.g === 'F') ? SOFF[A.sp]?.[side[0] === 'p' ? 'b' : 'f'] : null, cl = m.querySelector('.clip');
+    const so = A.gif === gifUrl(A.sp, side[0] === 'p', A.shiny, A.g === 'F') ? SOFF[A.sp]?.[side[0] === 'p' ? 'b' : 'f'] : SOFF.rf?.[(A.gif.match(/\/rf\/a\/(\w+)\.gif/) || [])[1]] || null, cl = m.querySelector('.clip');   /* v29.26 경완 '켄타로스 발판에 비해 너무 위에 있음': 지역 폼 움직이는 그림(rf/a)은 아래·옆 빈 칸이 있어 떠 보였음 → off.json rf [가로, 아래 빈 줄] */
     const k = (side[0] === 'p' ? (B?.dbl ? 1.1 : 1.4) : 1) * (so?.[2] || 1),   /* 더블은 내 쪽 두 마리가 덜 겹치게 조금 작게 */ fw = () => { if (img.naturalWidth) img.style.width = img.naturalWidth * k + 'px'; };
     if (k !== 1) { if (img.complete && img.naturalWidth && img.style.visibility !== 'hidden') fw(); else img.addEventListener('load', fw, { once: true }); }
     if (cl) { cl.style.left = so ? -so[0] * k + 'px' : ''; cl.style.top = so ? so[1] * k + 'px' : ''; }
