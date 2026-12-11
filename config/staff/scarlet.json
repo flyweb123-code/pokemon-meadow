@@ -1,6 +1,984 @@
 {
  "days": [
   {
+   "at": 1797029298170,
+   "theme": "숲속 꼬마 새해맞이 마당",
+   "note": "연말을 앞두고 새해맞이 마당을 꾸몄어요. 제야의 종·윷놀이·제기·세배 병풍처럼 설날에 포켓몬들이 직접 치고 던지고 절하는 동작을 넣었고, 시루떡 화덕은 밤에 둘레를 밝혀요.",
+   "items": [
+    {
+     "id": "ny-temple-bell",
+     "n": "제야의 종",
+     "k": "장식",
+     "glow": 0,
+     "d": "빨간 기와지붕 종각에 매단 황동 범종이에요. 옆에 줄로 매단 통나무 당목을 밀면 \"데엥—\" 하고 새해를 알려요.",
+     "fit": "광장 가운데, 길 끝",
+     "acts": [
+      {
+       "w": "격투 타입 / 큰 포켓몬",
+       "a": "당목 통나무를 힘껏 밀어 종을 데엥 울려요",
+       "x": {
+        "at": [
+         0.12,
+         0.6
+        ],
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "당목을 힘껏 밀어 제야의 종을 데엥 울렸다.",
+        "종을 울리고 울림이 끝날 때까지 가만히 귀를 기울였다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "종각 지붕 꼭대기로 날아와 앉아 새해 첫 해를 기다려요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "제야의 종 지붕 꼭대기에 날아와 앉아 해 뜨는 쪽을 바라봤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "종 아래로 들어가 고개를 들고 종 안을 올려다봐요",
+       "x": {
+        "at": "under",
+        "m": "peek"
+       },
+       "l": [
+        "제야의 종 아래 들어가 종 속을 올려다봤다."
+       ]
+      },
+      {
+       "w": "강철·고스트 타입",
+       "a": "종 옆에 붙어 울림이 몸에 전해지는 걸 느끼며 졸아요",
+       "x": {
+        "at": "side",
+        "an": "Sleep"
+       },
+       "l": [
+        "제야의 종에 몸을 기대 남은 울림을 느끼며 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      ".k....kkkkkkkkkkkkkkkk....k.",
+      "krk.kkrrrrrrrrrrrrrrrrkk.ktk",
+      ".ksksrssrssrssrssrssrsssktk.",
+      "..kttttttttttttttttttttttk..",
+      "...kuuuuuuuuuuuuuuuuuuuuk...",
+      "....kwwwwwwwwwwwwwwwwwwk....",
+      ".k..kxxxxxxxxxxxxxxxxxxk....",
+      "knkknwxkkkkkkqqkkkkkkwyk....",
+      "knkknwxk....kqqk....kwyk....",
+      "knkknwyk...kkkakk...kwzk....",
+      "knkknwxk..kabbccdk..kwyk....",
+      "knkknwxk.kaebebecdk.kwyk....",
+      "knkknwxk.kaabbbccdk.kwyk....",
+      "knkknwyk.kaabbbccddkkwzk....",
+      "knkknwxkkabbcccddddkkwyk....",
+      "knkknwxkkaabbbbccddkkwyk....",
+      "knkknwxkkaaebbbceddkkwyk....",
+      "hmmmmmmkaabbbcccccddkwzk....",
+      "mooooookaabbbdccccddkwyk....",
+      "kkkkkwxkaabbbbbcccddkwyk....",
+      "....kwxkabbccccdddddkwyk....",
+      "....kwyaaabbbbbccccddwzk....",
+      "....kwxaaabbbbbccccddwyk....",
+      "....kwxaaabbbbbccccddwyk....",
+      "....kwxkdccccccccccdkwyk....",
+      "....kwykbbcccccdddddkwzk....",
+      "....kwxkkkkkkkkkkkkkkwyk....",
+      "....kwxk............kwyk....",
+      "...kxxxxk..........kyyyyk...",
+      "....kkkk............kkkk...."
+     ],
+     "pal": {
+      "r": "#c9674f",
+      "s": "#a84a3c",
+      "t": "#8a3a34",
+      "u": "#5e2a2a",
+      "w": "#a3764c",
+      "x": "#7e5638",
+      "y": "#5f3f2a",
+      "z": "#4a3020",
+      "q": "#3b3b44",
+      "a": "#e3c27c",
+      "b": "#b8954e",
+      "c": "#8a6d3a",
+      "d": "#5d4a2a",
+      "e": "#f3dfa0",
+      "n": "#d8c79a",
+      "m": "#c49a64",
+      "o": "#8e6a44",
+      "h": "#e6c896",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-pouch-stand",
+     "n": "복주머니 걸대",
+     "k": "장식",
+     "glow": 0,
+     "d": "나무 걸대에 빨강·파랑·분홍 복주머니 세 개를 금빛 매듭으로 매달았어요. 바람이 불면 대롱대롱 흔들려요.",
+     "fit": "집 앞, 길가",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "발돋움해 복주머니를 톡 건드려 대롱대롱 흔들어요",
+       "x": {
+        "at": "front",
+        "m": "peek",
+        "fx": "swing"
+       },
+       "l": [
+        "발돋움해 복주머니를 톡 건드려 대롱대롱 흔들었다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "걸대 가로대에 날아와 앉아 복주머니를 부리로 콕콕 쪼아요",
+       "x": {
+        "at": "top",
+        "m": "fly",
+        "an": "Attack"
+       },
+       "l": [
+        "복주머니 걸대 위에 날아와 앉아 매듭을 콕콕 쪼았다."
+       ]
+      },
+      {
+       "w": "노말·페어리 타입",
+       "a": "복주머니 아래 앉아 두 손을 모으고 새해 소원을 빌어요",
+       "x": {
+        "at": "under"
+       },
+       "l": [
+        "복주머니 아래 얌전히 앉아 새해 소원을 빌었다."
+       ]
+      },
+      {
+       "w": "에스퍼·고스트 타입",
+       "a": "염력으로 복주머니 세 개를 동시에 빙글빙글 흔들어요",
+       "x": {
+        "m": "skill",
+        "fx": "swing"
+       },
+       "l": [
+        "염력으로 복주머니 세 개를 한꺼번에 빙글빙글 흔들었다."
+       ]
+      }
+     ],
+     "px": [
+      "kkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "xwwwwwwwwwwwwwwwwwwwwwwwyk",
+      "kxxxxxxxxxxxxxxxxxxxxxxxk.",
+      ".kwxkkknkkkknkkkknkkkwyk..",
+      ".kwxk.knk..knk..knk.kwyk..",
+      ".kwxkkgggk.knk..knk.kwyk..",
+      ".kwxkkkgkk.knk.kgggkkwyk..",
+      ".kwxkabbcdkknk.kkgkkkwyk..",
+      ".kwxaabbccdknkklmmoqkwyk..",
+      ".kwaabbbccddnkllmmooqwyk..",
+      ".kwaabgbgcdggllmmmooqqyk..",
+      ".kwaabbgccddgllmgmgoqqyk..",
+      ".kwaabbbcceffllmmgooqqyk..",
+      ".kwxaabbceeffllmmmooqqyk..",
+      ".kwxkccceefffhllmmooqwyk..",
+      ".kwxkkkkeefgfghoooqqkwyk..",
+      ".kwxk..keeffghhiikkkkwyk..",
+      ".kwxk..keefffhhiik..kwyk..",
+      ".kwxk...keeffhhik...kwyk..",
+      ".kwxk....khhhiik....kwyk..",
+      ".kwxk.....kkkkk.....kwyk..",
+      ".kwxk...............kwyk..",
+      ".kwxk...............kwyk..",
+      ".kwxk...............kwyk..",
+      "kxxxxk.............kyyyyk.",
+      ".kkkk...............kkkk.."
+     ],
+     "pal": {
+      "w": "#a3764c",
+      "x": "#7e5638",
+      "y": "#5f3f2a",
+      "n": "#d8c79a",
+      "g": "#f0cf5c",
+      "a": "#f0826e",
+      "b": "#d04a44",
+      "c": "#a8343a",
+      "d": "#7a2430",
+      "e": "#8fb8e8",
+      "f": "#5a86c8",
+      "h": "#3f63a0",
+      "i": "#2c4478",
+      "l": "#f7b6c8",
+      "m": "#e47ea0",
+      "o": "#b85a80",
+      "q": "#8a3e62",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-yut-mat",
+     "n": "윷놀이 멍석",
+     "k": "놀이",
+     "glow": 0,
+     "d": "짚으로 엮은 멍석 위에 윷가락 네 개와 빨강·파랑 말이 놓여 있어요. 땅에 납작하게 깔리는 소품이에요.",
+     "fit": "마당 가운데, 넓은 풀밭",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "윷가락을 높이 던지고 떨어진 모양을 들여다봐요",
+       "x": {
+        "at": "in",
+        "m": "peek",
+        "an": "Attack"
+       },
+       "l": [
+        "윷가락을 높이 던졌다. \"모다!\" 하고 폴짝 뛰었다.",
+        "윷가락을 던졌는데 빽도가 나와 시무룩해졌다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "둘이 멍석 양쪽에 앉아 번갈아 윷을 던져요",
+       "x": {
+        "at": "in",
+        "two": true
+       },
+       "l2": [
+        "멍석 양쪽에 마주 앉아 번갈아 윷을 던졌다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "멍석 위에 동그랗게 몸을 말고 낮잠을 자요",
+       "x": {
+        "at": "in",
+        "an": "Sleep"
+       },
+       "l": [
+        "따뜻한 윷놀이 멍석 위에 동그랗게 말고 낮잠을 잤다."
+       ]
+      }
+     ],
+     "px": [
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "..kaaaaabbbbbbbbbbbbbbbbbcccck..",
+      ".kaddddddddbbbbbddddddddbbcccck.",
+      "kaadeeeeeedbbbbbdeeeeeedbbccbcck",
+      "kaadffffffdbbbbbdffffffdbbccmcck",
+      "kaaddddddddbbbbbddddddddbbccocck",
+      "kaabaaabbbddddddddbbbddddddddcck",
+      "kaaaaaabbbdegegeedbbbdegegeedcck",
+      "kaaqaaabbbdfffhfhdbbbdffffffdcck",
+      "kaaobaabbbddddddddbbbddddddddcck",
+      ".kcccccccccccccccccccccccccccck.",
+      "..kddddddddddddddddddddddddddk..",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "a": "#e6c98c",
+      "b": "#c9a464",
+      "c": "#a07a44",
+      "d": "#7a5a34",
+      "e": "#f3e2b8",
+      "f": "#c9a06a",
+      "g": "#5a3a24",
+      "h": "#b8463c",
+      "m": "#d04a44",
+      "o": "#8a2a2a",
+      "q": "#4a6ab0",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-siru-stove",
+     "n": "시루떡 화덕",
+     "k": "먹을것",
+     "glow": 1,
+     "d": "돌 화덕 위 무쇠솥에 흙 시루를 얹어 팥시루떡을 쪄요. 화구에서 따뜻한 불빛이 새어 나와요.",
+     "fit": "마당 구석, 모닥불 근처",
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "화구 앞에 앉아 입김으로 불을 살살 키워요",
+       "x": {
+        "at": "front",
+        "m": "skill"
+       },
+       "l": [
+        "시루떡 화덕 화구에 입김을 후 불어 불을 살렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "김 냄새를 맡고 다가와 시루 옆에서 떡을 한 조각 얻어먹어요",
+       "x": {
+        "at": "side",
+        "an": "Eat"
+       },
+       "l": [
+        "김이 모락모락 나는 시루떡을 한 조각 얻어먹었다.",
+        "갓 찐 팥시루떡을 호호 불어 가며 먹었다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "뜨거운 김을 보고 한 걸음 물러났다가 멀리서 구경해요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "시루떡 화덕 김에 깜짝 놀라 뒤로 물러났다."
+       ]
+      },
+      {
+       "w": "노말·풀 타입",
+       "a": "화덕 옆에 기대 따뜻한 돌에 등을 데우며 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "따끈한 화덕 돌에 등을 기대 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      "....kkkkkkkkkkkk....",
+      "...kqrrrrrrrrrrqk...",
+      "..kaaaaaaaabbbbcck..",
+      "...kaaabbbbbcccddk..",
+      "...kaabbbbbcccddk...",
+      "...kaadbbdbcdcddk...",
+      "...kbbcccccdddddk...",
+      "....kaadbbdccddk....",
+      "....kaabbbbccddk....",
+      ".kkkkkaabbbccdkkkkk.",
+      "kgeeeffffffggggggggk",
+      ".kfffffffffgggggggk.",
+      ".kkfffgggggggggggkk.",
+      "khhhhiiiiiiijjjjlllk",
+      "khhhhjiiiiijjjjjjllk",
+      "kjjjjjjjjjjjjjjjjjjk",
+      "khhjhiiijiiijjjjlllk",
+      "khhhhijmmmmmmjjjlllk",
+      "kjjjjjmmnnnnmmjjjjjk",
+      "khhjhimoooooomjjlllk",
+      "khhhhimnnnnnnmjjlllk",
+      "kjjjjjmmoooommjjjjjk",
+      "khhhjippppppppjjjllk",
+      "khhhhijjjjjjjjjjlllk",
+      ".kkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "q": "#f3e4c8",
+      "r": "#b0503f",
+      "a": "#d4936a",
+      "b": "#b06e48",
+      "c": "#8a5236",
+      "d": "#603826",
+      "e": "#6a6a78",
+      "f": "#44444f",
+      "g": "#2e2e38",
+      "h": "#c8bca8",
+      "i": "#a49884",
+      "j": "#7c7262",
+      "l": "#585044",
+      "m": "#3a2420",
+      "n": "#f7d04a",
+      "o": "#f08a32",
+      "p": "#c0402a",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-firework-crate",
+     "n": "불꽃놀이 발사대",
+     "k": "놀이",
+     "glow": 0,
+     "d": "나무 상자에 빨강·파랑·노랑 폭죽 통 세 개를 꽂았어요. 심지 끝에 작은 반짝이가 붙어 있어 새해 밤하늘을 기다려요.",
+     "fit": "호숫가, 넓은 곳 (집과 떨어진 곳)",
+     "acts": [
+      {
+       "w": "불꽃·전기 타입",
+       "a": "심지에 기술로 불을 붙이고 뒤로 물러나 하늘을 올려다봐요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "불꽃놀이 발사대 심지에 불을 붙였다. 펑! 하늘에 불꽃이 피었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "폭죽 통 옆에서 귀를 막고 불꽃이 터지길 두근두근 기다려요",
+       "x": {
+        "at": "side",
+        "m": "peek"
+       },
+       "l": [
+        "불꽃놀이 발사대 옆에서 귀를 막고 두근두근 기다렸다."
+       ]
+      },
+      {
+       "w": "얼음·물 타입",
+       "a": "심지 냄새를 맡고 멀찍이 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "불꽃놀이 발사대 심지 냄새에 놀라 멀찍이 피했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "나무 상자 뒤에 숨어 빼꼼 고개만 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "불꽃놀이 상자 뒤에 숨어 고개만 빼꼼 내밀었다."
+       ]
+      }
+     ],
+     "px": [
+      "...........kvk........",
+      "..........kvnvk.......",
+      "..........knvk........",
+      "......k..kggk.........",
+      ".....kvkkggggk........",
+      ".....knkkhijlk....k...",
+      "....knk.khijlk...kvk..",
+      "...kggk.khijlk...knk..",
+      "..kggggkkllllk..knk...",
+      "..kabcdkkhijlk.kggk...",
+      "..kabcdkkhijlkkggggk..",
+      "..kabcdkkhijlkkmoqrk..",
+      "..kddddkkhijlkkmoqrk..",
+      "..kabcdkkeeeekkmoqrk..",
+      "..kabcdkkhijlkkrrrrk..",
+      "..kabcdkkhijlkkmoqrk..",
+      "..kabcdkkhijlkkmoqrk..",
+      "..keeeekkhijlkkmoqrk..",
+      ".kkabcdkkhijlkkmoqrkk.",
+      "kussssssssssssssssssuk",
+      "kusssttuttttttutttuuuk",
+      "kusssttuttttttutbbbuuk",
+      "kusssttuttttttutttuuuk",
+      "kuuuuuuuuuuuuuuuuuuuuk",
+      "kusssttuttttttutttuuuk",
+      "kusbbbtuttttttutttuuuk",
+      "kusssttuttttttutttuuuk",
+      "kuuuuuuuuuuuuuuuuuuuuk",
+      ".kkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "a": "#f0826e",
+      "b": "#d04a44",
+      "c": "#a8343a",
+      "d": "#7a2430",
+      "h": "#8fb8e8",
+      "i": "#5a86c8",
+      "j": "#3f63a0",
+      "l": "#2c4478",
+      "m": "#f8de7a",
+      "o": "#e8b440",
+      "q": "#c08a2a",
+      "r": "#8a5e20",
+      "e": "#f4f0ea",
+      "g": "#585868",
+      "n": "#d8c79a",
+      "v": "#f7e27a",
+      "s": "#c49a64",
+      "t": "#a3764c",
+      "u": "#6e4c30",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-wish-rack",
+     "n": "소원지 걸이",
+     "k": "장식",
+     "glow": 0,
+     "d": "나무 틀에 새끼줄 두 줄을 매고 하양·분홍·노랑·하늘색 소원지를 줄줄이 걸었어요. 종이마다 작은 글씨가 적혀 있어요.",
+     "fit": "제야의 종 옆, 길가",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "소원지 한 장을 입에 물고 와 새끼줄에 정성껏 걸어요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "소원지를 한 장 물고 와 새끼줄에 정성껏 걸었다."
+       ]
+      },
+      {
+       "w": "에스퍼 타입",
+       "a": "소원지 앞에 서서 눈을 감고 다른 포켓몬들의 소원을 읽어요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "소원지 앞에서 눈을 감고 걸린 소원들을 하나하나 읽었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "소원지 앞에서 날갯짓해 종이들이 팔랑팔랑 나부끼게 해요",
+       "x": {
+        "m": "flap",
+        "fx": "swing"
+       },
+       "l": [
+        "소원지 앞에서 날갯짓해 종이들을 팔랑팔랑 나부끼게 했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "소원지 틀 뒤에 숨어 종이 사이로 빼꼼 내다봐요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "소원지 사이에 숨어 빼꼼 내다봤다."
+       ]
+      }
+     ],
+     "px": [
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "xwwwwwwwwwwwwwwwwwwwwwwwwwwy",
+      "kxxxxxxxxxxxxxxxxxxxxxxxxxxk",
+      ".kwxkkkkkkkkkkkkkkkkkkkkwyk.",
+      ".kwxk..................kwyk.",
+      ".kwxkkkkkkkkkkkkkkkkkkkkwyk.",
+      ".kwxonnonnonnonnonnonnonwyk.",
+      ".kwxkeekaakmmkhhkeekmmkkwyk.",
+      ".kwxkzekzakzmkzhkzekzmkkwyk.",
+      ".kwxkeekaakmmkhhkeekmmkkwyk.",
+      ".kwxkzekzakzmkzhkzekzmkkwyk.",
+      ".kwxkeekaakmmkhhkeekmmkkwyk.",
+      ".kwxkeekaakmmkhhkeekmmkkwyk.",
+      ".kwxkkkkaakmmkkkkeekmmkkwyk.",
+      ".kwxkkkkkkkmmkkkkkkkmmkkwyk.",
+      ".kwxnonnonnonnonnonnonnowyk.",
+      ".kwxkkhhkeekmmkaakeekaakwyk.",
+      ".kwxkkzhkzekzmkzakzekzakwyk.",
+      ".kwxkkhhkeekmmkaakeekaakwyk.",
+      ".kwxkkzhkzekzmkzakzekzakwyk.",
+      ".kwxkkhhkeekmkkaakeekakkwyk.",
+      ".kwxkkhkkeekk.kakkeekk.kwyk.",
+      ".kwxk.k.kek....k.kek...kwyk.",
+      ".kwxk....k........k....kwyk.",
+      ".kwxk..................kwyk.",
+      ".kwxk..................kwyk.",
+      ".kwxk..................kwyk.",
+      "kxxxxk................kyyyyk",
+      ".kkkk..................kkkk."
+     ],
+     "pal": {
+      "w": "#a3764c",
+      "x": "#7e5638",
+      "y": "#5f3f2a",
+      "n": "#d8c79a",
+      "o": "#b0503f",
+      "e": "#f4f0ea",
+      "a": "#f7b6c8",
+      "m": "#f8de7a",
+      "h": "#a7cbe8",
+      "z": "#8a8494",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-big-calendar",
+     "n": "새해 큰 달력",
+     "k": "장식",
+     "glow": 0,
+     "d": "나무 이젤에 세운 커다란 탁상 달력이에요. 빨간 머리띠 아래 큰 \"1\"이 적혀 있어 오늘이 새해 첫날임을 알려줘요.",
+     "fit": "마당 입구, 우체통 옆",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "달력 앞에 서서 큰 \"1\"을 한참 올려다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "새해 큰 달력 앞에서 큰 \"1\"을 한참 올려다봤다."
+       ]
+      },
+      {
+       "w": "격투·노말 타입",
+       "a": "달력을 손으로 짚고 한 장을 쭉 넘겨요",
+       "x": {
+        "at": "front",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "새해 큰 달력을 쭉 한 장 넘겼다. 내일이 왔다!"
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "달력 꼭대기 고리에 날아와 앉아 쉬어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "새해 큰 달력 꼭대기 고리에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "이젤 다리 사이로 들어가 달력 그늘에서 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "큰 달력 그늘 아래 이젤 다리 사이에서 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      "...kqk.kqkkqk.kqk...",
+      ".kkkrkkkrkkrkkkrkkk.",
+      "kaaaqbbbqbbqbbbqccck",
+      "kaaaabbbbbbbbbbbccck",
+      "kaaaabbbbbbbbbbbccck",
+      "kaaaabbbbbbbbbbbccck",
+      "keeeeeeeeeeeffffgggk",
+      "keeeeeeeebceffffgggk",
+      "keeeeeeebbceffffgggk",
+      "keeeeeebebceffffgggk",
+      "keeeeeeeebceffffgggk",
+      "keeeeeeeebceffffgggk",
+      "keeeeeeeebceffffgggk",
+      "keeeeeeeebceffffgggk",
+      "keeeeeeeebceffffgggk",
+      "keeeeeeccccccfffgggk",
+      "keeeeeeeeeeeffffgggk",
+      "keebehehehehfhfhgggk",
+      "keeeeeeeeeeeffffgggk",
+      "keebehehehehfhfhgggk",
+      "kggggggggggggggggggk",
+      ".kkkxkkkkxykkkkkykk.",
+      "...kxk..kxyk...kyk..",
+      "..kxk...kxyk....kyk.",
+      "..kxk...kxyk....kyk.",
+      "..kxk...kxyk....kyk.",
+      ".kxk....kxyk.....kyk",
+      ".kxk....kxyk.....kyk",
+      "..k......kk.......k."
+     ],
+     "pal": {
+      "a": "#f0826e",
+      "b": "#d04a44",
+      "c": "#a8343a",
+      "e": "#f8f4ea",
+      "f": "#dcd4c4",
+      "g": "#a89e8c",
+      "h": "#5a5a6a",
+      "q": "#8a8a9a",
+      "r": "#d8d8e4",
+      "x": "#8e6440",
+      "y": "#5f3f2a",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-jegi-basket",
+     "n": "제기 바구니",
+     "k": "놀이",
+     "glow": 0,
+     "d": "짚 바구니 위에 엽전에 색종이 술을 단 제기 두 개가 얹혀 있어요. 발로 툭툭 차며 노는 설날 놀잇감이에요.",
+     "fit": "마당, 윷놀이 멍석 옆",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "제기를 꺼내 발로 툭툭 차 올리며 몇 번 차는지 세어요",
+       "x": {
+        "at": "side",
+        "m": "peek",
+        "an": "Attack"
+       },
+       "l": [
+        "제기를 툭툭 차 올렸다. 다섯 번 만에 떨어뜨렸다.",
+        "제기를 열 번이나 차고 의기양양해졌다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "발차기로 제기를 쉬지 않고 높이 차 올려요",
+       "x": {
+        "at": "side",
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "날렵한 발차기로 제기를 스무 번 넘게 차 올렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "바구니 안에 쏙 들어가 앉아 제기 술을 만지작거려요",
+       "x": {
+        "at": "in"
+       },
+       "li": [
+        "제기 바구니 속에 쏙 들어가 앉아 제기 술을 만지작거렸다."
+       ],
+       "l": [
+        "제기 바구니 속에 쏙 들어가 앉았다."
+       ]
+      }
+     ],
+     "px": [
+      "...........kkk....",
+      ".....kkk..kqrmk...",
+      "....klmokkqqrmmk..",
+      "...kllmookkqrmk...",
+      "....klmok.kqrmk...",
+      "....klmok..krk....",
+      ".....kmk..kghgk...",
+      "....kghgk.kiiik...",
+      "..kkkiiikkkkkkkk..",
+      ".kaaaaaaaaaaaaaak.",
+      "kcccccccccccccccck",
+      ".kaaabbbbbccccddk.",
+      ".kcacbcbcbcccccdk.",
+      ".kaaabbbbbccccddk.",
+      ".kacacbcbcccccdck.",
+      "..kaabbbbbcccddk..",
+      "...kcacbcbcccdk...",
+      "...kddddddddddk...",
+      "....kkkkkkkkkk...."
+     ],
+     "pal": {
+      "a": "#e6c98c",
+      "b": "#c9a464",
+      "c": "#a07a44",
+      "d": "#7a5a34",
+      "g": "#e0c27a",
+      "h": "#5d4a2a",
+      "i": "#b8954e",
+      "l": "#f0826e",
+      "m": "#f8de7a",
+      "o": "#8fb8e8",
+      "q": "#e47ea0",
+      "r": "#f4f0ea",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-sebae-screen",
+     "n": "세배 병풍과 방석",
+     "k": "쉼터",
+     "glow": 0,
+     "d": "해·산·소나무를 그린 네 폭 병풍 앞에 빨간 비단 방석을 깔았어요. 새해 아침 세배를 드리는 자리예요.",
+     "fit": "집 앞, 조용한 구석",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "방석 앞에서 꾸벅 엎드려 세배를 해요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "방석 앞에서 꾸벅 엎드려 세배를 했다. \"새해 복 많이 받으세요!\""
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "둘이 마주 서서 차례로 맞절을 해요",
+       "x": {
+        "at": "front",
+        "two": true
+       },
+       "l2": [
+        "병풍 앞에서 서로 마주 보고 맞절을 했다."
+       ]
+      },
+      {
+       "w": "노말·에스퍼 타입",
+       "a": "방석 위에 올라 점잖게 앉아 세배를 받아요",
+       "x": {
+        "at": [
+         0.5,
+         0.9
+        ]
+       },
+       "l": [
+        "빨간 방석 위에 점잖게 앉아 세배를 받았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "병풍 뒤에 숨었다가 빼꼼 나와 깜짝 놀래켜요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "병풍 뒤에 숨었다가 빼꼼 나와 깜짝 놀래켰다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kwwwwwwwwwwwwwwwwwwwwwwwwwwwwk",
+      "kweeeffyweeeffyweeeffyweeeffyk",
+      "kweeeffyweeeffyweeeffyweeeffyk",
+      "kweeeffyweeeffyweeaafyweeeffyk",
+      "kweeeffyweeeffyweaaaayweeeffyk",
+      "kweejffyweeeffyweeaafyweeeffyk",
+      "kwejjjfyweeeffyweeeffyweeeffyk",
+      "kweejffyweeeffyweeeffyweeeffyk",
+      "kwjjjjfyweeeffyweeeffyweeeffyk",
+      "kweejffyweeeffyweeeffyweeeffyk",
+      "kweeyffyweeeffyweeeffyweeeffyk",
+      "kweeyfhywhhhhfyweeehhywhhhffyk",
+      "kweeyhhywhhhhhywehhhhywhhhhfyk",
+      "kwhhhhiywiiiihywhhhiiywiiihhyk",
+      "kwhhiiiywiiiiiywhiiiiywiiiihyk",
+      "kwiiiiiywiiiiiywiiiiiywiiiiiyk",
+      "kwiiiiiywiiiiiywiiiiiywiiiiiyk",
+      "kwiiiiiywiiiiiywiiiiiywiiiiiyk",
+      "kyyyyyymaaabbbbbcccddmyyyyyyyk",
+      ".kykkkyaaabbbbbbccccddkykkkyk.",
+      "..k...kaammmmmmmmmmmddkk...k..",
+      "......kaaabbbbmbccccddk.......",
+      "......kaaabbbbbbccccddk.......",
+      ".......kaaabbbbbcccddk........",
+      "........kkkkkkkkkkkkk........."
+     ],
+     "pal": {
+      "e": "#f4ecd8",
+      "f": "#e0d2b4",
+      "w": "#a3764c",
+      "y": "#5f3f2a",
+      "h": "#8a9ab0",
+      "i": "#6a7a94",
+      "j": "#4f7a58",
+      "a": "#e8705c",
+      "b": "#c84a44",
+      "c": "#9c3438",
+      "d": "#6e2430",
+      "m": "#f0cf5c",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "ny-piggy-bank",
+     "n": "복돼지 저금통",
+     "k": "장식",
+     "glow": 0,
+     "d": "포켓몬만 한 분홍 복돼지 저금통이에요. 등의 동전 구멍에 금화가 반쯤 꽂혀 있어 세뱃돈이 가득 찼다는 걸 알 수 있어요.",
+     "fit": "세배 병풍 옆, 집 앞",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "금화를 물고 와 등 구멍에 쏙 넣어요",
+       "x": {
+        "at": "top",
+        "m": "peek"
+       },
+       "l": [
+        "복돼지 저금통 등 구멍에 금화를 쏙 넣었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "저금통 등에 올라타 같이 흔들흔들해요",
+       "x": {
+        "at": "top",
+        "m": "ride climb",
+        "fx": "swing"
+       },
+       "l": [
+        "복돼지 저금통 등에 올라타 흔들흔들 놀았다."
+       ]
+      },
+      {
+       "w": "강철·악 타입",
+       "a": "저금통을 흔들어 짤랑짤랑 동전 소리를 들어요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "복돼지 저금통을 흔들어 짤랑짤랑 소리를 들었다."
+       ]
+      },
+      {
+       "w": "노말·페어리 타입",
+       "a": "저금통 옆에 기대 동그란 배를 베고 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "복돼지 저금통에 기대 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      "..........k....k........",
+      ".........klk..kbk.......",
+      "........kmllkkbcbk......",
+      ".......kkiiiakkkck......",
+      "......kadddddcccddk.....",
+      ".k...kaaabbbbbcccddk....",
+      "kbk.kaaabbbbbbchkcddkkk.",
+      "kckkaaabmbbbbbcckceeeffk",
+      ".kcaaaambbbbbbcccceegffk",
+      "..kaaaabbbbbbbcccceeeffk",
+      "..kaaaabbbbbbbcccceegffk",
+      "..kaaaabbbbbbbcccceeeffk",
+      "..kaaaabbbbbbbcccccdddk.",
+      "...kaaabbbbbbbccccdddk..",
+      "....kaaabbbbbbccccddk...",
+      ".....kaaabbbbbcccddk....",
+      ".....kcdacdbbccddcdk....",
+      ".....kcdkcdkakcdkcdk....",
+      ".....kcdkcdkkkcdkcdk....",
+      "......kk.kk...kk.kk....."
+     ],
+     "pal": {
+      "a": "#fbd6dc",
+      "b": "#f2a8b8",
+      "c": "#d47890",
+      "d": "#a45068",
+      "e": "#f7bcc8",
+      "f": "#d47890",
+      "g": "#7a3048",
+      "h": "#f4f0ea",
+      "i": "#c08a2a",
+      "l": "#f0cf5c",
+      "m": "#fff4f6",
+      "k": "#20202c"
+     }
+    }
+   ]
+  },
+  {
    "at": 1796942765547,
    "theme": "숲속 꼬마 과자집 마을",
    "note": "오늘은 동화 속 과자집 마을이에요. 소품마다 포켓몬이 실제로 먹고·숨고·올라앉는 동작을 넣었고, 마시멜로 화로는 밤에 둘레를 밝혀요.",
