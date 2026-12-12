@@ -171,7 +171,7 @@ final class WalkTracker: NSObject, CLLocationManagerDelegate {
     }
     func locationManager(_ m: CLLocationManager, didEnterRegion region: CLRegion) {
         guard region.identifier.hasPrefix("zone-"), let c = region as? CLCircularRegion else { return }
-        if let l = m.location, -l.timestamp.timeIntervalSinceNow < 120 { ZoneAlert.shared.check(l.coordinate) } else { ZoneAlert.shared.check(c.center) }   // 오래된 위치면 반경 가운데로
+        if let l = m.location, -l.timestamp.timeIntervalSinceNow < 120 { ZoneAlert.shared.check(l.coordinate, acc: l.horizontalAccuracy) } else { ZoneAlert.shared.check(c.center) }   // 오래된 위치면 반경 가운데로
     }
 
     func locationManagerDidChangeAuthorization(_ m: CLLocationManager) {
@@ -199,7 +199,7 @@ final class WalkTracker: NSObject, CLLocationManagerDelegate {
 
     func locationManager(_ m: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
         guard let loc = locations.last else { return }
-        ZoneAlert.shared.check(loc.coordinate)   // v22.58: 지역·이벤트 알림 (앱이 꺼져 있을 때만 보냄)
+        ZoneAlert.shared.check(loc.coordinate, acc: loc.horizontalAccuracy)   // v22.58: 지역·이벤트 알림 (앱이 꺼져 있을 때만 보냄)
         if probeWaiting { probeWaiting = false; runProbe(loc) }
         if !tracking { checkMoving() }
         if tracking, let at = lookAt, loc.distance(from: at) < WalkTracker.lookStep { return }   // 정밀 위치는 250m마다 한 번만 이름을 찾는다

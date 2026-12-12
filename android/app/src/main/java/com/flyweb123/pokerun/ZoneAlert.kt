@@ -22,7 +22,7 @@ object ZoneAlert {
         if (p.getString("zonePlan", null) == null) return
         val loc: Location = Place.location(ctx) ?: return
         if (System.currentTimeMillis() - loc.time > 30 * 60_000) return
-        check(loc.latitude, loc.longitude)
+        check(loc.latitude, loc.longitude, if (loc.hasAccuracy()) loc.accuracy.toDouble() else 0.0)
     }
 
     private fun dist(la1: Double, lo1: Double, la2: Double, lo2: Double): Double {
@@ -35,13 +35,21 @@ object ZoneAlert {
         val u = (x * Math.cos(t) + y * Math.sin(t)) / r; val v = (-x * Math.sin(t) + y * Math.cos(t)) / r2
         return u * u + v * v
     }
+    // 게임 auInSeoul 과 같은 식 (점이 경계 다각형 안인지)
+    private fun inPoly(la: Double, lo: Double, P: JSONArray): Boolean {
+        var o = false; var j = P.length() - 1
+        for (i in 0 until P.length()) { val a = P.optJSONArray(i) ?: continue; val b = P.optJSONArray(j) ?: continue
+            val yi = a.optDouble(0); val xi = a.optDouble(1); val yj = b.optDouble(0); val xj = b.optDouble(1)
+            if ((yi > la) != (yj > la) && lo < (xj - xi) * (la - yi) / (yj - yi) + xi) o = !o; j = i }
+        return o
+    }
     private fun day(ms: Long = System.currentTimeMillis()): String {
         val c = Calendar.getInstance().apply { timeInMillis = ms }
         return "${c.get(Calendar.YEAR)}-${c.get(Calendar.MONTH) + 1}-${c.get(Calendar.DAY_OF_MONTH)}"
     }
     private fun objs(a: JSONArray?): List<JSONObject> = if (a == null) emptyList() else (0 until a.length()).mapNotNull { a.optJSONObject(it) }
 
-    @Synchronized fun check(la: Double, lo: Double) {
+    @Synchronized fun check(la: Double, lo: Double, acc: Double = 0.0) {
         if (App.foreground) return
         val plan = runCatching { JSONObject(p.getString("zonePlan", null) ?: return) }.getOrNull() ?: return
         val h = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
@@ -60,8 +68,15 @@ object ZoneAlert {
             return
         }
         // 2) 지역: 가장 가까운 지역(반지름 1.5배 안)이 낯선 곳이면 — 시·군 원 안이면 시·군 이름, 아니면 지역 이름
+        // v29.27 경완 '경기에 안 왔는데 새로운 지역 경기에 왔다고 뜨는 오류': 서울은 타원으로 경기와 안 갈려서 게임처럼 서울 실제 경계(sp)로 가른다. rgs = 고친 앱용 목록(rg 는 예전 앱용)
+        if (acc > 1500) return   // 정확도가 나쁜(1.5km 넘게) 위치는 지역 판정에 안 씀 (게임 fetchWx 와 같게)
         var best: JSONObject? = null; var bd = 2.25
-        for (g in objs(plan.optJSONArray("rg"))) { val d = ell(la, lo, g); if (d <= bd) { bd = d; best = g } }
+        val list = objs(plan.optJSONArray("rgs") ?: plan.optJSONArray("rg")); val sp = plan.optJSONArray("sp")
+        val sg = list.firstOrNull { it.optString("k") == "seoul" }
+        if (sp != null && sp.length() > 2 && sg != null) {
+            if (inPoly(la, lo, sp)) best = sg
+            else for (g in list) { if (g.optString("k") == "seoul") continue; val d = ell(la, lo, g); if (d <= bd) { bd = d; best = g } }
+        } else for (g in list) { val d = ell(la, lo, g); if (d <= bd) { bd = d; best = g } }
         val g = best ?: return
         if (g.optInt("aw") != 1) return
         var city: JSONObject? = null; var cd = 1.0
