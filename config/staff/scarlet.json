@@ -1,6 +1,965 @@
 {
  "days": [
   {
+   "at": 1797115710510,
+   "theme": "숲속 꼬마 마술 공연장",
+   "note": "오늘은 숲속 꼬마 마술 공연장을 꾸몄어요. 사라지는 상자·커튼 무대·떠 있는 은구슬처럼 포켓몬이 숨었다 나타나고 기술로 마술을 부리는 동작을 넣었고, 전구 간판은 밤에 둘레를 밝혀요.",
+   "items": [
+    {
+     "id": "mag-big-top-hat",
+     "n": "큰 마술 모자",
+     "k": "놀이",
+     "glow": 0,
+     "d": "마술사가 거꾸로 놓아둔 큰 실크해트예요. 빨간 띠를 두르고, 모자 속에서 하얀 토끼 귀가 쏙 나와 있어요.",
+     "fit": "무대 앞, 길가",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "모자 속으로 쏙 숨었다가 귀만 내밀어요",
+       "x": {
+        "at": "in",
+        "m": "hide peek"
+       },
+       "l": [
+        "큰 마술 모자 속에 쏙 숨었다가 귀만 빼꼼 내밀었다.",
+        "마술 모자 속에서 \"짜잔!\" 하고 튀어나왔다."
+       ]
+      },
+      {
+       "w": "에스퍼·고스트 타입",
+       "a": "염력으로 모자 속 토끼 귀를 쑥 끌어올렸다 내려요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "염력으로 마술 모자 속 토끼 귀를 쑥 끌어올렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "모자 가장자리에 앞발을 얹고 속을 들여다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "마술 모자 가장자리에 앞발을 얹고 속을 한참 들여다봤다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "모자 챙에 날아와 앉아 토끼 귀를 부리로 톡톡 건드려요",
+       "x": {
+        "at": "top",
+        "m": "fly",
+        "an": "Attack"
+       },
+       "l": [
+        "마술 모자 위에 날아와 앉아 토끼 귀를 톡톡 쪼았다."
+       ]
+      }
+     ],
+     "px": [
+      "........kkk..kkk........",
+      "........knk..knk........",
+      "........knk..knk........",
+      "........knk..knk........",
+      ".......kwwgkkwwgk.......",
+      "....kkkiwwwiiwwwikkk....",
+      "...khiiiiiiiiiiiiiihk...",
+      "....khhiijiiiijiihhk....",
+      "....kbhhhhhhhhhhhddk....",
+      "....kbhhhbbbbbsssddk....",
+      "....kbhhhbbbbbsssddk....",
+      "....kbhhhbbbbbsssddk....",
+      "....kbhhhbbbbbsssddk....",
+      "....kbhhhbbbbbsssddk....",
+      "....kbhhhbbbbbsssddk....",
+      "....kbhhhbbbbbsssddk....",
+      "....kqqrrrrrrrrrrrrk....",
+      "...krrrrrrrrrrrtttttk...",
+      ".kkbbbhhhbbbbbbbbdddbkk.",
+      ".kbbbbhhhbbbbbbbbdddbbk.",
+      ".kbbbbbbbbbbbbbbbbbbbbk.",
+      ".kkssbbbbbbbbbbbbbbsskk.",
+      "...kkksssssssssssskkk...",
+      "......kkkkkkkkkkkk......"
+     ],
+     "pal": {
+      "h": "#6a5a8e",
+      "b": "#4a3e6c",
+      "s": "#352c52",
+      "d": "#262040",
+      "i": "#14121e",
+      "r": "#c9504a",
+      "t": "#933838",
+      "q": "#e88a76",
+      "w": "#f4efe6",
+      "n": "#e8a0b0",
+      "g": "#c9c0b4",
+      "j": "#f4efe6",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-saw-box",
+     "n": "톱질 마술 상자",
+     "k": "놀이",
+     "glow": 0,
+     "d": "빨간 상자 두 칸 사이에 큰 톱이 꽂힌 마술 상자예요. 금빛 별무늬가 있고 다리 달린 나무 탁자 위에 놓였어요.",
+     "fit": "무대 옆, 넓은 풀밭",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "상자 위에 길게 엎드려 톱 양쪽으로 머리와 꼬리를 내밀어요",
+       "x": {
+        "at": "top",
+        "an": "Sleep"
+       },
+       "l": [
+        "톱질 마술 상자 위에 길게 엎드려 머리와 꼬리를 양쪽으로 내밀었다."
+       ]
+      },
+      {
+       "w": "격투 타입 / 큰 포켓몬",
+       "a": "톱 손잡이를 잡고 쓱싹쓱싹 미는 시늉을 해요",
+       "x": {
+        "at": [
+         0.5,
+         0.3
+        ],
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "톱 손잡이를 잡고 쓱싹쓱싹 미는 시늉을 했다.",
+        "톱을 끝까지 밀고 \"멀쩡하지롱!\" 하고 웃었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "상자 옆구멍에 얼굴을 대고 안을 들여다봐요",
+       "x": {
+        "at": [
+         0.12,
+         0.55
+        ],
+        "m": "speek"
+       },
+       "l": [
+        "톱질 마술 상자 옆구멍으로 안을 들여다봤다."
+       ]
+      },
+      {
+       "w": "강철 타입",
+       "a": "톱날에 몸을 비춰 보고 자기가 더 반짝인다며 으쓱해요",
+       "x": {
+        "at": "side",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "톱날에 몸을 비춰 보고 자기가 더 반짝인다며 으쓱했다."
+       ]
+      }
+     ],
+     "px": [
+      "............kkkkkk............",
+      "............kwwwwk............",
+      ".............kmmk.............",
+      ".............kmmk.............",
+      ".............kmmk.............",
+      "..kkkkkkkkkkkemmzkkkkkkkkkkk..",
+      "..kqqqqqqqqqqemmzqqqqqqqqqqk..",
+      "..krrrrrrrorremmzrtttttouuuk..",
+      "..kiirorrogoremmzrtottogoiik..",
+      "..kiiogorrorrekkzrogottouiik..",
+      "..kiirorrrrrrkkkkrtottttuiik..",
+      "..krrrrrrrrrrk..krttttttuuuk..",
+      "..krrrrrrrrrrk..krttttttuuuk..",
+      "..krrrrrrrrrrk..krttttttuuuk..",
+      ".kwwwwwwwwwwwwkkwwwwwwwwwwwwk.",
+      ".kkxxkkkkkkkkkkkkkkkkkkkkxxkk.",
+      "...kk....................kk...",
+      "...kk....................kk...",
+      "...kk....................kk...",
+      "...kk....................kk..."
+     ],
+     "pal": {
+      "q": "#e0786a",
+      "r": "#c4504a",
+      "t": "#9a3a3a",
+      "u": "#702a30",
+      "g": "#fbe9a0",
+      "o": "#e3b84c",
+      "m": "#c7cdd6",
+      "e": "#eef2f6",
+      "z": "#8e96a4",
+      "w": "#a3764c",
+      "v": "#c49a64",
+      "x": "#6e4c30",
+      "i": "#3a1e26",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-card-fan",
+     "n": "카드 부채 간판",
+     "k": "장식",
+     "glow": 0,
+     "d": "트럼프 카드 다섯 장을 부채처럼 활짝 펼쳐 나무 기둥에 세운 간판이에요. 하트와 스페이드가 번갈아 그려져 있고 가운데를 금빛 핀으로 고정했어요.",
+     "fit": "무대 입구, 길가",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "간판 앞에서 카드 한 장을 고르는 척 앞발로 가리켜요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "카드 부채 간판 앞에서 한 장을 콕 골라 가리켰다.",
+        "카드 부채를 보며 어느 카드가 하트인지 한참 고민했다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "펼친 카드 꼭대기에 날아와 앉아 부채 끝에서 균형을 잡아요",
+       "x": {
+        "at": "top",
+        "m": "fly wobble"
+       },
+       "l": [
+        "카드 부채 꼭대기에 날아와 앉아 휘청휘청 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "고스트 타입",
+       "a": "카드 뒤로 스르르 사라졌다가 다른 카드 옆에서 나타나요",
+       "x": {
+        "m": "blink",
+        "back": true
+       },
+       "l": [
+        "카드 부채 뒤로 스르르 사라졌다가 반대편에서 불쑥 나타났다."
+       ]
+      }
+     ],
+     "px": [
+      "........................",
+      "........................",
+      ".........kkkkkk.........",
+      ".......kkbaaaaakk.......",
+      "....kkkaabaaaabaakkk....",
+      "..kkbaaaabaaaabaaaabkk..",
+      "..kbaaaaabaaabaaaaaabk..",
+      ".kaabaannbrrrbannaabaak.",
+      "kaaabannnbrrbbnnnbbaaaak",
+      "kaaarbannbarbannbbaraaak",
+      "kaaarbannbarbanbbarraaak",
+      "kaarrbbanbabaabaarrrraak",
+      ".kaarrbaabababaaarrraak.",
+      "..kaaabaabbbbaaaaraaak..",
+      "...kbaababbaaaaaaaaak...",
+      "....kkababkkkkaaaakk....",
+      "......kabk....kaak......",
+      ".......kk.kkkk.kk.......",
+      "........k.kggk.k........",
+      "..........kwxk..........",
+      "..........kwxk..........",
+      "..........kwxk..........",
+      "..........kwxk..........",
+      "..........kwxk..........",
+      "..........kwxk..........",
+      ".......kkkvvvvkkk.......",
+      ".......kxxxxxxxxk.......",
+      ".......kkkkkkkkkk......."
+     ],
+     "pal": {
+      "a": "#f4efe6",
+      "b": "#c9c0b4",
+      "r": "#d04a44",
+      "n": "#3a3550",
+      "w": "#a3764c",
+      "v": "#c49a64",
+      "x": "#6e4c30",
+      "g": "#f0cf5c",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-vanish-cabinet",
+     "n": "사라지는 마술 상자",
+     "k": "놀이",
+     "glow": 0,
+     "d": "보라색 세로 상자에 금빛 별과 왕관 장식을 단 마술 상자예요. 문을 닫았다 열면 안에 있던 포켓몬이 감쪽같이 사라져요.",
+     "fit": "무대 뒤, 나무 옆",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "상자 앞에서 문 안쪽으로 숨었다가 스르르 사라졌다 나타나요",
+       "x": {
+        "at": "front",
+        "m": "hide blink"
+       },
+       "l": [
+        "사라지는 마술 상자에 들어가 문을 닫았다. 열어 보니 텅 비어 있었다!",
+        "마술 상자에서 스르르 사라졌다가 상자 옆에서 \"짠!\" 하고 나타났다."
+       ]
+      },
+      {
+       "w": "에스퍼·고스트 타입",
+       "a": "상자 둘레를 돌며 기술로 문을 빛나게 해요",
+       "x": {
+        "m": "circ skill",
+        "fx": "glow"
+       },
+       "l": [
+        "사라지는 마술 상자 둘레를 돌며 문에 반짝이는 기운을 불어넣었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "상자 옆에서 고개만 내밀어 누가 사라지나 지켜봐요",
+       "x": {
+        "at": "side",
+        "m": "speek"
+       },
+       "l": [
+        "사라지는 마술 상자 옆에 숨어 고개만 빼꼼 내밀고 지켜봤다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "상자 왕관 장식 위에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "마술 상자 왕관 장식 위에 날아와 앉아 아래를 내려다봤다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkkkkkkkkkkkkkkk.",
+      ".kggggggggggggggk.",
+      ".khhhhhgggghhhhhk.",
+      ".khhhgggeeggghhhk.",
+      ".kbhhgeeeeeegsddk.",
+      ".kbhhgggeegggsddk.",
+      ".kbsbhhggggbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbgbbbssddk.",
+      ".kbsbhhgegbbssddk.",
+      ".kbsbhhbgbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbbgbbssddk.",
+      ".kbsbhhbgegbesddk.",
+      ".kbsbhhbbgbbosddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhgbbbbssddk.",
+      ".kbsbhgegbbbssddk.",
+      ".kbsbhhgbbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbsbhhbbbbbssddk.",
+      ".kbhhhbbbbbsssddk.",
+      ".kggggggggggggggk.",
+      ".kookkkkkkkkkkook.",
+      "..kk..........kk..",
+      "..kk..........kk.."
+     ],
+     "pal": {
+      "h": "#8e6ab8",
+      "b": "#6a4a96",
+      "s": "#4e3474",
+      "d": "#352456",
+      "g": "#e3b84c",
+      "o": "#a87e30",
+      "e": "#fbe9a0",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-link-rings",
+     "n": "링 마술 받침",
+     "k": "놀이",
+     "glow": 0,
+     "d": "나무 틀 가운데에 은빛 고리 세 개가 서로 끼워진 채 매달려 있어요. 건드리면 고리끼리 찰랑찰랑 부딪치며 흔들려요.",
+     "fit": "무대 앞, 놀이터",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "고리를 앞발로 톡 쳐서 찰랑찰랑 흔들어요",
+       "x": {
+        "at": "front",
+        "m": "peek",
+        "fx": "swing"
+       },
+       "l": [
+        "링 마술 고리를 톡 쳐서 찰랑찰랑 흔들었다.",
+        "끼워진 고리를 빼 보려고 끙끙댔지만 끝내 못 뺐다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "매달린 고리를 샌드백처럼 연달아 쳐요",
+       "x": {
+        "at": "front",
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "링 마술 고리를 샌드백처럼 퍽퍽 쳐서 크게 흔들었다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "나무 틀 위 가로대에 날아와 앉아 고리를 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "링 마술 받침 가로대에 날아와 앉아 흔들리는 고리를 내려다봤다."
+       ]
+      },
+      {
+       "w": "강철 타입",
+       "a": "고리 옆에 서서 자기 몸과 고리를 번갈아 두드려 소리를 맞춰요",
+       "x": {
+        "at": "side",
+        "m": "skill"
+       },
+       "l": [
+        "은빛 고리와 자기 몸을 번갈아 두드려 땡땡 소리를 맞췄다."
+       ]
+      }
+     ],
+     "px": [
+      "......................",
+      "..kkkkkkkkkkkkkkkkkk..",
+      "..kwwkkkkkwwkkkkkwwk..",
+      "..kwk.....kk.....kwk..",
+      "..kwk.....kk.....kwk..",
+      "..kwk.....kk.....kwk..",
+      "..kwk.....kk.....kwk..",
+      "..kwk...kkemkk...kwk..",
+      "..kwk..keekkmmk..kwk..",
+      "..kwk..kek..kmk..kwk..",
+      "..kwk.kek....kmk.kwk..",
+      "..kwk.kmk....kmk.kwk..",
+      "..kwk.kemk..kek..kwk..",
+      "..kwxkekmmkkeemkkvwk..",
+      "..kweek.kkeeekkmmmwk..",
+      "..kwek....kek..kmmwk..",
+      "..kwmk....kk....kmwk..",
+      "..kwzzk..kzzk..kzzwk..",
+      "..kwxkzkkzkzzkkzzzwk..",
+      "..kwk.kkkk.kkzzkkvwk..",
+      "..kwk........kk..kwk..",
+      "..kwk............kwk..",
+      "..kwk............kwk..",
+      "..kwk............kwk..",
+      "kkwwwkk........kkwwwkk",
+      "kwwwwwk........kwwwwwk",
+      "kkkkkkk........kkkkkkk",
+      "......................"
+     ],
+     "pal": {
+      "w": "#a3764c",
+      "v": "#c49a64",
+      "x": "#6e4c30",
+      "f": "#d8c79a",
+      "e": "#f2f5f8",
+      "m": "#b8c0cc",
+      "z": "#7e8898",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-dove-cage",
+     "n": "비둘기 새장",
+     "k": "장식",
+     "glow": 0,
+     "d": "금빛 둥근 새장에 마술사의 흰 비둘기가 앉아 있어요. 나무 받침대 위에 올려 두었고, 새장 살 사이로 비둘기가 고개를 갸웃해요.",
+     "fit": "무대 옆, 나무 그늘",
+     "acts": [
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "새장 꼭대기 고리에 날아와 앉아 안의 비둘기와 구구 인사해요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "새장 꼭대기에 날아와 앉아 안의 비둘기와 구구 인사를 나눴다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "새장 살 사이로 얼굴을 대고 비둘기를 들여다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "새장 살 사이로 얼굴을 바짝 대고 흰 비둘기를 들여다봤다."
+       ]
+      },
+      {
+       "w": "노말·비행 타입",
+       "a": "새장 받침 옆에 앉아 비둘기와 함께 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "side",
+        "an": "Sleep"
+       },
+       "l": [
+        "비둘기 새장 받침에 기대 비둘기와 함께 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      "........kk........",
+      ".......kkkk.......",
+      "......kkkkkk......",
+      "....kk.g..g.kk....",
+      "...kg..g..g..gk...",
+      "..k.g..g..g..g.k..",
+      "..k.g..g..g..g.k..",
+      "..gggggggggggggg..",
+      ".k..g..g..g..g..k.",
+      ".k..g..g..g..g..k.",
+      ".k..g..g..g..g..k.",
+      ".k..g..g..g..g..k.",
+      ".k..g..g..g..g..k.",
+      ".kooooooooaoooook.",
+      ".k..kaaaaaak.g..k.",
+      ".k..kbbbaaak.g..k.",
+      ".k..kkkbakk..g..k.",
+      ".k..g..kk.g..g..k.",
+      ".k..g..g..g..g..k.",
+      ".kkkgkkgkkgkkgkkk.",
+      ".kkkkkooooookkkkk.",
+      "......kooook......",
+      ".......kwxk.......",
+      ".......kwxk.......",
+      ".......kwxk.......",
+      ".......kwxk.......",
+      ".......kwxk.......",
+      "....kkkvvvvkkk....",
+      "....kkkkkkkkkk....",
+      ".................."
+     ],
+     "pal": {
+      "g": "#e3b84c",
+      "o": "#a87e30",
+      "a": "#f4efe6",
+      "b": "#c9c0b4",
+      "n": "#20202c",
+      "y": "#e89a4c",
+      "w": "#a3764c",
+      "v": "#c49a64",
+      "x": "#6e4c30",
+      "u": "#4e3422",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-float-ball",
+     "n": "떠 있는 은구슬",
+     "k": "장식",
+     "glow": 0,
+     "d": "빨간 천을 덮은 작은 탁자 위에 은빛 구슬이 둥실 떠 있는 마술 소품이에요. 구슬 둘레로 작은 반짝이가 맴돌아요.",
+     "fit": "무대 앞, 꽃밭 옆",
+     "acts": [
+      {
+       "w": "에스퍼 타입",
+       "a": "탁자 옆에서 염력을 모아 구슬을 더 높이 띄워요",
+       "x": {
+        "at": "side",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "염력을 모아 은구슬을 둥실 더 높이 띄웠다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "탁자 아래에 줄이 있나 고개를 숙여 들여다봐요",
+       "x": {
+        "at": "under",
+        "m": "peek"
+       },
+       "l": [
+        "은구슬 탁자 아래에 줄이 있나 고개를 숙여 살폈다. 아무것도 없었다!"
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "구슬 둘레를 빙빙 날며 반짝이를 쫓아요",
+       "x": {
+        "at": "top",
+        "m": "flap circ"
+       },
+       "l": [
+        "떠 있는 은구슬 둘레를 빙빙 날며 반짝이를 쫓았다."
+       ]
+      }
+     ],
+     "px": [
+      "..................",
+      ".......kkkk.......",
+      ".g...kkeemmkk.....",
+      ".....kaaeemmk.....",
+      "....keeeeemmmk..g.",
+      "....keeeeezzzk....",
+      "....kmeeezzzzk....",
+      "....kmmmzzzzzk....",
+      ".....kmmzzzzk.....",
+      "..g..kkmzzzkk..g..",
+      ".......kkkk.......",
+      "..................",
+      "..................",
+      "..................",
+      "..kkkkkkkkkkkkkk..",
+      "..krrrrrrrrrrrrk..",
+      "..krrrrrrrrrrrrk..",
+      "...krrtrrtrrtrk...",
+      "...krrtrrtrrtrk...",
+      "...krrtrrtrrtrk...",
+      "...kkkkuuuukkkk...",
+      ".......kwxk.......",
+      ".......kwxk.......",
+      ".......kwxk.......",
+      ".....kkwwwwkk.....",
+      ".....kkkkkkkk....."
+     ],
+     "pal": {
+      "e": "#f2f5f8",
+      "a": "#ffffff",
+      "m": "#b8c0cc",
+      "z": "#7e8898",
+      "g": "#fbe9a0",
+      "q": "#e0786a",
+      "r": "#c4504a",
+      "t": "#9a3a3a",
+      "u": "#702a30",
+      "w": "#a3764c",
+      "v": "#c49a64",
+      "x": "#6e4c30",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-cup-table",
+     "n": "컵 마술 탁자",
+     "k": "놀이",
+     "glow": 0,
+     "d": "빨간 천 탁자 위에 놋쇠 컵 세 개와 빨간 공 하나가 놓인 야바위 마술 소품이에요. 어느 컵에 공이 있는지 맞혀 봐요.",
+     "fit": "무대 앞, 넓은 풀밭",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "컵 하나를 들춰 공이 있는지 확인해요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "컵 마술 탁자에서 가운데 컵을 들췄다. 공이 있었다!",
+        "컵을 들췄는데 텅 비어 있어서 고개를 갸웃했다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "둘이 탁자 양쪽에 서서 한 명은 컵을 섞고 한 명은 맞혀요",
+       "x": {
+        "at": "front",
+        "two": true
+       },
+       "l2": [
+        "한쪽이 컵을 빙글빙글 섞고, 다른 쪽이 공이 든 컵을 맞혔다."
+       ]
+      },
+      {
+       "w": "에스퍼 타입",
+       "a": "기술로 컵 속을 꿰뚫어 보고 공이 든 컵을 바로 짚어요",
+       "x": {
+        "at": "side",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "눈을 감고 컵 속을 꿰뚫어 보더니 공이 든 컵을 단번에 짚었다."
+       ]
+      }
+     ],
+     "px": [
+      "............................",
+      "............................",
+      ".....kkk....kkk....kkk......",
+      "....kbbsk..kbbsk..kbbsk.....",
+      "....kbbsk..kbbsk..kbbsk.....",
+      "....kbbsk..kbbsk..kbbsk.....",
+      "....kbbsk..kbbsk..kbbsk.....",
+      "....kbbsk..kbbsdkkbbbsk.....",
+      "...kssssskkssssssysssssk....",
+      ".kkqqqqqqqqqqqqqqqqqqqqqkkk.",
+      ".krrrrrrrrrrrrrrrrrrrrrrrrk.",
+      ".krrrrrrrrrrrrrrrrrrrrrrrrk.",
+      "..ktrrrtrrrtrrrtrrrtrrrtrk..",
+      "..ktrrrtrrrtrrrtrrrtrrrtrk..",
+      "..kkuukkkkkkkkkkkkkkkkuukk..",
+      "....kk................kk....",
+      "....kk................kk....",
+      "....kk................kk....",
+      "....kk................kk....",
+      "....kk................kk...."
+     ],
+     "pal": {
+      "h": "#f3dfa0",
+      "b": "#d8b060",
+      "s": "#a8803c",
+      "d": "#6e5228",
+      "q": "#e0786a",
+      "r": "#c4504a",
+      "t": "#9a3a3a",
+      "u": "#702a30",
+      "y": "#d04a44",
+      "e": "#f4a090",
+      "w": "#a3764c",
+      "v": "#c49a64",
+      "x": "#6e4c30",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-curtain-stage",
+     "n": "꼬마 마술 무대",
+     "k": "놀이",
+     "glow": 0,
+     "d": "빨간 벨벳 커튼을 양쪽으로 걷은 작은 나무 무대예요. 금빛 테두리 아래 어두운 무대 안쪽에 반짝이 하나가 떠 있어요.",
+     "fit": "광장 끝, 넓은 풀밭",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "무대 가운데로 올라가 두 팔을 벌리고 꾸벅 인사해요",
+       "x": {
+        "at": [
+         0.5,
+         0.8
+        ],
+        "m": "climb peek"
+       },
+       "l": [
+        "꼬마 마술 무대 가운데에 올라가 \"짜잔!\" 하고 꾸벅 인사했다.",
+        "마술 무대에 올라가 박수를 기다리며 두리번거렸다."
+       ]
+      },
+      {
+       "w": "고스트 타입",
+       "a": "커튼 뒤로 숨어 스르르 사라졌다가 반대쪽 커튼에서 나타나요",
+       "x": {
+        "at": [
+         0.15,
+         0.8
+        ],
+        "m": "hide blink",
+        "back": true
+       },
+       "l": [
+        "커튼 뒤로 스르르 사라졌다가 반대쪽 커튼 틈에서 불쑥 나타났다."
+       ]
+      },
+      {
+       "w": "에스퍼·페어리 타입",
+       "a": "무대 위에서 기술을 써 반짝이를 흩뿌려요",
+       "x": {
+        "at": [
+         0.5,
+         0.8
+        ],
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "마술 무대 위에서 반짝이를 흩뿌리는 마술을 선보였다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "둘이 무대에 올라가 한 명은 마술사, 한 명은 조수가 되어 인사해요",
+       "x": {
+        "at": [
+         0.5,
+         0.8
+        ],
+        "two": true
+       },
+       "l2": [
+        "둘이 마술 무대에 올라가 마술사와 조수가 되어 함께 인사했다."
+       ]
+      }
+     ],
+     "px": [
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kooooooooooooooooooooooooooooook",
+      ".kqqqqqqqqqqqqqqqqqqqqqqqqqqqqk.",
+      ".krrrrrrrrrrrrrrrrrrrrrrrrrrrrk.",
+      ".krrrrrrrrrrrrrrrrrrrrrrrrrrrrk.",
+      ".krrttrrttrrttrrttrrttrrttrrttk.",
+      ".krtqrtqjjjjjjjjjjjjjjjjqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiieiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiegeiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiieiiiiiiiqrtqrtk.",
+      ".krtqggggiiiiiiiiiiiiiiggggqrtk.",
+      ".krtqggggiiiiiiiiiiiiiiggggqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      ".krtqrtqiiiiiiiiiiiiiiiiqrtqrtk.",
+      "kvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvk",
+      "kwwxwwwwwxwwwwwxwwwwwxwwwwwxwwwk",
+      "kxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxk",
+      ".kuuuuuuuuuuuuuuuuuuuuuuuuuuuuk.",
+      ".kkuuukkkkkkkkkkkkkkkkkkkkuuukk.",
+      "...kkk....................kkk..."
+     ],
+     "pal": {
+      "g": "#e3b84c",
+      "o": "#a87e30",
+      "q": "#e0786a",
+      "r": "#c4504a",
+      "t": "#9a3a3a",
+      "i": "#2a2238",
+      "j": "#3e3452",
+      "e": "#fbe9a0",
+      "w": "#a3764c",
+      "v": "#c49a64",
+      "x": "#6e4c30",
+      "u": "#4e3422",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "mag-bulb-marquee",
+     "n": "마술 쇼 전구 간판",
+     "k": "장식",
+     "glow": 1,
+     "d": "보라색 판에 금빛 별 두 개를 그리고 둘레를 동글동글 전구로 두른 간판이에요. 밤이 되면 전구가 반짝반짝 켜져 마술 쇼를 알려요.",
+     "fit": "무대 입구, 길 끝",
+     "acts": [
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "간판 꼭대기 금빛 구슬 위에 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "마술 쇼 간판 꼭대기 금빛 구슬 위에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "간판 옆에서 전기를 흘려 전구를 차례로 반짝반짝 켜요",
+       "x": {
+        "at": "side",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "전기를 흘려 간판 전구를 차례로 반짝반짝 켰다.",
+        "전기를 너무 세게 흘려 전구가 한꺼번에 번쩍 빛났다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "간판 앞에 서서 반짝이는 전구를 올려다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "마술 쇼 전구 간판 앞에서 반짝이는 전구를 넋 놓고 올려다봤다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "전구 둘레를 빙빙 떠다니며 불빛을 구경해요",
+       "x": {
+        "m": "flap circ"
+       },
+       "l": [
+        "마술 쇼 간판 전구 둘레를 빙빙 떠다니며 불빛을 구경했다."
+       ]
+      }
+     ],
+     "px": [
+      "............................",
+      "............kkkk............",
+      "...........kegggk...........",
+      "...........kggggk...........",
+      "...........kggggk...........",
+      "............kook............",
+      ".kkkkkkkkkkkhhhhkkkkkkkkkkk.",
+      ".kennennennennennennennennk.",
+      ".knnnnnnnnnnnnnnnnnnnnnnnnk.",
+      ".kensssssssssggsssssssssnek.",
+      ".knnpppyppppgeggppppypppnnk.",
+      ".knnppygyppggggggppygyppnnk.",
+      ".kenpppypppggggggpppypppnek.",
+      ".knnppppppppggggppppppppnnk.",
+      ".knndddddddddggdddddddddnnk.",
+      ".kennnnnnnnnnnnnnnnnnnnnnek.",
+      ".kennennennennennennennennk.",
+      ".kkkdddkkkkkkkkkkkkkkdddkkk.",
+      "....kwk..............kwk....",
+      "....kwk..............kwk....",
+      "....kwk..............kwk....",
+      "....kwk..............kwk....",
+      "....kwk..............kwk....",
+      "....kwk..............kwk....",
+      "....kwk..............kwk....",
+      "....kkk..............kkk...."
+     ],
+     "pal": {
+      "h": "#8e6ab8",
+      "n": "#6a4a96",
+      "d": "#352456",
+      "p": "#2a2238",
+      "s": "#3e3452",
+      "e": "#fff2b0",
+      "g": "#f0cf5c",
+      "y": "#c9963c",
+      "o": "#a87e30",
+      "a": "#f4efe6",
+      "w": "#a3764c",
+      "v": "#c49a64",
+      "x": "#6e4c30",
+      "k": "#20202c"
+     }
+    }
+   ]
+  },
+  {
    "at": 1797029298170,
    "theme": "숲속 꼬마 새해맞이 마당",
    "note": "연말을 앞두고 새해맞이 마당을 꾸몄어요. 제야의 종·윷놀이·제기·세배 병풍처럼 설날에 포켓몬들이 직접 치고 던지고 절하는 동작을 넣었고, 시루떡 화덕은 밤에 둘레를 밝혀요.",
