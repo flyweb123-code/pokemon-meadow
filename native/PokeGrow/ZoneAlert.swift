@@ -16,7 +16,9 @@ final class ZoneAlert {
     struct Ev: Codable { let id: String; let la: Double; let lo: Double; let r: Double; let a: Double; let b: Double; let t: String; let m: String }
     struct Rg: Codable { let k: String; let n: String; let la: Double; let lo: Double; let r: Double; let r2: Double; let rot: Double; let aw: Int }
     struct Ct: Codable { let n: String; let la: Double; let lo: Double; let r: Double }
-    struct Plan: Codable { var on: Bool; var ev: [Ev]; var rg: [Rg]; var ct: [Ct]; var p: [String]; var pt: Double }
+    // v29.27 경완 '경기에 안 왔는데 새로운 지역 경기에 왔다고 뜨는 오류': 서울은 타원으로는 경기와 갈리지 않아(송파·강남 등 서울 76%가 경기로 잡힘) 게임처럼 서울 실제 경계(sp)로 가른다.
+    //   rgs = 고친 앱용 지역 목록(rg 는 예전 앱용으로 서울·경기 낯섦을 꺼 둔 목록), sp = 서울 경계 [[la, lo]…]. 예전 계획(둘 다 없음)도 그대로 읽힌다
+    struct Plan: Codable { var on: Bool; var ev: [Ev]; var rg: [Rg]; var ct: [Ct]; var p: [String]; var pt: Double; var rgs: [Rg]?; var sp: [[Double]]? }
 
     private let planKey = "zonePlan"
     private let firedKey = "zoneFired"   // 'ev:id' (한 번) · 'day:YYYY-MM-DD:c:이름' (하루 한 번)
@@ -45,7 +47,12 @@ final class ZoneAlert {
             guard let n = c["n"] as? String else { return nil }
             return Ct(n: n, la: num(c["la"]), lo: num(c["lo"]), r: num(c["r"]))
         }
-        plan = Plan(on: true, ev: ev, rg: rg, ct: ct, p: d["p"] as? [String] ?? [], pt: num(d["pt"]))
+        let rgs: [Rg]? = (d["rgs"] as? [[String: Any]]).map { a in a.compactMap { g in
+            guard let k = g["k"] as? String, let n = g["n"] as? String else { return nil }
+            return Rg(k: k, n: n, la: num(g["la"]), lo: num(g["lo"]), r: num(g["r"]), r2: num(g["r2"]), rot: num(g["rot"]), aw: (g["aw"] as? NSNumber)?.intValue ?? 0)
+        } }
+        let sp: [[Double]]? = (d["sp"] as? [[Any]]).map { a in a.compactMap { q in q.count >= 2 ? [num(q[0]), num(q[1])] : nil } }
+        plan = Plan(on: true, ev: ev, rg: rg, ct: ct, p: d["p"] as? [String] ?? [], pt: num(d["pt"]), rgs: rgs, sp: sp)
         // 이벤트 자리는 iOS 지역 감시도 걸어 둔다 (걷지 않고 차·지하철로 가도 들어가는 순간 깨어남, '항상' 위치 권한일 때만)
         let now = Date().timeIntervalSince1970 * 1000
         WalkTracker.shared.watchZones(ev.filter { $0.b >= now }.map { ($0.id, CLLocationCoordinate2D(latitude: $0.la, longitude: $0.lo), $0.r) })
@@ -60,15 +67,21 @@ final class ZoneAlert {
         let u = (x * cos(t) + y * sin(t)) / g.r, v = (-x * sin(t) + y * cos(t)) / (g.r2 > 0 ? g.r2 : g.r)
         return u * u + v * v
     }
+    // 게임 auInSeoul 과 같은 식 (점이 경계 다각형 안인지)
+    private static func inPoly(_ la: Double, _ lo: Double, _ P: [[Double]]) -> Bool {
+        var o = false, j = P.count - 1
+        for i in 0..<P.count { let yi = P[i][0], xi = P[i][1], yj = P[j][0], xj = P[j][1]; if (yi > la) != (yj > la) && lo < (xj - xi) * (la - yi) / (yj - yi) + xi { o.toggle() }; j = i }
+        return o
+    }
     private static func day(_ d: Date = Date()) -> String {
         let c = Calendar.current.dateComponents([.year, .month, .day], from: d)
         return "\(c.year ?? 0)-\(c.month ?? 0)-\(c.day ?? 0)"
     }
 
-    func check(_ c: CLLocationCoordinate2D) {
-        DispatchQueue.main.async { self.checkMain(c) }
+    func check(_ c: CLLocationCoordinate2D, acc: Double = 0) {
+        DispatchQueue.main.async { self.checkMain(c, acc: acc) }
     }
-    private func checkMain(_ c: CLLocationCoordinate2D) {
+    private func checkMain(_ c: CLLocationCoordinate2D, acc: Double) {
         guard UIApplication.shared.applicationState != .active, let plan, plan.on else { return }
         let h = Calendar.current.component(.hour, from: Date())
         guard h >= 8 && h < 22 else { return }   // 밤 10시~아침 8시엔 안 보냄 (앱 켜면 알림창으로만)
@@ -81,8 +94,15 @@ final class ZoneAlert {
             return
         }
         // 2) 지역: 가장 가까운 지역(게임 auRegAt 처럼 반지름 1.5배 안)이 지금 낯선 곳이면 — 시·군 원 안이면 시·군 이름, 아니면 지역 이름
+        guard acc <= 1500 else { return }   // v29.27: 지하철·실내처럼 정확도가 나쁜(1.5km 넘게) 위치는 지역 판정에 안 씀 (게임 fetchWx 와 같게)
         var best: Rg?, bd = 2.25
-        for g in plan.rg { let d = ZoneAlert.ell(c.latitude, c.longitude, g); if d <= bd { bd = d; best = g } }
+        let list = plan.rgs ?? plan.rg, sp = plan.sp ?? []
+        if sp.count > 2, let sg = list.first(where: { $0.k == "seoul" }) {
+            if ZoneAlert.inPoly(c.latitude, c.longitude, sp) { best = sg }   // 서울 경계 안 = 서울
+            else { for g in list where g.k != "seoul" { let d = ZoneAlert.ell(c.latitude, c.longitude, g); if d <= bd { bd = d; best = g } } }   // 밖이면 서울 타원은 안 씀 (게임 auRegAt)
+        } else {
+            for g in list { let d = ZoneAlert.ell(c.latitude, c.longitude, g); if d <= bd { bd = d; best = g } }
+        }
         guard let g = best, g.aw == 1 else { return }
         var city: Ct?, cd = 1.0
         for t in plan.ct { let d = ZoneAlert.dist(c.latitude, c.longitude, t.la, t.lo) / max(t.r, 1); if d <= cd { cd = d; city = t } }
