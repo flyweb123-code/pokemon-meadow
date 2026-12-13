@@ -1,6 +1,1001 @@
 {
  "days": [
   {
+   "at": 1797202096324,
+   "theme": "숲속 꼬마 포켓몬 미용실",
+   "note": "오늘은 포켓몬들이 털 손질 받는 미용실을 꾸며 봤어요. 의자·말리개·욕조처럼 실제로 앉고 담그는 소품을 많이 넣었고, 불꽃·얼음·물 타입이 서로 다르게 반응하도록 나눴어요.",
+   "items": [
+    {
+     "id": "grm-barber-pole",
+     "n": "빙글빙글 미용실 기둥",
+     "k": "장식",
+     "glow": 1,
+     "d": "빨강·하양·파랑 줄무늬가 유리관 안에서 빙글빙글 올라가는 미용실 표지 기둥이에요. 꼭대기에 금빛 구슬, 위아래는 은빛 뚜껑이고 밤에는 유리관 안 불이 켜져요.",
+     "fit": "미용실 입구, 길가",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "기둥 앞에 서서 줄무늬가 올라가는 걸 고개를 들었다 내렸다 하며 따라 봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "미용실 기둥 앞에서 올라가는 줄무늬를 고개로 따라 봤다.",
+        "빙글빙글 줄무늬를 한참 보다가 어지러운지 비틀거렸다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "꼭대기 금빛 구슬에 날아와 앉아 아래를 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "미용실 기둥 꼭대기 금빛 구슬에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "유리관 둘레를 줄무늬 도는 방향을 따라 빙빙 돌아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "미용실 기둥 둘레를 줄무늬 따라 빙빙 돌았다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "기둥 아래 은빛 뚜껑에 볼을 대고 전기를 흘려 불을 더 밝게 켜요",
+       "x": {
+        "at": "under",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "미용실 기둥에 전기를 흘려 유리관 불을 반짝 밝혔다."
+       ]
+      }
+     ],
+     "px": [
+      ".....khgk.....",
+      "....khhgGk....",
+      "...kkgggGkk...",
+      "..ksccsssssk..",
+      ".kccssssssSSk.",
+      ".kccssssssSSk.",
+      "..klhwrrwBBk..",
+      "..khhbwrrWBk..",
+      "..kphbbwrRWk..",
+      "..kphwbbwRRk..",
+      "..khrrwbbWRk..",
+      "..klhrrwbBWk..",
+      "..klhwrrwBBk..",
+      "..khhbwrrWBk..",
+      "..kphbbwrRWk..",
+      "..kprwbbwRRk..",
+      "..khhrwbbWRk..",
+      "..klhrrwbBWk..",
+      "..klhwrrwBBk..",
+      "..khhbwrrWBk..",
+      "..kpwbbwrRWk..",
+      "..kphwbbwRRk..",
+      ".kccssssssSSk.",
+      ".kccssssssSSk.",
+      "..kSSSSSSSSk..",
+      "...kkcssSkk...",
+      "....kcssSk....",
+      "...kksssSkk...",
+      "..kSsssSSSSk..",
+      "...kkkkkkkk..."
+     ],
+     "pal": {
+      "g": "#f0cf5c",
+      "G": "#b8902c",
+      "h": "#fbf7ee",
+      "c": "#e4e8ec",
+      "s": "#a8b0b8",
+      "S": "#6c7480",
+      "r": "#c8443c",
+      "R": "#8e2c2c",
+      "p": "#e2766c",
+      "w": "#efe7da",
+      "W": "#bfb5a8",
+      "b": "#4a6ab0",
+      "B": "#2f4680",
+      "l": "#7896d0",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-salon-chair",
+     "n": "빙글 미용 의자",
+     "k": "놀이",
+     "glow": 0,
+     "d": "빨간 가죽 등받이에 단추가 콕콕 박힌 미용실 의자예요. 은빛 기둥 옆 발판을 밟으면 의자가 쑥 올라가고, 앉은 채로 빙글 돌 수 있어요.",
+     "fit": "미용실 안, 거울 앞",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "의자에 올라가 앉아 거울을 보듯 꼿꼿이 앉아 있다가 빙그르 한 바퀴 돌아요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "fx": "spin"
+       },
+       "l": [
+        "미용 의자에 올라가 앉아 빙그르 한 바퀴 돌았다.",
+        "미용 의자에 앉아 손님처럼 점잖게 차례를 기다렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "의자 위에서 몸을 동그랗게 말고 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "an": "Sleep"
+       },
+       "l": [
+        "미용 의자 위에 동그랗게 몸을 말고 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "의자 옆 발판을 꾹꾹 밟아 의자를 올렸다 내렸다 해요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "미용 의자 발판을 꾹꾹 밟아 의자를 올렸다 내렸다 했다."
+       ]
+      }
+     ],
+     "px": [
+      ".......kkkkkkkkkk.......",
+      "......khhhaaaaaaak......",
+      ".....khhaaaaaaaaddk.....",
+      ".....khhaaaaaaaaddk.....",
+      ".....khhaDaaaaDaddk.....",
+      ".....khhaaaaaaaaddk.....",
+      ".....khhaaaaaaaaddk.....",
+      "...kkkhhaDaaaaDaddkkk...",
+      "..kccchhaaaaaaaaddssSk..",
+      "..kcccddddddddddddssSk..",
+      "...kshhhhhhhhhhhhhhSk...",
+      "...ksaaaaaaaaaaadddSk...",
+      "...ksaaaaaaaaaaadddSk...",
+      "....kkDDDDDDDDDDDDkk....",
+      "......kkkkSSSSkkkk......",
+      "......kkkkcssSkkkk......",
+      ".....kcccsssssssSSk.....",
+      ".....kSkkkcssSkkkSk.....",
+      "......k.kkcssSkSssSk....",
+      "....kkkkccccssssSSSk....",
+      "...kccccccccssssssssk...",
+      "..kssssssssssssssssssk..",
+      "...kSSSSSSSSSSSSSSSSk...",
+      "....kkkkSSSSSSSSkkkk....",
+      "........kkkkkkkk........",
+      "........................"
+     ],
+     "pal": {
+      "a": "#c0504a",
+      "h": "#e07a6a",
+      "d": "#8a3434",
+      "D": "#5e2228",
+      "c": "#e4e8ec",
+      "s": "#a8b0b8",
+      "S": "#6c7480",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-hood-dryer",
+     "n": "고깔 머리 말리개",
+     "k": "놀이",
+     "glow": 0,
+     "d": "분홍 고깔 모양 뚜껑을 머리에 씌우면 따뜻한 바람이 솔솔 나오는 미용실 말리개예요. 기둥에 달린 동그란 다이얼로 바람 세기를 맞추고, 바퀴 달린 다리로 굴러다녀요.",
+     "fit": "미용 의자 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬 / 보통 크기 포켓몬",
+       "a": "고깔 밑에 쏙 들어가 머리를 넣고 따뜻한 바람에 눈을 스르르 감아요",
+       "x": {
+        "at": "under",
+        "m": "hide",
+        "an": "Sleep"
+       },
+       "l": [
+        "고깔 머리 말리개 밑에 머리를 쏙 넣고 따뜻한 바람에 스르르 잠들었다.",
+        "고깔 말리개 밑에서 털이 보송보송해질 때까지 꼼짝 않고 있었다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "말리개 옆에서 뜨거운 숨을 후 불어 바람을 더 따뜻하게 데워요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "고깔 말리개에 뜨거운 숨을 후 불어 바람을 데웠다."
+       ]
+      },
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "다가왔다가 뜨거운 바람에 몸을 움찔하고 슬금슬금 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "고깔 말리개 바람에 움찔하더니 슬금슬금 물러났다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "바퀴 달린 다리를 툭 밀어 말리개를 데굴데굴 굴려요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "고깔 말리개 다리를 툭 밀어 데굴데굴 굴렸다."
+       ]
+      }
+     ],
+     "px": [
+      "......kkkkkkkkkk.........",
+      ".....kaaaaaaaaaak........",
+      "...kkhhhaaaaaaaadkk......",
+      "..khhhadaadaadaadddk.....",
+      "..khhhadaadaadaadddk.....",
+      ".khhhhaaaaaaaaaaddddk....",
+      ".khhhhaaaaaaaaaaddddk....",
+      ".khhhhaaaaaaaaaaddddk....",
+      ".kaaadddddddddddddddk....",
+      ".kddddddddddddddddddk....",
+      "..kvvvvvvvvvvvvvvvvk.....",
+      "...kVVVVVVVVVVVVVVk......",
+      "....kkVVVVVVVVsssssk.....",
+      "......kkkkkkkkkkkcSk.....",
+      "................kcSk.....",
+      "...............kkcSkk....",
+      "..............kWWWWWWk...",
+      "..............kwwwwwwk...",
+      "..............kwwoOwwk...",
+      "..............kWWWWWWk...",
+      "...............kkcSkk....",
+      "................kcSk.....",
+      "................kcSk.....",
+      "...............kkcSkk....",
+      "............kkkSSSSSSkkk.",
+      "...........kccccssssssssk",
+      "...........ksSkkksSkksSk.",
+      "...........kSSk.kSSkkSSk.",
+      "............kk...kk..kk..",
+      "........................."
+     ],
+     "pal": {
+      "a": "#e08aa8",
+      "h": "#f6b8cc",
+      "d": "#b8607e",
+      "D": "#7e3c58",
+      "v": "#4a2e3e",
+      "V": "#2e1c28",
+      "c": "#e4e8ec",
+      "s": "#a8b0b8",
+      "S": "#6c7480",
+      "w": "#f2ece2",
+      "W": "#bfb5a8",
+      "o": "#e0a040",
+      "O": "#c8443c",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-shampoo-sink",
+     "n": "거품 샴푸 세면대",
+     "k": "놀이",
+     "glow": 0,
+     "d": "하얀 사기 세면대 위로 샴푸 거품이 몽글몽글 넘쳐요. 뒤쪽 은빛 수도꼭지에서 따뜻한 물이 나오고, 아래는 손잡이가 금빛인 나무 수납장이에요.",
+     "fit": "미용실 안쪽 벽",
+     "acts": [
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "세면대 거품 속에 몸을 담그고 거품 위로 머리만 빼꼼 내밀어요",
+       "x": {
+        "at": "top",
+        "m": "peek"
+       },
+       "l": [
+        "샴푸 세면대 거품 속에 몸을 담그고 머리만 빼꼼 내밀었다.",
+        "세면대 거품 위로 머리를 내밀고 보글보글 거품을 불었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "세면대 앞에 서서 고개를 숙여 거품으로 머리를 감고 부르르 털어요",
+       "x": {
+        "at": "front",
+        "m": "speek",
+        "fx": "swing"
+       },
+       "l": [
+        "샴푸 세면대에 고개를 숙여 거품으로 머리를 감고 부르르 털었다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "수도꼭지 위에 날아와 앉아 떨어지는 물방울을 콕콕 받아 마셔요",
+       "x": {
+        "at": [
+         0.8,
+         0.1
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "세면대 수도꼭지에 날아와 앉아 물방울을 콕콕 받아 마셨다."
+       ]
+      }
+     ],
+     "px": [
+      "............kk.....kkk....",
+      "....kk...kkkfFk...kcssk...",
+      "...kfFkkkfFFFFkk..kcksk...",
+      "...kFFfFffFFbfFbkkkSksk...",
+      "...kbbfFFFFFffFbbFkkksSk..",
+      "....kFFFFFFFFFFbfFbkksSk..",
+      "..kkhbbbbbbbQbbbFFbwwkk...",
+      ".kwwwqbbQQQQQQQQqbqqwwwk..",
+      ".kwwwwqqqQQQQqqqqqqwwwwk..",
+      ".kWWWWWWWWWWWWWWWWWWWWWk..",
+      "..kkWWWWWWWWWWWWWWWWWkk...",
+      "....kkkWWWWWWWWWWWkkk.....",
+      "....kuuuuuuuuuuuuuuuuk....",
+      "....kOOoooooooooooouuk....",
+      "....kOOouuuuuuuuuuouuk....",
+      "....kOOouoOOOOOOOuouuk....",
+      "....kOOouoOOOOOgOuouuk....",
+      "....kOOouoOOOOOGOuouuk....",
+      "....kOOouoOOOOOOOuouuk....",
+      "....kOOouuuuuuuuuuouuk....",
+      "....kOOoooooooooooouuk....",
+      "...kooooouuuuuuuuuuuuuk...",
+      "...kuuuuuuuuuuuuuuuuuuk...",
+      "....kkkkkkkkkkkkkkkkkk...."
+     ],
+     "pal": {
+      "h": "#fbf7ee",
+      "w": "#efe7da",
+      "W": "#bfb5a8",
+      "q": "#7cb4d8",
+      "Q": "#a8d4ee",
+      "f": "#ffffff",
+      "F": "#e6eef6",
+      "b": "#b6c8dc",
+      "c": "#e4e8ec",
+      "s": "#a8b0b8",
+      "S": "#6c7480",
+      "o": "#a3764c",
+      "O": "#c49a64",
+      "u": "#6e4c30",
+      "g": "#f0cf5c",
+      "G": "#b8902c",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-vanity-mirror",
+     "n": "전구 화장대 거울",
+     "k": "놀이",
+     "glow": 1,
+     "d": "둥근 나무 틀 둘레에 작은 전구가 조롱조롱 달린 화장대 거울이에요. 거울엔 비스듬한 빛줄기가 비치고, 서랍 손잡이는 금빛, 위에는 향수병과 빗이 놓여 있어요.",
+     "fit": "미용 의자 앞",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "거울 앞에 서서 자기 모습을 보며 이리저리 고개를 돌려 봐요",
+       "x": {
+        "at": "front",
+        "m": "speek"
+       },
+       "l": [
+        "전구 화장대 거울에 비친 자기 모습을 보며 고개를 이리저리 돌렸다.",
+        "화장대 거울 앞에서 한껏 멋진 표정을 지어 봤다."
+       ]
+      },
+      {
+       "w": "페어리·에스퍼 타입",
+       "a": "거울 앞에서 기술을 써 반짝이는 빛을 거울에 비춰 전구처럼 빛나게 해요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "화장대 거울에 반짝이는 기술을 비춰 거울을 환하게 밝혔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "화장대 위로 올라가 향수병 옆에 앉아 거울 속 자기와 눈싸움을 해요",
+       "x": {
+        "at": [
+         0.5,
+         0.62
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "화장대 위로 올라가 거울 속 자기와 눈싸움을 했다."
+       ]
+      }
+     ],
+     "px": [
+      "........kkoOOOOOkk........",
+      "......kkoooOOyOOOOkk......",
+      ".....koooymmmmmmOyOOk.....",
+      "....kooommmmmmmmMMOOOk....",
+      "....koymmmmmmmmmMMMOyk....",
+      "...kooommmmmmmmmMMMOOOk...",
+      "...koommmmmmmmmmMMMMOOk...",
+      "...koommmmmmmmmmMMMMOOk...",
+      "..kooymmmmmmnnmmMMMMOyOk..",
+      "...koommmmmnnmmmMMMMOOk...",
+      "...koommmmnnmmmMMMMMOOk...",
+      "...koommmnnmmnmMMMMMOOk...",
+      "...kyommnnmmnmmMMMMMOOyk..",
+      "...koommmmmnmmmMMMMMOOk...",
+      "...koommmmnmmmmMMMMMOOk...",
+      "...koommmnmmmmmMMMMsOOk...",
+      "...koPpmmmmmmmmMMMrrryk...",
+      ".kkkoppooOOOOOOOOOrrrOkkk.",
+      "kooooooooooooooooooooooook",
+      "kOOOOOOOOOOOOOOOOOOOOOOOOk",
+      ".kOOOOOOOOOOOOOOOOOOOOOOk.",
+      ".kuuOOOOOOOOuuOOOOOOOOuuk.",
+      ".kuuOOOgGOOOuuOOOgGOOOuuk.",
+      ".kuuOOOOOOOOuuOOOOOOOOuuk.",
+      ".kuuuuuuuuuuuuuuuuuuuuuuk.",
+      "..kOukkkkkkkkkkkkkkkkOuk..",
+      "..kuuk..............kuuk..",
+      "..kuuk..............kuuk..",
+      "...kk................kk...",
+      ".........................."
+     ],
+     "pal": {
+      "o": "#c49a64",
+      "O": "#a3764c",
+      "u": "#6e4c30",
+      "m": "#bfe0ee",
+      "M": "#8cbcd4",
+      "n": "#eaf6fb",
+      "y": "#ffe680",
+      "g": "#f0cf5c",
+      "G": "#b8902c",
+      "p": "#e08aa8",
+      "P": "#f6b8cc",
+      "r": "#c0504a",
+      "s": "#a8b0b8",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-brush-bucket",
+     "n": "빗과 브러시 양동이",
+     "k": "장식",
+     "glow": 0,
+     "d": "파란 법랑 양동이에 커다란 노란 빗과 분홍 털 브러시가 꽂혀 있어요. 양동이 가운데엔 하트 딱지가 붙어 있고 테두리는 은빛이에요.",
+     "fit": "미용 의자 옆, 거울 앞",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "양동이 옆에 등을 대고 비비며 브러시에 털을 빗어요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "빗과 브러시 양동이에 등을 비비며 털을 빗었다.",
+        "브러시 양동이에 몸을 비벼 털을 반들반들하게 빗었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "양동이 뒤에 쏙 숨어 빗 사이로 빼꼼 얼굴을 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "빗과 브러시 양동이 뒤에 숨어 빗 사이로 빼꼼 내다봤다."
+       ]
+      },
+      {
+       "w": "노말·페어리 타입",
+       "a": "양동이에서 커다란 빗을 쑥 뽑아 들고 곁에 있는 포켓몬 털을 빗어 줘요",
+       "x": {
+        "m": "skill",
+        "two": true
+       },
+       "l": [
+        "빗과 브러시 양동이에서 빗을 뽑아 들고 털을 빗는 시늉을 했다."
+       ],
+       "l2": [
+        "빗을 뽑아 들고 {b:을/를} 정성껏 빗어 주었다."
+       ]
+      }
+     ],
+     "px": [
+      "....kkk.....kkkk....",
+      "...kTtYkkk.kpaadk...",
+      "...kTtYttYkppaaddk..",
+      "...kTtYkkkkppPaddk..",
+      "...kTtYttYaaaaaPddk.",
+      "...kTtYkkkkaPaaddk..",
+      "...kTtYttYkdddPdPk..",
+      "...kTtYkkk.kddddk...",
+      "...kTtYttYkkkook....",
+      "..kkccccsssssssskk..",
+      ".kccSSSSSSSSSSSSssk.",
+      "..kkcccSSSSSSssskk..",
+      "..kllbbbbbbbbbbBBk..",
+      "..kllbbbbbbbbbbBBk..",
+      "..kcccssssssssSSSk..",
+      "..kllbbbbbbbbbbBBk..",
+      "...kllbbwwwwbbBBk...",
+      "...kllbbwrrrbbBBk...",
+      "...kllbbwwrwbbBBk...",
+      "...kllbbbbbbbbBBk...",
+      "....kssssssssssk....",
+      "....kllbbbbbbBBk....",
+      "....kllbbbbbbBBk....",
+      "....kSSSSSSSSSSk....",
+      ".....kkkkkkkkkk.....",
+      "...................."
+     ],
+     "pal": {
+      "t": "#f0cf5c",
+      "T": "#fbe9a4",
+      "Y": "#b8902c",
+      "a": "#e08aa8",
+      "p": "#f6b8cc",
+      "d": "#b8607e",
+      "P": "#fbd6e2",
+      "o": "#a3764c",
+      "O": "#6e4c30",
+      "c": "#e4e8ec",
+      "s": "#a8b0b8",
+      "S": "#6c7480",
+      "b": "#4a7ac0",
+      "l": "#78a2d8",
+      "B": "#2f4f8a",
+      "w": "#f2ece2",
+      "r": "#c8443c",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-bubble-bath",
+     "n": "발 달린 거품 욕조",
+     "k": "놀이",
+     "glow": 0,
+     "d": "금빛 사자 발 네 개로 선 하얀 욕조에 거품이 수북이 올라와 있어요. 왼쪽엔 은빛 수도꼭지, 거품 위에는 노란 고무 오리 장난감이 둥둥 떠 있어요.",
+     "fit": "미용실 안쪽, 세면대 옆",
+     "acts": [
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "욕조 거품 속에 몸을 담그고 고무 오리를 코끝으로 톡톡 밀어요",
+       "x": {
+        "at": "top",
+        "m": "peek wobble"
+       },
+       "l": [
+        "거품 욕조에 몸을 담그고 고무 오리를 코끝으로 톡톡 밀었다.",
+        "거품 욕조에서 보글보글 거품을 불며 느긋하게 몸을 담갔다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "욕조 옆에 다가왔다가 물이 튈까 봐 깜짝 놀라 뒷걸음질해요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "거품 욕조에 다가갔다가 물이 튈까 봐 깜짝 놀라 물러났다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "욕조 가장자리에 턱을 괴고 거품을 후 불어 날려요",
+       "x": {
+        "at": "front",
+        "m": "peek",
+        "fx": "swing"
+       },
+       "l": [
+        "거품 욕조 가장자리에 턱을 괴고 거품을 후 불어 날렸다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "욕조 위를 떠다니며 둥실 날아오른 거품 방울을 쫓아요",
+       "x": {
+        "m": "flap circ"
+       },
+       "l": [
+        "거품 욕조 위를 맴돌며 날아오른 거품 방울을 쫓았다."
+       ]
+      }
+     ],
+     "px": [
+      "........kk......kkk...........",
+      ".......kfFkkk..kfFbk..........",
+      "..kkkk.kFFFFbkkkFFbkkkkk......",
+      ".kcssskkbbFFbbfFbbbFFYuyk.....",
+      ".kcskfFFFFFFbffFFbfFyyyyok....",
+      ".kcskFFFFFFFfFFFFFFFyyYYFbk...",
+      ".kcskFFFbbbffFbFFFFFFbFFFbbk..",
+      ".kcshbbbbbbFFFbbbwbbbbwbbbkkk.",
+      "khhhhhhhhhhbbbbhhhhbbhhhbWWWWk",
+      "kwwwwwwwwwwwwwwwwwwwwwwwWWWWWk",
+      ".kwwwwwwwwwwwwwwwwwwwwwwwwwwk.",
+      ".khhhhwwwwwwwwwwwwwwwwwwwWWWk.",
+      ".khhhQQQQQqqqqqqqqqqqqqqqWWWk.",
+      "..kwwwwwwwwwwwwwwwwwwwwwwWWk..",
+      "...kWWWWWWWWWWWWWWWWWWWWWWk...",
+      "....kWWWWWWWWWWWWWWWWWWWWk....",
+      ".....kkkWWWWWWWWWWWWWWkkkk....",
+      "....khggkkkkkkkkkkkkkkkhggk...",
+      "....kggGk.............kggGk...",
+      "....kGGGk.............kGGGk...",
+      ".....kkk...............kkk....",
+      ".............................."
+     ],
+     "pal": {
+      "h": "#fbf7ee",
+      "w": "#efe7da",
+      "W": "#bfb5a8",
+      "f": "#ffffff",
+      "F": "#e6eef6",
+      "b": "#b6c8dc",
+      "c": "#e4e8ec",
+      "s": "#a8b0b8",
+      "S": "#6c7480",
+      "y": "#f4d050",
+      "Y": "#c8a030",
+      "o": "#e08a30",
+      "u": "#20202c",
+      "q": "#8cbcd4",
+      "Q": "#bfe0ee",
+      "g": "#f0cf5c",
+      "G": "#b8902c",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-ribbon-rack",
+     "n": "리본 걸이대",
+     "k": "장식",
+     "glow": 0,
+     "d": "금빛 꼭지가 달린 나무 걸이대에 빨강·노랑·파랑·분홍 리본 띠가 길게 늘어져 있어요. 가운데 막대 위엔 커다란 빨간 나비 리본이 묶여 있어요.",
+     "fit": "미용실 벽 쪽, 입구",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "늘어진 리본 사이를 지나가며 리본이 몸에 스치게 해요",
+       "x": {
+        "m": "through",
+        "fx": "swing"
+       },
+       "l": [
+        "리본 걸이대 사이를 지나가며 리본을 살랑살랑 흔들었다.",
+        "늘어진 리본 사이로 쏙 지나가 리본 커튼을 흔들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "리본 뒤에 숨었다가 리본 사이로 빼꼼 얼굴을 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "리본 걸이대 뒤에 숨었다가 리본 사이로 빼꼼 얼굴을 내밀었다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "걸이대 꼭대기 금빛 꼭지에 날아와 앉아 리본을 부리로 당겨요",
+       "x": {
+        "at": [
+         0.1,
+         0.1
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "리본 걸이대 금빛 꼭지에 날아와 앉아 리본을 부리로 잡아당겼다."
+       ]
+      },
+      {
+       "w": "벌레 타입",
+       "a": "실을 뽑아 느슨한 리본을 막대에 꼭 묶어 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "리본 걸이대에 실을 뽑아 느슨한 리본을 꼭 묶어 주었다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkk.....kk..kk.....kkk.",
+      "kgggk...khakkaak...kgggk",
+      "kghgkkkkkaaAAaakkkkkghgk",
+      "kgggOOOOOOOAAOOOOOOOgggk",
+      ".kooooooooAooAooooooook.",
+      "..kOokaakyAkbAkppkkouk..",
+      "..kOokaakyAkbAkppkkouk..",
+      "..kOokaAkyYkbBkpPkkouk..",
+      "..kOokaakyykbbkppkkouk..",
+      "..kOokaakyykbbkppkkouk..",
+      "..kOokaAkyYkbBkpPkkouk..",
+      "..kOokaakyykbbkppkkouk..",
+      "..kOokaakyykbbkppkkouk..",
+      "..kOokaAkyYkkBkpPkkouk..",
+      "..kOokkAkyyk.kkppkkouk..",
+      "..kOok.kkyyk..kppkkouk..",
+      "..kOok..kyYk...kPkkouk..",
+      "..kOok...kYk....k.kouk..",
+      "..kOok....k.......kouk..",
+      "..kOok............kouk..",
+      "..kOok............kouk..",
+      "..kOok............kouk..",
+      "..kOok............kouk..",
+      ".kkOokk..........kkoukk.",
+      "kooouuuk........kooouuuk",
+      "kuuuuuuk........kuuuuuuk",
+      ".kkkkkk..........kkkkkk.",
+      "........................"
+     ],
+     "pal": {
+      "o": "#a3764c",
+      "O": "#c49a64",
+      "u": "#6e4c30",
+      "g": "#f0cf5c",
+      "h": "#fbe9a4",
+      "a": "#c8443c",
+      "A": "#8e2c2c",
+      "y": "#f0cf5c",
+      "Y": "#b8902c",
+      "b": "#4a7ac0",
+      "B": "#2f4f8a",
+      "p": "#e08aa8",
+      "P": "#b8607e",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-towel-steamer",
+     "n": "따끈 수건 찜기",
+     "k": "놀이",
+     "glow": 0,
+     "d": "민트색 금속 상자 유리문 안에 하얀색·분홍색 수건이 돌돌 말려 차곡차곡 쌓여 있어요. 지붕 위로 김이 몽글몽글 올라오고 앞에 작은 불빛 두 개가 깜빡여요.",
+     "fit": "세면대 옆, 미용 의자 뒤",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "찜기 앞에 서서 올라오는 따뜻한 김을 쐬며 눈을 지그시 감아요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "수건 찜기 앞에서 따뜻한 김을 쐬며 눈을 지그시 감았다.",
+        "수건 찜기에서 올라오는 김에 코를 킁킁 대 봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "찜기 옆에 기대 앉아 따끈한 기운에 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "수건 찜기에 기대어 따끈한 기운에 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "찜기 김을 보고 다가왔다가 뜨거워서 고개를 휙 돌리고 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "수건 찜기 뜨거운 김에 고개를 휙 돌리고 물러났다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "찜기 아래에 따뜻한 불을 쬐어 김이 더 몽글몽글 오르게 해요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "수건 찜기에 불을 쬐어 김을 몽글몽글 피워 올렸다."
+       ]
+      }
+     ],
+     "px": [
+      ".......kkffFFkk.......",
+      "......kfFffFFfFk......",
+      ".....kFFFFFFffFFk.....",
+      "......kFFkFFkFFk......",
+      "...kkkkkkkkkkkkkkkk...",
+      "..khhhhhhhhhhhhhhhhk..",
+      "..khhhhhhhhhhyhrhhhk..",
+      "..khhmmmmmmmmmmmmMMk..",
+      "..khhmnnnnnnnnnnmMMk..",
+      "..khhmnfwwfppfwVmMMk..",
+      "..khhmnwWwpPpwWVmMMk..",
+      "..khhmnwwwpppwwVmMMk..",
+      "..khhmnvvvvvvvvVcMMk..",
+      "..khhmnfppfwwfpVsMMk..",
+      "..khhmnpPpwWwpPVsMMk..",
+      "..khhmnpppwwwppVsMMk..",
+      "..khhmnvvvvvvvvVsMMk..",
+      "..khhmnfwwfppfwVmMMk..",
+      "..khhmnwWwpPpwWVmMMk..",
+      "..khhmnwwwpppwwVmMMk..",
+      "..khhmnvvvvvvvvVmMMk..",
+      "..khhmmmmmmmmmmmmMMk..",
+      "..khhmmmmmmmmmmmmMMk..",
+      "..khhmmmmmmmmmmmmMMk..",
+      "..kMMMMMMMMMMMMMMMMk..",
+      "...ksSSkkkkkkkksSSk...",
+      "...kSSSk......kSSSk...",
+      "....kkk........kkk...."
+     ],
+     "pal": {
+      "m": "#8cc8b4",
+      "h": "#b6e2d2",
+      "M": "#5a9482",
+      "v": "#3e5a62",
+      "V": "#2c3e46",
+      "n": "#6a8c94",
+      "w": "#f2ece2",
+      "W": "#c9c0b4",
+      "p": "#f0a8bc",
+      "P": "#c07890",
+      "f": "#ffffff",
+      "F": "#dfe6ec",
+      "c": "#e4e8ec",
+      "s": "#a8b0b8",
+      "S": "#6c7480",
+      "r": "#e0503c",
+      "y": "#f0cf5c",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "grm-perfume-bottle",
+     "n": "커다란 향수병",
+     "k": "장식",
+     "glow": 0,
+     "d": "포켓몬 키만 한 유리 향수병 안에 분홍 향수가 반쯤 차 있어요. 금빛 뚜껑 옆으로 은빛 관이 나와 분홍 고무 펌프와 술 장식이 달려 있고, 병 가운데에 금빛 딱지가 붙어 있어요.",
+     "fit": "화장대 옆, 미용실 입구",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "향수병 옆에서 코를 대고 킁킁 향기를 맡다가 재채기를 해요",
+       "x": {
+        "at": "side",
+        "m": "speek"
+       },
+       "l": [
+        "커다란 향수병에 코를 대고 킁킁 향기를 맡았다.",
+        "향수병 향기를 맡다가 에취 하고 재채기를 했다."
+       ]
+      },
+      {
+       "w": "풀·벌레·페어리 타입",
+       "a": "향수병 둘레를 맴돌며 꽃향기에 취한 듯 살랑살랑 흔들려요",
+       "x": {
+        "m": "circ wobble"
+       },
+       "l": [
+        "향수병 둘레를 맴돌며 꽃향기에 취해 살랑살랑 흔들렸다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "옆에 달린 분홍 고무 펌프를 꾹 눌러 향수를 칙 뿌려요",
+       "x": {
+        "at": [
+         0.8,
+         0.45
+        ],
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "향수병 고무 펌프를 꾹 눌러 향수를 칙 뿌렸다."
+       ]
+      },
+      {
+       "w": "독 타입",
+       "a": "향수병 앞에서 기술을 써 향기를 고약한 냄새로 바꿔 버려요",
+       "x": {
+        "at": "front",
+        "m": "skill"
+       },
+       "l": [
+        "향수병 앞에서 기술을 써 향기를 고약한 냄새로 바꿔 버렸다."
+       ]
+      }
+     ],
+     "px": [
+      ".........kk...........",
+      "........kGGk..........",
+      ".......khggGk.........",
+      ".......khggGkkkkk.....",
+      "......kgggGGGssssk....",
+      "......kGGGGGGkkksk....",
+      ".....k.kkkkkk..ksk....",
+      "....kfkkiiiikk.ksk....",
+      "....kffiiiiiiIkktkk...",
+      "....kfiiiiiiiIIkaddk..",
+      "...knfiiiiiiiInIadddk.",
+      "...knniiiiiiiIIIddddk.",
+      "..knnniiiiiiiIIIIdddk.",
+      "..knnniiiiiiiIIIIddk..",
+      "..kPpppPPPPPPPPPPktk..",
+      "..kLLpppppppppPPPktk..",
+      "..kLLpppppppppPPPtttk.",
+      "..kLLLppppppppPPPtTtk.",
+      "..kLLLpphhhhppPPPkkk..",
+      "..kLLpppggggLpPPPk....",
+      "...kLppppGGpppPPk.....",
+      "...kDDDDDDDDDDDDk.....",
+      "....kDDDDDDDDDDk......",
+      ".....kDDDDDDDDk.......",
+      "......kkDDDDkk........",
+      "........kkkk..........",
+      "......................",
+      "......................"
+     ],
+     "pal": {
+      "g": "#f0cf5c",
+      "h": "#fbe9a4",
+      "G": "#b8902c",
+      "s": "#a8b0b8",
+      "t": "#e08aa8",
+      "T": "#b8607e",
+      "a": "#f09ab4",
+      "d": "#c0607e",
+      "i": "#d6ecf4",
+      "I": "#a8ccdc",
+      "n": "#f4fbfe",
+      "f": "#ffffff",
+      "p": "#e88aac",
+      "P": "#b85c80",
+      "L": "#f6bcd0",
+      "D": "#8a4060",
+      "k": "#20202c"
+     }
+    }
+   ]
+  },
+  {
    "at": 1797115710510,
    "theme": "숲속 꼬마 마술 공연장",
    "note": "오늘은 숲속 꼬마 마술 공연장을 꾸몄어요. 사라지는 상자·커튼 무대·떠 있는 은구슬처럼 포켓몬이 숨었다 나타나고 기술로 마술을 부리는 동작을 넣었고, 전구 간판은 밤에 둘레를 밝혀요.",
