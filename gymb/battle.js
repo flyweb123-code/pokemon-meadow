@@ -88,7 +88,9 @@ const gmvDesc = (id, d0) => { const PS = window.PSim?.Dex?.moves, g = GMV_D[id] 
     const ex = bo ? `${bo}${/[가-힣]$/.test(bo) && (bo.charCodeAt(bo.length - 1) - 0xac00) % 28 ? '이' : '가'} 올라간다` : { heal: 'HP가 모두 회복된다', clearnegativeboost: '떨어진 능력이 원래대로 돌아온다', crit2: '급소에 맞기 쉬워진다', redirect: '상대의 공격을 끌어모은다', healreplacement: '다음에 나오는 포켓몬의 HP가 모두 회복된다', curse: '고스트 타입이면 HP가 모두, 아니면 공격이 올라간다' }[zm.effect] || '';
     return `${mvOf(id.slice(1))[8] || ''}${ex ? ` Z파워로 ${ex}.` : ''}`; }
   return id === 'extremeevoboost' ? 'Z파워로 ' + g : `Z파워로 전력을 다해 공격한다.${g ? ' ' + g : ''}`; };
-const mvKo = id => mvOf(id)?.[1] || GMV_KO[id] || (/^z/.test(id) && mvOf(id.slice(1)) ? 'Z' + mvOf(id.slice(1))[1] : id);
+/* 경완 '배틀 기술 중에 영어로 나오는 오류가 있는 기술들이 있는 것 같아': data.json 기술 표에 없는 기술(PP 가 다 떨어지면 나오는 발버둥 등)이 영어 id 로 나오던 것 */
+const MV_KO3 = { struggle: '발버둥', '10000000voltthunderbolt': '1000만볼트', barrage: '구슬던지기', boneclub: '뼈다귀치기', burnup: '불태우기', celebrate: '축하', cut: '풀베기', eggbomb: '알폭탄', eternabeam: '무한다이빔', freezeshock: '프리즈볼트', holdback: '적당히손봐주기', holdhands: '손을잡다', iceburn: '콜드플레어', jumpkick: '점프킥', magnetbomb: '마그넷봄', mirrorshot: '미러숏', needlearm: '바늘팔', sharpen: '각지기', spiderweb: '거미집', spikecannon: '가시대포', steamroller: '하드롤러', recharge: '반동' };
+const mvKo = id => mvOf(id)?.[1] || GMV_KO[id] || MV_KO3[id] || (/^z/.test(id) && mvOf(id.slice(1)) ? 'Z' + mvOf(id.slice(1))[1] : id);
 const NATS = () => Object.keys(D.nt);
 const natKo = n => D.nt[n]?.[0] || n;
 const AB_KO2 = { dragonize: '드래곤스킨', megasol: '메가솔라', piercingdrill: '관통드릴', eelevate: '천정부지', firemane: '불꽃의갈기', spicyspray: '하바네로분출', aerilate: '스카이스킨', asoneglastrier: '혼연일체', asonespectrier: '혼연일체', deltastream: '델타스트림', desolateland: '끝의대지', primordialsea: '시작의바다', embodyaspectcornerstone: '면영활성', embodyaspecthearthflame: '면영활성', embodyaspectteal: '면영활성', embodyaspectwellspring: '면영활성', mindseye: '심안', neuroforce: '브레인포스', parentalbond: '부자유친', teraformzero: '제로포밍', terashell: '테라셸' };   /* v21.30: 데이터에 없던 특성 한국어 이름 */
