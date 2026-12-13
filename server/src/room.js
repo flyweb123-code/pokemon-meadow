@@ -13,7 +13,7 @@
 // 받는 말 (손님·주인 → 방)
 //   {t:'chat', m}                 채팅 (100글자, 1초에 한 번). 최근 50개는 방에 남는다 (주인이 없을 때 방명록)
 //   {t:'tr', x, y, d, w}          내 트레이너 자리 (x,y 필드 좌표, d 방향 0아래 1위 2옆, w 걷는 중, f 왼쪽 보기), pm 데려온 포켓몬, wh 휘슬 횟수 (v27.48)
-//   {t:'act', k, u, x, y}         손님 → 주인 포켓몬에게 (k pet·wash·feed u=포켓몬 uid / berry x,y 땅에 열매). 주인이 없으면 모아 뒀다가 들어올 때 hi.pend 로
+//   {t:'act', k, u, x, y, th}     손님 → 주인 포켓몬에게 (k pet·wash·feed u=포켓몬 uid / berry x,y 땅에 열매, th = 손님이 본 테마). 주인이 없으면 모아 뒀다가 들어올 때 hi.pend 로 (손님 hi.pend 엔 보여 주기용 k·u·th)
 //   {t:'field', d}                주인만: 지금 필드 모습 (문자열 JSON). 방이 기억했다가 새 손님에게
 //   {t:'mons', L}                 주인만: 포켓몬 자리 [[uid,x,y,...]] — 손님이 있을 때만 보낸다
 //   {t:'ev', e}                   주인만: 그 밖의 일 (손님들에게 그대로)
@@ -63,9 +63,11 @@ export class FieldRoom {
     const a = { c, n, sx, o, at: Date.now(), seen: Date.now() };
     sv.serializeAttachment(a);
 
-    const [chat, fld, pend, acts] = await Promise.all([this.ctx.storage.get('chat'), this.field(owner), o ? this.ctx.storage.get('pend') : null, o ? this.ctx.storage.get('acts') : null]);
-    if (pend?.length) await this.ctx.storage.delete('pend');
-    this.send(sv, { t: 'hi', me: c, own: o, on: o || ppl.some(x => x.a.o && x.a.p?.out), ppl: ppl.map(x => this.pub(x.a)), chat: (chat || []).map(x => chatFor(x, c)), field: o ? null : fld?.d || null, fat: fld?.at || 0, pend: pend || [], acts: o ? acts || [] : [] });
+    const [chat, fld, pend, acts] = await Promise.all([this.ctx.storage.get('chat'), this.field(owner), this.ctx.storage.get('pend'), o ? this.ctx.storage.get('acts') : null]);
+    if (o && pend?.length) await this.ctx.storage.delete('pend');
+    // v29.29 경완 '친구 필드가서 포켓몬 다 씻겨줬는데 왜 반영이 안되냐': 주인이 아직 안 받은 일(씻기기·쓰다듬기·열매)을 손님에게도 — 손님 화면 필드에 반영 (주인에겐 그대로 다 주고 지움)
+    const pendG = o ? null : (pend || []).filter(x => x.k !== 'berry').map(x => ({ k: x.k, u: x.u, th: x.th }));
+    this.send(sv, { t: 'hi', me: c, own: o, on: o || ppl.some(x => x.a.o && x.a.p?.out), ppl: ppl.map(x => this.pub(x.a)), chat: (chat || []).map(x => chatFor(x, c)), field: o ? null : fld?.d || null, fat: fld?.at || 0, pend: o ? pend || [] : pendG, acts: o ? acts || [] : [] });
     this.cast({ t: 'join', p: this.pub(a) }, sv);
     // v15.35 경완: 들어올 때 자동 푸시는 없앰 — 손님이 '친구 부르기'를 눌렀을 때만 (case 'call')
     try { if (!(await this.ctx.storage.getAlarm())) await this.ctx.storage.setAlarm(Date.now() + STALE_CHK); } catch (e) {}
@@ -135,9 +137,9 @@ export class FieldRoom {
       }
       case 'act': {
         if (a.o || !ACTS.includes(m.k) || !this.ok(ws, 'act', 2, 3)) return;
-        const o = { t: 'act', c: a.c, n: a.n, k: m.k, u: m.u | 0, x: num(m.x), y: num(m.y), at: Date.now() };
+        const o = { t: 'act', c: a.c, n: a.n, k: m.k, u: m.u | 0, x: num(m.x), y: num(m.y), th: typeof m.th === 'string' && /^[a-z]$/.test(m.th) ? m.th : undefined, at: Date.now() };   // v29.29: th = 손님이 본 테마 필드 (주인이 다른 테마에 있으면 S.thF 쪽에 반영)
         // 주인이 없으면 모아 뒀다가 주인이 들어올 때 준다 (쓰다듬기·열매가 주인 포켓몬에게 남게)
-        if (!this.people().some(x => x.a.o)) { const L = (await this.ctx.storage.get('pend')) || []; L.push(o); await this.ctx.storage.put('pend', L.slice(-30)); }
+        if (!this.people().some(x => x.a.o)) { const L = (await this.ctx.storage.get('pend')) || []; L.push(o); await this.ctx.storage.put('pend', L.slice(-60)); }
         // 방명록: 손님이 한 일도 말과 같이 남긴다 (v14.99 경완 '방명록에 상호작용도 일지처럼')
         const A = (await this.ctx.storage.get('acts')) || []; A.push({ c: o.c, n: o.n, k: o.k, u: o.u, at: o.at }); await this.ctx.storage.put('acts', A.slice(-ACT_KEEP));
         return this.cast(o);
