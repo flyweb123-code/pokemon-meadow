@@ -1,6 +1,892 @@
 {
  "days": [
   {
+   "at": 1797288492721,
+   "theme": "숲속 꼬마 탐정 사무소",
+   "note": "오늘은 숲속 꼬마 탐정 사무소예요! 간판·단서 게시판·잠복 나무통까지, 포켓몬들이 숨고 엿보고 추리하는 놀이를 많이 넣었어요. 책상 스탠드와 전화 부스는 밤에 불이 켜져요.",
+   "items": [
+    {
+     "id": "det-office-sign",
+     "n": "탐정 사무소 간판",
+     "k": "장식",
+     "glow": 0,
+     "d": "나무 기둥 팔에 쇠사슬로 매단 남색 간판이에요. 금테 두른 판 가운데 금빛 돋보기 그림이 있어 멀리서도 탐정 사무소인 줄 알아요.",
+     "fit": "사무소 입구, 길가",
+     "acts": [
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "간판을 매단 나무 팔 위에 날아와 앉아 지나가는 손님을 내려다봐요",
+       "x": {
+        "at": [
+         0.6,
+         0.12
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "탐정 사무소 간판 팔 위에 날아와 앉아 길을 내려다봤다.",
+        "간판 위에서 손님이 오나 망을 봤다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "간판을 툭 쳐서 쇠사슬째 흔들리게 하고 흔들림이 멎을 때까지 지켜봐요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "탐정 사무소 간판을 툭 쳐서 흔들흔들 흔들었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "기둥 앞에 서서 간판의 돋보기 그림을 고개 들어 올려다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "탐정 사무소 간판의 돋보기 그림을 올려다봤다."
+       ]
+      }
+     ],
+     "px": [
+      "..kggGk...............",
+      ".kWWWWWk..............",
+      ".kwwwwwkkkkkkkkkkkkkk.",
+      "..kWwdWWWWWWWWWWWWWWgk",
+      "..kWwdddddddddddddddGk",
+      "..kWwdkkkskkkkkkkskkk.",
+      "..kWddkkdSk.....kSk...",
+      "..kWwdkdkskkkkkkkskk..",
+      "..kWwddyyyyyyyyyyyyyk.",
+      "..kWwdkgNNNNNNNNNNNGk.",
+      "..kWwdkgnnngggnnnnnGk.",
+      "..kWddkgnngllngnnnnGk.",
+      "..kWwdkgnnglnngnnnnGk.",
+      "..kWwdkgnngnnngnnnnGk.",
+      "..kWwdkgnnngggnnnnnGk.",
+      "..kWwdkgnnnnnnngnnnGk.",
+      "..kWwdkgmmmmmmmmggmGk.",
+      "..kWddkgmmmmmmmmmmmGk.",
+      "..kWwdkGGGGGGGGGGGGGk.",
+      "..kWwdkkkkkkkkkkkkkk..",
+      "..kWwdk...............",
+      "..kWddk...............",
+      "..kWwdk...............",
+      ".kkWwdkk..............",
+      "kTTTTTTTk.............",
+      "kttttttuk.............",
+      "kuuuuuuuk.............",
+      ".kkkkkkk.............."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "w": "#9a6a3e",
+      "W": "#c08c56",
+      "d": "#6a4428",
+      "g": "#e0b44c",
+      "G": "#a07a2a",
+      "y": "#f6dc84",
+      "s": "#b8bcc4",
+      "S": "#7c808c",
+      "n": "#34406a",
+      "N": "#4c5a8a",
+      "m": "#26304e",
+      "l": "#cfe6f2",
+      "t": "#9a968c",
+      "T": "#c4c0b4",
+      "u": "#6e6a62"
+     }
+    },
+    {
+     "id": "det-clue-board",
+     "n": "빨간 실 단서 게시판",
+     "k": "장식",
+     "glow": 0,
+     "d": "코르크판에 쪽지·사진·메모를 압정으로 꽂고 빨간 실로 이어 놓은 단서 게시판이에요. 실이 모두 가운데 사진으로 모여요.",
+     "fit": "사무소 앞마당",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "게시판 앞에 서서 빨간 실을 따라 고개를 이리저리 갸웃거려요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "단서 게시판의 빨간 실을 따라 고개를 갸웃거렸다.",
+        "게시판 사진을 뚫어져라 보며 범인을 추리했다."
+       ]
+      },
+      {
+       "w": "에스퍼 타입",
+       "a": "염력으로 가운데 사진을 들썩여 뒤에 숨은 쪽지를 찾아요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "염력으로 게시판 사진을 들썩여 숨은 쪽지를 찾아냈다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "게시판 다리 사이 그늘에 숨었다가 옆으로 고개만 빼꼼 내밀어요",
+       "x": {
+        "at": "under",
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "단서 게시판 뒤에 숨었다가 고개만 빼꼼 내밀었다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kWWWWWWWWWWWWWWWWWWWWWWWdk",
+      "kWccccccccccccccccccccccdk",
+      "kWcpprppPccccccyyyryyYCcdk",
+      "kWcpppspPccccccyysyyyYccdk",
+      "kWcpPPPsPccccccysYYYYYccdk",
+      "kWcpppppsscccccsyyyyyYccdk",
+      "kWcpPPPpPcscccsyyyyyyYccdk",
+      "kWcpppppPccscsccccccccccdk",
+      "kWcccccccchsrsssccccccccdk",
+      "kWcCcccssssbbbhcsssrppPcdk",
+      "kWcyyrsycchbBbhccpppppPcdk",
+      "kWcyyyyycchbbbhccpPPPPPcdk",
+      "kWcyYYYycChbbbhccpppppPcdk",
+      "kWcyyyyycchPPPhccpPPPpPcdk",
+      "kWcyyyyycchhhhhccpppppPcdk",
+      "kWcccccccccccCccccccccccdk",
+      "kWccccccccccccccccccccccdk",
+      "kddddddddddddddddddddddddk",
+      ".kkwdkkkkkkkkkkkkkkkkwdkk.",
+      "..kwdk..............kwdk..",
+      "..kwdk..............kwdk..",
+      "..kwdk..............kwdk..",
+      "..kwdk..............kwdk..",
+      "..kwdk..............kwdk..",
+      "...kk................kk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "w": "#9a6a3e",
+      "W": "#c08c56",
+      "d": "#6a4428",
+      "c": "#c89a62",
+      "C": "#a87a48",
+      "p": "#f4efe2",
+      "P": "#b8b0a0",
+      "y": "#f2d878",
+      "Y": "#c8a848",
+      "h": "#f4efe2",
+      "b": "#7a9ab8",
+      "B": "#4e6a8a",
+      "r": "#d0443c",
+      "s": "#b83030"
+     }
+    },
+    {
+     "id": "det-coat-rack",
+     "n": "트렌치코트 모자 걸이",
+     "k": "장식",
+     "glow": 0,
+     "d": "둥근 받침 위 나무 걸이에 베이지 트렌치코트와 체크무늬 사냥 모자를 걸어 두었어요. 허리띠 금빛 버클이 반짝여요.",
+     "fit": "사무소 문 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "코트 자락 뒤에 쏙 숨었다가 옆으로 얼굴만 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "트렌치코트 자락 뒤에 숨었다가 얼굴만 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "꼭대기 사냥 모자 위에 날아와 앉아 탐정 흉내를 내요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "코트 걸이 꼭대기 사냥 모자 위에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "코트에 등을 기대고 포근한지 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "트렌치코트에 기대 꾸벅꾸벅 졸았다.",
+        "코트 걸이에 기대 잠깐 눈을 붙였다."
+       ]
+      }
+     ],
+     "px": [
+      "........kygk........",
+      ".......kggggk.......",
+      "......khhhhhhk......",
+      ".....khHhHhHhhk.....",
+      ".....khhhhhhhhk.....",
+      "....kHhHhHhHhhHk....",
+      "....kHHHHHHHHHHk....",
+      "....kooooQQooook....",
+      "....kOooOQqQooQk....",
+      "...kOOoooQqoooQQk...",
+      "...kOOooeQqoooQQk...",
+      "...kOOoooQqoooQQk...",
+      "...kOOooeQqoooQQk...",
+      "...kOOoooQqoooQQk...",
+      "...kOQQQQQQQQQQQk...",
+      "...kOeeeegeeeeeQk...",
+      "...kOOooooQoooQQk...",
+      "...kOOooeoQoooQQk...",
+      "...kOOooooQoooQQk...",
+      "...kOOooooQoooQQk...",
+      "...kOOooooQoooQQk...",
+      "....kOooooQoooQk....",
+      ".....kkkkWwkkkk.....",
+      "........kWwk........",
+      "........kWwk........",
+      "........kWwk........",
+      ".....kkkkddkkkk.....",
+      "....kWWWWWWWWWWk....",
+      "....kddddddddddk....",
+      ".....kkkkkkkkkk....."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "w": "#9a6a3e",
+      "W": "#c08c56",
+      "d": "#6a4428",
+      "g": "#d8b048",
+      "y": "#f6dc84",
+      "h": "#9a7a54",
+      "H": "#6e5438",
+      "o": "#d4b07a",
+      "O": "#ead0a0",
+      "Q": "#a8844e",
+      "q": "#8a6a3c",
+      "e": "#5a4228"
+     }
+    },
+    {
+     "id": "det-desk-lamp",
+     "n": "초록 스탠드 탐정 책상",
+     "k": "가구",
+     "glow": 1,
+     "d": "서랍 셋 달린 나무 책상 위에 초록 갓 스탠드, 사건 서류, 빨간 수첩이 놓여 있어요. 밤에는 스탠드 불이 켜져 둘레를 밝혀요.",
+     "fit": "사무소 앞, 조용한 구석",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "책상 앞에 서서 서류를 들여다보며 고개를 끄덕였다 갸웃했다 해요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "탐정 책상 서류를 들여다보며 고개를 갸웃했다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "스탠드에 전기를 살짝 흘려 초록 갓 아래 불을 반짝 밝혀요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "탐정 책상 스탠드에 전기를 흘려 불을 반짝 켰다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "책상 밑 다리 사이로 들어가 동그랗게 몸을 말고 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep",
+        "back": true
+       },
+       "l": [
+        "탐정 책상 밑에 동그랗게 말고 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "스탠드 불빛 둘레를 빙글빙글 맴돌아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "탐정 책상 스탠드 불빛 둘레를 빙빙 맴돌았다."
+       ]
+      }
+     ],
+     "px": [
+      "..............kkkkkkkkkk....",
+      ".............knNNNNNNNNnk...",
+      ".............knnnnnnnnnnk...",
+      ".............kmmmmmmmmmmk...",
+      "..............kLLLLLLLLk....",
+      ".....kkkkkkkk..kllllllk.....",
+      "...kkppppppppk..kkskkkkkkk..",
+      "..kppppppppkk...kkskkkBBBBk.",
+      "..kpPPPPPPpk...kSSSSSSbbbbk.",
+      ".kkPPPPPPPPkkkkkssssssbbbbk.",
+      "kWWWWWWWWWWWWWWWWWWWWWWWWWWk",
+      "kddddddddddddddddddddddddddk",
+      ".kwwwwwwwwwwwwwwwwwwwwwwwwk.",
+      ".kwWWWWWWWWDDDDDDWWWWWWWWwk.",
+      ".kwvvvgvvvvddddddvvvvvvvvwk.",
+      ".kwvvvvvvvvddddddvvvvvvvvwk.",
+      ".kwddddddddddddddvvvgvvvvwk.",
+      ".kwWWWWWWWWddddddvvvvvvvvwk.",
+      ".kwvvvgvvvvddddddvvvvvvvvwk.",
+      ".kwvvvvvvvvddddddvvvvvvvvwk.",
+      ".kwddddddddddddddddddddddwk.",
+      ".kddwwwwwwwddddddwwwwwwwddk.",
+      ".kddkkkkkkkkkkkkkkkkkkkkddk.",
+      "..kk....................kk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "w": "#9a6a3e",
+      "W": "#c08c56",
+      "d": "#6a4428",
+      "v": "#8a5c34",
+      "g": "#d8b048",
+      "D": "#4e321e",
+      "s": "#b89640",
+      "S": "#e0c070",
+      "n": "#3a8a5a",
+      "N": "#6cba84",
+      "m": "#256040",
+      "L": "#fff2b0",
+      "l": "#f6d870",
+      "p": "#f4efe2",
+      "P": "#c4bcac",
+      "b": "#a83c3c",
+      "B": "#d06060"
+     }
+    },
+    {
+     "id": "det-mystery-box",
+     "n": "물음표 수수께끼 상자",
+     "k": "놀이",
+     "glow": 0,
+     "d": "보라색 나무 상자 앞면에 노란 물음표가 커다랗게 그려져 있어요. 뚜껑이 살짝 들려 틈으로 반짝이는 무언가가 보여요.",
+     "fit": "게시판 옆, 마당 가운데",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "상자 뒤에 숨었다가 짠 하고 위로 고개를 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "수수께끼 상자 뒤에 숨었다가 짠 하고 튀어나왔다."
+       ]
+      },
+      {
+       "w": "고스트 타입",
+       "a": "상자 둘레에서 스르르 사라졌다 나타났다 하며 장난쳐요",
+       "x": {
+        "m": "blink"
+       },
+       "l": [
+        "수수께끼 상자 둘레에서 스르르 사라졌다 나타났다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "상자를 툭툭 밀어 보고 안에 뭐가 들었나 귀를 기울여요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "수수께끼 상자를 툭툭 밀어 보며 안을 궁금해했다."
+       ]
+      }
+     ],
+     "px": [
+      "kkkykkkkkkkkkkkkYkkk",
+      "VxxxxxxxxxxxxxxxxxxV",
+      "VVVVVVVVVVVVVVVVVVVV",
+      "vvvvvvvvvvvvvvvvvvvv",
+      "kVvvvuvvvvvvvvuvvvuk",
+      "kVvvvuvvvvvvvvuvvvuk",
+      "kVvvvvvvyYyyvvuvvvuk",
+      "kVvvvuvyyvvYyvuvvvuk",
+      "kVvvvuvvvvYyvvuvvvuk",
+      "kVvvvvvvvyyvvvuvvvuk",
+      "kVvvvuvvvyyvvvuvvvuk",
+      "kVvvvuvvvvvvvvuvvvuk",
+      "kVvvvvvvvYyvvvuvvvuk",
+      "kVvvvuvvvvvvvvuvvvuk",
+      "kVvvvuvvvvvvvvuvvvuk",
+      "kVvvvvvvvvvvvvuvvvuk",
+      "kuuuuuuuuuuuuuuuuuuk",
+      ".kkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "v": "#7a4aa0",
+      "V": "#a070c8",
+      "u": "#52307a",
+      "x": "#c49ae0",
+      "y": "#f6d24a",
+      "Y": "#c89a2a"
+     }
+    },
+    {
+     "id": "det-file-cabinet",
+     "n": "사건 서류 캐비닛",
+     "k": "가구",
+     "glow": 0,
+     "d": "회녹색 철제 서랍장이에요. 맨 위 서랍이 열려 노랑·갈색 서류철이 삐죽 나와 있어요.",
+     "fit": "책상 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "열린 서랍 위로 기어올라 서류철 사이로 고개를 쏙 내밀어요",
+       "x": {
+        "at": "top",
+        "m": "climb peek"
+       },
+       "l": [
+        "서류 캐비닛 열린 서랍에 올라가 서류철 사이로 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "열린 서랍을 몸으로 밀어 닫아 보려고 끙끙대요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "열린 서류 서랍을 밀어 닫으려고 끙끙댔다."
+       ]
+      },
+      {
+       "w": "큰 포켓몬",
+       "a": "캐비닛에 등을 기대고 서류를 지키다 꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "서류 캐비닛에 기대 서류를 지키다 꾸벅 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      ".kfffkkkkkkkppkkk.",
+      ".kyyykffyyykffpppk",
+      "..kyyfffkyyfffkppk",
+      ".kyyyfffyyyfffpppk",
+      "kMyyyfffyyyfffpppk",
+      "MMMMMMMMMMMMMMMMMM",
+      "mmmmmmmmmmmmmmmmmm",
+      "mmmmmmmmmmmmmmmmmm",
+      "mmmmmmmssssmmmmmmm",
+      "mmmmmmmmmmmmmmmmmm",
+      "nnnnnnnnnnnnnnnnnn",
+      "kMnnnnnnnnnnnnnnnk",
+      "kMmmmmnnnnnnmmmmnk",
+      "kMmmmmmSsssmmmmmnk",
+      "kMmmmmmmmmmmmmmmnk",
+      "kMmmmmmmmmmmmmmmnk",
+      "kMnnnnnnnnnnnnnnnk",
+      "kMmmmmmmmmmmmmmmnk",
+      "kMnnnnnnnnnnnnnnnk",
+      "kMmmmmnnnnnnmmmmnk",
+      "kMmmmmmSsssmmmmmnk",
+      "kMmmmmmmmmmmmmmmnk",
+      "kMmmmmmmmmmmmmmmnk",
+      "kMnnnnnnnnnnnnnnnk",
+      "kMmmmmmmmmmmmmmmnk",
+      "kMmmmmmmmmmmmmmmnk",
+      "kMmmmmmmmmmmmmmmnk",
+      ".kkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "m": "#7c8a80",
+      "M": "#a6b2a8",
+      "n": "#56625a",
+      "s": "#d8d4c8",
+      "S": "#ffffff",
+      "y": "#e8c870",
+      "f": "#c89a5a",
+      "p": "#f4efe2"
+     }
+    },
+    {
+     "id": "det-hide-barrel",
+     "n": "눈구멍 잠복 나무통",
+     "k": "놀이",
+     "glow": 0,
+     "d": "쇠테 두른 나무통 앞에 눈구멍 두 개가 뚫려 있어요. 탐정이 숨어서 몰래 엿보는 잠복용 통이에요.",
+     "fit": "덤불 옆, 길모퉁이",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "통 뒤에 숨어서 옆으로 살짝 고개를 내밀어 엿봐요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "잠복 나무통 뒤에 숨어 몰래 엿봤다.",
+        "잠복 나무통 뒤에서 숨죽이고 망을 봤다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "통 뚜껑 위에 날아와 앉아 사방을 둘러봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "잠복 나무통 뚜껑 위에 날아와 앉아 사방을 둘러봤다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "통을 힘껏 밀어 들썩이게 해요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "잠복 나무통을 힘껏 밀어 들썩였다."
+       ]
+      }
+     ],
+     "px": [
+      "..kkttttttttttkk..",
+      ".kttTTTTTTTTTTttk.",
+      "..kkttttttttttkk..",
+      "...kwwvwwwvwwwk...",
+      "..kssssssssssssk..",
+      ".kWSSSSSSSSSSSSdk.",
+      ".kWWwwvwwwvwwwddk.",
+      ".kWWwwvwwwvwwwddk.",
+      "kWWWwwvwwwvwwwdddk",
+      "kWWWwhhhwwvhhhdddk",
+      "kWWWwhehwwvhehdddk",
+      "kWWWwhhhwwvhhhdddk",
+      "kWWWwwvwwwvwwwdddk",
+      "kWWWwwvwwwvwwwdddk",
+      "kWWWwwvwwwvwwwdddk",
+      "kWWWwwvwwwvwwwdddk",
+      ".kWWwwvwwwvwwwddk.",
+      ".kWWwwvwwwvwwwddk.",
+      ".kssssssssssssssk.",
+      ".kSSSSSSSSSSSSSSk.",
+      "..kkwwvwwwvwwwkk..",
+      "...kwwvwwwvwwwk...",
+      "....kkvwwwvwkk....",
+      "......kkkkkk......"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "w": "#9a6a3e",
+      "W": "#c08c56",
+      "d": "#6a4428",
+      "v": "#7c5232",
+      "t": "#7c5232",
+      "T": "#b48450",
+      "s": "#8c929c",
+      "S": "#5a5f68",
+      "h": "#1a1420",
+      "e": "#f6f0c0"
+     }
+    },
+    {
+     "id": "det-safe",
+     "n": "금빛 다이얼 금고",
+     "k": "장식",
+     "glow": 0,
+     "d": "짙은 초록 무쇠 금고에 금빛 다이얼과 은빛 손잡이가 달려 있어요. 짧은 다리 넷으로 버티고 서 있어요.",
+     "fit": "사무소 안쪽 구석",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "금고에 귀를 바짝 대고 다이얼 소리를 들으며 고개를 갸웃해요",
+       "x": {
+        "at": "under",
+        "m": "speek"
+       },
+       "l": [
+        "금고에 귀를 대고 다이얼 딸깍 소리를 엿들었다."
+       ]
+      },
+      {
+       "w": "강철·바위 타입",
+       "a": "금고 옆에 듬직하게 버티고 서서 지키다 기대어 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "금고 옆을 지키다 기대어 졸았다."
+       ]
+      },
+      {
+       "w": "작은 비행 타입 / 날갯짓하는 포켓몬",
+       "a": "금고 위에 날아와 앉아 다리를 쉬어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "금고 위에 날아와 앉아 날개를 쉬었다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkkkkkkkkkkkkkkkkk.",
+      "kGGGGGGGGGGGGGGGGGnk",
+      "kGggggggggggggggggnk",
+      "kGgnnnnnnnnnnnnnGgnk",
+      "kGgnggggggggggggGgnk",
+      "kGgngggyyyggggggGgnk",
+      "kGgnggyyhyyghsggGgnk",
+      "kGgngyhYYYyyssggGgnk",
+      "kGgngyYYyYYysssgGgnk",
+      "kGgngyyYYYyysssgGgnk",
+      "kGgnggyyYyygssggGgnk",
+      "kGgngggyyyggssggGgnk",
+      "kGgnggggggggggggGgnk",
+      "kGgnggggggggggggGgnk",
+      "kGgGGGGGGGGGGGGGGgnk",
+      "kGggggggggggggggggnk",
+      "knnnnnnnnnnnnnnnnnnk",
+      ".knnnkkkkkkkkkknnnk.",
+      ".knnnk........knnnk.",
+      "..kkk..........kkk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "g": "#3e6a58",
+      "G": "#5e9078",
+      "n": "#2e3a40",
+      "y": "#e0b44c",
+      "Y": "#a07a2a",
+      "h": "#fff0b8",
+      "s": "#c8ccd2"
+     }
+    },
+    {
+     "id": "det-ink-quill",
+     "n": "큰 잉크병과 깃펜",
+     "k": "장식",
+     "glow": 0,
+     "d": "둥근 남색 유리 잉크병에 이름표가 붙어 있고 하얀 깃펜이 비스듬히 꽂혀 있어요. 사건 기록을 쓰는 탐정의 필기구예요.",
+     "fit": "책상 옆, 게시판 앞",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "깃펜 끝에 날아와 살포시 앉아 깃털을 고르듯 부리를 비벼요",
+       "x": {
+        "at": [
+         0.85,
+         0.06
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "깃펜 끝에 날아와 살포시 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "깃펜을 톡 건드려 흔들흔들 흔들리는 걸 지켜봐요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "잉크병 깃펜을 톡 건드려 흔들어 봤다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "물을 살짝 뿜어 잉크병 유리를 반짝반짝 닦아요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "물을 뿜어 잉크병 유리를 반짝반짝 닦았다."
+       ]
+      }
+     ],
+     "px": [
+      ".............kFfqk",
+      "............kFfqk.",
+      "...........kFfqkfk",
+      "..........kFfqkfk.",
+      ".........kFfqkfk..",
+      ".........kFfqfk...",
+      ".........kfqkfk...",
+      "........kfqkfk....",
+      ".........kqkk.....",
+      "....kkkkkqkk......",
+      "...kAAAAqAAAk.....",
+      "...kaaaaaaaak.....",
+      "....kiIiiiik......",
+      "....kiiiiiik......",
+      "...kIiiiiiiik.....",
+      "..kIIiiiiiiiik....",
+      ".kIIIiiiiiiiiik...",
+      ".kIhIiiiiiiiiik...",
+      ".kIhPPPPPPPPPik...",
+      ".kIIpppppppppik...",
+      ".kIIppPPPPPppik...",
+      ".kIIpppppppppik...",
+      "..kiiiiiiiiiik....",
+      "...kiiiiiiiik.....",
+      "....kkkkkkkk......",
+      ".................."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "i": "#2e3a6e",
+      "I": "#5a6aa8",
+      "a": "#9a6a3e",
+      "A": "#c08c56",
+      "h": "#c8d4f4",
+      "p": "#efe4c8",
+      "P": "#b8a880",
+      "q": "#c8b89a",
+      "f": "#f6f2ea",
+      "F": "#c8c2b8"
+     }
+    },
+    {
+     "id": "det-phone-booth",
+     "n": "제보 전화 부스",
+     "k": "놀이",
+     "glow": 1,
+     "d": "초록 나무 전화 부스예요. 꼭대기 간판과 창문 안에 불이 들어와 밤에도 제보 전화를 걸 수 있어요.",
+     "fit": "길가, 사무소 맞은편",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "부스 창문 가운데로 얼굴을 쏙 내밀고 밖을 내다봐요",
+       "x": {
+        "at": [
+         0.5,
+         0.45
+        ],
+        "m": "win"
+       },
+       "l": [
+        "전화 부스 창문으로 얼굴을 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "꼭대기 간판에 전기를 보내 불을 환하게 켜요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "전화 부스 간판에 전기를 보내 불을 환하게 켰다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "간판 불빛 높이에 떠서 부스 둘레를 빙빙 돌아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "전화 부스 둘레를 간판 불빛 따라 빙빙 돌았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "부스 벽에 기대 제보 전화가 오기를 기다리다 꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "전화 부스에 기대 제보 전화를 기다리다 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      "...kGGGGGGGGGGGGGGk...",
+      ".kkkggggggggggggggkkk.",
+      "kGGGGGGGGGGGGGGGGGGGGk",
+      "kggggggggggggggggggggk",
+      "kggggggggggggggggggggk",
+      ".kGgmmLLLLLLLLLLmmgnk.",
+      ".kGgmmLLmLmLmLLLmmgnk.",
+      ".kGgmmllllllllllmmgnk.",
+      ".kGggggggggggggggggnk.",
+      ".kGgLwwwgLwwwgLwwwgnk.",
+      ".kGgwwwwgwwwwgwwwwgnk.",
+      ".kGgwwwwgwwwwgwwwwgnk.",
+      ".kGgwwwwgwwwwgwwwwgnk.",
+      ".kGgwwwwgwwwwgwwwwgnk.",
+      ".kGggggggggggggggggnk.",
+      ".kGgLwwwgLdwwgLwwwgnk.",
+      ".kGgwwwwgwddwgwwwwgnk.",
+      ".kGgwwwwgwddwgwwwwgnk.",
+      ".kGgwwwwgwddwgwwwwgnk.",
+      ".kGggggggggggggggggnk.",
+      ".kGgLwwwgLwwwgLwwwgnk.",
+      ".kGgwwwwgwwwwgwwwwgnk.",
+      ".kGgwwwwgwwwwgwwwwgnk.",
+      ".kGgwwwwgwwwwgwwwwgnk.",
+      ".kGgwwwwgwwwwgwwwwgnk.",
+      ".kGggggggggggggggggnk.",
+      ".kGgnnnnnnnnnnnnnngnk.",
+      ".kGggggggggggggggggnk.",
+      ".kGgggggggggggggyggnk.",
+      ".kGggggggggggggggggnk.",
+      ".kGggggggggggggggggnk.",
+      "kggggggggggggggggggggk",
+      "knnnnnnnnnnnnnnnnnnnnk",
+      ".kkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "g": "#3a6e56",
+      "G": "#5e9a7a",
+      "n": "#2e3a36",
+      "m": "#26304e",
+      "L": "#fff4c0",
+      "l": "#f2d070",
+      "w": "#f2dc8a",
+      "d": "#5a4a30",
+      "y": "#e0b44c"
+     }
+    }
+   ]
+  },
+  {
    "at": 1797202096324,
    "theme": "숲속 꼬마 포켓몬 미용실",
    "note": "오늘은 포켓몬들이 털 손질 받는 미용실을 꾸며 봤어요. 의자·말리개·욕조처럼 실제로 앉고 담그는 소품을 많이 넣었고, 불꽃·얼음·물 타입이 서로 다르게 반응하도록 나눴어요.",
