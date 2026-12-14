@@ -9,7 +9,7 @@
    "lo": 127.1027,
    "r": 500,
    "from": "2026-11-23",
-   "to": "2026-12-13",
+   "to": "2026-12-20",
    "L": [
     225,
     613,
@@ -28,7 +28,7 @@
    "lo": 127.0601,
    "r": 600,
    "from": "2026-11-23",
-   "to": "2026-12-13",
+   "to": "2026-12-20",
    "L": [
     337,
     338,
@@ -38,7 +38,7 @@
    "why": "해와 달이 뜬 다섯 봉우리 트리의 기운",
    "msg": "코엑스에 도깨비 산타가 나타났어요!",
    "at": "코엑스 별마당도서관 일대 · 반경 600m",
-   "src": "https://www.seoul.co.kr/news/economy/distribution/2026/11/17/20261117031005"
+   "src": "https://www.shinsegaegroupnewsroom.com/starfield-library-brings-k-christmas-to-the-world/"
   },
   {
    "id": "2026w49-ssg-holiday",
@@ -47,7 +47,7 @@
    "lo": 127.0044,
    "r": 500,
    "from": "2026-11-30",
-   "to": "2026-12-13",
+   "to": "2026-12-20",
    "L": [
     361,
     175,
@@ -57,7 +57,7 @@
    "why": "선물 꾸러미가 쌓인 겨울 마을의 기운",
    "msg": "고속터미널에 겨울 마을 마켓이 열렸어요!",
    "at": "신세계 강남점 일대 · 반경 500m",
-   "src": "https://www.tndlrs.com/2026/10/shinsegae-christmas-market-2026-schedule.html"
+   "src": "https://www.fnnews.com/news/202612081358578253"
   },
   {
    "id": "2026w50-cheonggye-pokemon",
@@ -66,7 +66,7 @@
    "lo": 126.987,
    "r": 500,
    "from": "2026-12-11",
-   "to": "2026-12-13",
+   "to": "2026-12-20",
    "L": [
     172,
     459,
@@ -76,7 +76,7 @@
    "why": "청계천을 밝힌 포켓몬 트리 불빛의 기운",
    "msg": "청계천에 포켓몬 트리 빌리지가 열렸어요!",
    "at": "청계천 장통교 일대 · 반경 500m",
-   "src": "https://x.com/pokemonkrmkt/status/2127658963235754177"
+   "src": "https://www.gametoc.co.kr/news/articleView.html?idxno=113617"
   },
   {
    "id": "2026w50-childpark-snow",
@@ -85,7 +85,7 @@
    "lo": 127.082,
    "r": 800,
    "from": "2026-12-07",
-   "to": "2026-12-13",
+   "to": "2026-12-20",
    "L": [
     615,
     220,
@@ -96,6 +96,25 @@
    "msg": "어린이대공원에 눈꽃축제가 열렸어요!",
    "at": "서울어린이대공원 일대 · 반경 800m",
    "src": "http://www.sisul.or.kr/open_content/childrenpark/"
+  },
+  {
+   "id": "2026w51-gwanghwamun-santa",
+   "n": "광화문 마켓 시간이 멈춘 산타마을",
+   "la": 37.5728,
+   "lo": 126.9766,
+   "r": 500,
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "L": [
+    163,
+    712,
+    363
+   ],
+   "q": 0.3,
+   "why": "시곗바늘이 멈춘 산타마을의 기운",
+   "msg": "광화문에 시간이 멈춘 산타마을이 열렸어요!",
+   "at": "광화문광장·세종로공원 일대 · 반경 500m",
+   "src": "https://mediahub.seoul.go.kr/archives/2016531"
   }
  ]
 }
