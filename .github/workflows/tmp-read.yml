@@ -11,5 +11,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: pip install pillow
       - run: |
           for q in '광화문광장' '세종로공원' '감사의 정원' '장통교'; do echo "== $q"; python3 tools/ev-map.py --geo "$q" || true; sleep 2; done
