@@ -1,6 +1,964 @@
 {
  "days": [
   {
+   "at": 1797374850881,
+   "theme": "숲속 꼬마 양봉장",
+   "note": "오늘은 숲속 꼬마 양봉장이에요! 층층 벌통·짚 벌통·꿀 채밀기까지 꿀 모으는 하루를 담았어요. 벌레·풀 타입이 꿀을 맛보고, 밀랍 초 등불은 밤에 꿀빛으로 켜져요.",
+   "items": [
+    {
+     "id": "bee-hive-box",
+     "n": "층층 벌통",
+     "k": "놀이",
+     "glow": 0,
+     "d": "하얀 상자 세 층 사이에 꿀색 상자를 끼운 양봉 벌통이에요. 맨 아래 좁은 틈으로 꿀벌이 드나들고, 나무 지붕 뚜껑이 덮여 있어요.",
+     "fit": "꽃밭 옆, 양봉장 가운데",
+     "acts": [
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "벌통 둘레를 꿀벌처럼 빙빙 날며 붕붕 소리를 내요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "층층 벌통 둘레를 꿀벌처럼 붕붕 날아다녔다.",
+        "벌통 둘레를 빙글빙글 돌며 꿀벌 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "벌레 타입",
+       "a": "벌통 아래 틈 앞에 엎드려 드나드는 꿀벌을 하나하나 세어 봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "벌통 틈 앞에 엎드려 드나드는 꿀벌을 셌다."
+       ]
+      },
+      {
+       "w": "큰 포켓몬",
+       "a": "벌통 옆에 기대 앉아 달콤한 냄새를 맡으며 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "층층 벌통에 기대 달콤한 꿀 냄새 속에서 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "나무 지붕 위에 날아와 앉아 꽃밭 쪽을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "층층 벌통 지붕 위에 날아와 앉아 꽃밭을 내려다봤다."
+       ]
+      }
+     ],
+     "px": [
+      "...kkkkkkkkkkkkkkkkkk...",
+      "..kWWWWWWWWWWWWWWWWddk..",
+      "..kWwwwwwwwwwwwwwwwddk..",
+      "..kDDDDDDDDDDDDDDDDDDk..",
+      ".kDddddddddddddddddddDk.",
+      "..kkCCCCCCCCCCCCCCeekk..",
+      "...kCccccccccccccceek...",
+      "..kkCccccccccccccceek...",
+      ".kLLCcccceeeeeeccceek...",
+      "kykyCccccccccccccceek...",
+      ".k.kCccccccccccccceek...",
+      "...kCccccccccccccceek...",
+      "...keeeeeeeeeeeeeeeek...",
+      "...kYYYYYYYYYYYYYYookkk.",
+      "...kYyyyyyyyyyyyyyookLLk",
+      "...kYyyyyyyyyyyyyyooykyk",
+      "...kYyyyyOOOOOOyyyook.k.",
+      "...kYyyyyyyyyyyyyyook...",
+      "...kYyyyyyyyyyyyyyook...",
+      "...kYyyyyyyyyyyyyyook...",
+      "...kOOOOOOOOOOOOOOOOk...",
+      "...kCCCCCCCCCCCCCCeek...",
+      "...kCccccccccccccceek...",
+      "...kCcccceeeeeeccceek...",
+      "...kCccccccccccccceek...",
+      "...kCcccDDDDDDDDcceek...",
+      "...keeeDDDDDDDDDDeeek...",
+      "....kWWddkkkkkkWWddk....",
+      "....kDDDDk....kDDDDk....",
+      ".....kkkk......kkkk....."
+     ],
+     "pal": {
+      "C": "#f4ecd6",
+      "D": "#4a2e1c",
+      "L": "#dff2fa",
+      "O": "#8a5414",
+      "W": "#c89058",
+      "Y": "#ffe08a",
+      "c": "#d8ccae",
+      "d": "#6e4628",
+      "e": "#b0a282",
+      "k": "#20202c",
+      "o": "#c98420",
+      "w": "#9a6a3e",
+      "y": "#f2b63c"
+     }
+    },
+    {
+     "id": "bee-straw-skep",
+     "n": "짚 벌통",
+     "k": "놀이",
+     "glow": 0,
+     "d": "짚을 꼬아 둥글게 쌓아 올린 옛날식 종 모양 벌통이에요. 아래 작은 구멍에서 꿀 냄새가 솔솔 나요.",
+     "fit": "나무 그늘, 꽃밭 가장자리",
+     "acts": [
+      {
+       "w": "벌레·풀 타입",
+       "a": "짚 벌통 구멍 앞에 코를 대고 꿀 냄새를 킁킁 맡아요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "짚 벌통 구멍에 코를 대고 꿀 냄새를 킁킁 맡았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "짚 벌통 뒤에 쏙 숨었다가 옆으로 고개만 빼꼼 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "짚 벌통 뒤에 숨었다가 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "동그란 짚 꼭대기 손잡이에 날아와 앉아 꾸벅 졸아요",
+       "x": {
+        "at": "top",
+        "m": "fly",
+        "an": "Sleep"
+       },
+       "l": [
+        "짚 벌통 꼭대기에 날아와 앉아 꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "짚 벌통 둘레를 한 바퀴 돌며 꼬인 짚 무늬를 구경해요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "짚 벌통 둘레를 한 바퀴 돌며 꼬인 짚 무늬를 구경했다."
+       ]
+      }
+     ],
+     "px": [
+      "..........kk..........",
+      ".........ktsk.........",
+      "......kkkkTTkkk.......",
+      ".....ktttttttttk......",
+      "....kSSSSSSsssssk.....",
+      "...kSSSSSSsssssssk....",
+      "..ktttttttttttttttk...",
+      "..kSSSSSsssssssssLLk..",
+      ".kSSSSssssssssssykyk..",
+      ".kttttttttttttttTTTk..",
+      ".kSSsssssssssssttttk..",
+      ".kSssssssssssstttttk..",
+      ".kttLLtttttttTTTTTTk..",
+      ".ksykysssssttttttttk..",
+      ".kssssssssttttttttTk..",
+      ".ktttttttTTTTTTTTTTk..",
+      "..kssssstDOODtttTTk...",
+      "..kssssttDDDDttTTTkk..",
+      ".kWWWWWWWWWWWWWWWWddk.",
+      ".kWwwwwwwwwwwwwwwwddk.",
+      "kDDDDDDDDDDDDDDDDDDDDk",
+      ".kkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "D": "#4a2e1c",
+      "L": "#dff2fa",
+      "O": "#8a5414",
+      "S": "#f0d690",
+      "T": "#7a5c2a",
+      "W": "#c89058",
+      "d": "#6e4628",
+      "k": "#20202c",
+      "s": "#d4b062",
+      "t": "#a8843e",
+      "w": "#9a6a3e",
+      "y": "#f2b63c"
+     }
+    },
+    {
+     "id": "bee-honey-pot",
+     "n": "큰 꿀단지",
+     "k": "먹이",
+     "glow": 0,
+     "d": "천 뚜껑을 빨간 끈으로 묶은 둥근 꿀단지예요. 꿀 막대가 꽂혀 있고 옆으로 꿀이 한 줄기 흘러내렸어요.",
+     "fit": "벌통 옆, 소풍 자리",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "흘러내린 꿀을 손가락으로 찍어 맛보고 행복해해요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "꿀단지에서 흘러내린 꿀을 찍어 먹고 행복해했다.",
+        "큰 꿀단지 옆에서 꿀을 몰래 맛봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "꿀단지를 두 팔로 꼭 끌어안고 그대로 잠들어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "큰 꿀단지를 꼭 끌어안고 그대로 잠들었다."
+       ]
+      },
+      {
+       "w": "벌레 타입",
+       "a": "꿀 막대 끝에 날아와 앉아 꿀을 쪽쪽 빨아요",
+       "x": {
+        "at": [
+         0.78,
+         0.05
+        ],
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "꿀 막대 끝에 날아와 앉아 꿀을 쪽쪽 빨았다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "꿀단지를 툭 밀었다가 넘어질까 봐 얼른 붙잡아요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "꿀단지를 툭 밀었다가 넘어질까 봐 얼른 붙잡았다."
+       ]
+      }
+     ],
+     "px": [
+      ".............kWdk...",
+      ".............kwdk...",
+      ".............kwdk...",
+      ".............kwdk...",
+      "...kkkkkkkkkkwwdk...",
+      "..kCCCCCCCCCCCCeek..",
+      "..kCccccccccccceek..",
+      ".kRRRRRRRRRRRRRRRxk.",
+      "..keeeeeeeeeeeeeekRk",
+      "...kccYYccyyccykckxk",
+      "..kYyYYYyyyyyyyyk.k.",
+      ".kYYyYYyyyyyyyyyyk..",
+      "kYYYYyyyyyyyyyyoook.",
+      "kYYYyyCCCCCCccooook.",
+      "kYYyyyCCCooCccooook.",
+      "kyyyyyCCoOoOccooook.",
+      "kyyyyyCCCooCccooook.",
+      "kyyyyyeeeeeeeeooOOk.",
+      ".kyyyyyooooooooOOk..",
+      "..kyyyooooooooOOk...",
+      "...kyoooooooOOOk....",
+      "....kooooooOOOk.....",
+      ".....kkkkOkkkk......",
+      ".........k.........."
+     ],
+     "pal": {
+      "C": "#f4ecd6",
+      "O": "#8a5414",
+      "R": "#b84448",
+      "W": "#c89058",
+      "Y": "#ffe08a",
+      "c": "#d8ccae",
+      "d": "#6e4628",
+      "e": "#b0a282",
+      "k": "#20202c",
+      "o": "#c98420",
+      "w": "#9a6a3e",
+      "x": "#d8402a",
+      "y": "#f2b63c"
+     }
+    },
+    {
+     "id": "bee-smoker",
+     "n": "양봉 훈연기",
+     "k": "도구",
+     "glow": 0,
+     "d": "꿀벌을 얌전하게 하는 은빛 연기 깡통이에요. 옆에 달린 가죽 풀무를 누르면 뾰족한 주둥이로 하얀 연기가 퐁퐁 나와요.",
+     "fit": "벌통 옆",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "풀무를 꾹 눌러 연기를 퐁 내고 깜짝 놀라 뒤로 물러나요",
+       "x": {
+        "m": "push avoid"
+       },
+       "l": [
+        "훈연기 풀무를 꾹 눌렀다가 퐁 나온 연기에 깜짝 놀랐다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "불씨가 꺼지지 않게 훈연기에 작은 불꽃을 훅 불어 넣어요",
+       "x": {
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "훈연기에 작은 불꽃을 훅 불어 넣어 연기를 피웠다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "훈연기 위에서 날갯짓해 연기를 꽃밭 쪽으로 흩어 보내요",
+       "x": {
+        "at": "top",
+        "m": "flap"
+       },
+       "l": [
+        "훈연기 위에서 날갯짓해 연기를 흩어 보냈다."
+       ]
+      }
+     ],
+     "px": [
+      "kMMMkMMk.......",
+      "kMMmkmmk.......",
+      "kMmmkkk........",
+      ".kkkNNk........",
+      "..kMMnnk.......",
+      "..kNNNNk.......",
+      ".kMMMMnnk......",
+      ".kMmmmnnk......",
+      ".kNNNNNNk......",
+      "kMMMMMMnnk.....",
+      "kMmmmmmnnkkkkk.",
+      "kMmmmmmnnkWWddk",
+      "knnnnnnnnxWwddk",
+      "kMmmmmmnnxWwddk",
+      "kMmmmmmnnxWwddk",
+      "kMmmmmmnnxWwddk",
+      "kMmmmmmnnxddddk",
+      "kMmmmmmnnxWwddk",
+      "kMmmmmmnnxWwddk",
+      "knnnnnnnnxWwddk",
+      "kMmmmmmnnxWwddk",
+      "kMmmmmmnnxWwddk",
+      "kMmmmmmnnkDDDDk",
+      "kNNNNNNNNkkkkk.",
+      ".kkkkkkkk......"
+     ],
+     "pal": {
+      "D": "#4a2e1c",
+      "M": "#e4e8ee",
+      "N": "#4a5060",
+      "W": "#c89058",
+      "d": "#6e4628",
+      "k": "#20202c",
+      "m": "#a8b0bc",
+      "n": "#707888",
+      "w": "#9a6a3e",
+      "x": "#d8402a"
+     }
+    },
+    {
+     "id": "bee-extractor",
+     "n": "꿀 채밀기",
+     "k": "놀이",
+     "glow": 0,
+     "d": "손잡이를 돌리면 안의 벌집 틀이 빙글빙글 돌며 꿀을 짜내는 은빛 통이에요. 아래 꼭지에서 꿀이 작은 나무 양동이로 똑똑 떨어져요.",
+     "fit": "양봉장 작업대 옆",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "손잡이를 잡고 힘껏 빙글빙글 돌려 꿀을 짜내요",
+       "x": {
+        "at": [
+         0.62,
+         0.1
+        ],
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "꿀 채밀기 손잡이를 힘껏 돌려 꿀을 짜냈다.",
+        "채밀기 손잡이를 빙글빙글 돌렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "꼭지 아래 양동이에 떨어지는 꿀을 받아먹어요",
+       "x": {
+        "at": [
+         0.88,
+         1
+        ],
+        "an": "Eat"
+       },
+       "l": [
+        "채밀기 꼭지에서 떨어지는 꿀을 받아먹었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "통 가장자리에 올라가 안을 들여다보다 꿀 냄새에 헤벌쭉해요",
+       "x": {
+        "at": "top",
+        "m": "climb peek"
+       },
+       "l": [
+        "꿀 채밀기 가장자리에 올라가 안을 들여다봤다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "통 둘레를 빙빙 돌며 꿀 냄새를 따라 다녀요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "꿀 채밀기 둘레를 빙빙 돌며 꿀 냄새를 따라다녔다."
+       ]
+      }
+     ],
+     "px": [
+      ".............kWdk......",
+      "........kkkkkkWdk......",
+      ".......knnnnnnnk.......",
+      ".......knNkkkknk.......",
+      ".......knNk...k........",
+      ".......knNk............",
+      ".kkkkkkknNkkkkkkk......",
+      "kwwwwwwwnNdddddddk.....",
+      "kMMNNNNNnNNNNNMMk......",
+      "kmmNNDDDDDDDDNmmNk.....",
+      "kMnnnnnnNnnnnnnNNk.....",
+      "kMMMMmmmnmmnnnnNNk.....",
+      "knnnnnnnnnnNNNNNNk.....",
+      "kMMMMmmmmmmnnnnNNk.....",
+      "kMMMMmmmmmmnnnnNNk.....",
+      "kMMMMmmmmmmnnnnNNk.....",
+      "kMMMMmmmmmmnnnnNNk.....",
+      "kMMMMmmmmmmnnnnNNk.....",
+      "knnnnnnnnnnNNNNNNk.....",
+      "kMMMMmmmmmmnnnnNNkkk...",
+      "kMMMMmmmmmmnnnnNNyook..",
+      "kMMMMmmmmmmnnnnNNOOOk..",
+      "kMMMMmmmmmmnnnnNNkkyk..",
+      "kMMMMmmmmmmnnnnNNkkyk..",
+      "knnnnnnnnnnNNNNNNkkykk.",
+      ".kMnnkkkkkkkkMnnWyyyydk",
+      ".kMnnk......kMnnWwwwddk",
+      ".kNNNk......kNNNDDDDDDk",
+      "..kkk........kkkkkkkkk."
+     ],
+     "pal": {
+      "D": "#4a2e1c",
+      "M": "#e4e8ee",
+      "N": "#4a5060",
+      "O": "#8a5414",
+      "W": "#c89058",
+      "d": "#6e4628",
+      "k": "#20202c",
+      "m": "#a8b0bc",
+      "n": "#707888",
+      "o": "#c98420",
+      "w": "#9a6a3e",
+      "y": "#f2b63c"
+     }
+    },
+    {
+     "id": "bee-veil-stand",
+     "n": "양봉 모자 걸이",
+     "k": "장식",
+     "glow": 0,
+     "d": "나무 막대 위에 넓은 챙 밀짚모자와 그물 망사를 걸어 둔 걸이예요. 바람이 불면 망사가 살랑살랑 흔들려요.",
+     "fit": "벌통 옆, 길가",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "망사 뒤에 숨어 그물 너머로 고개만 빼꼼 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "양봉 모자 망사 뒤에 숨어 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "밀짚모자 꼭대기에 날아와 앉아 둘레를 둘러봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "양봉 모자 꼭대기에 날아와 앉아 둘레를 둘러봤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "모자 걸이를 툭 건드려 망사가 살랑이는 걸 구경해요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "양봉 모자 걸이를 툭 건드려 망사가 살랑이는 걸 구경했다."
+       ]
+      }
+     ],
+     "px": [
+      ".........k.........",
+      "......kkkSkkk......",
+      ".....kSSSssssk.....",
+      "....kSSSssssstk....",
+      "....kSssssssttk....",
+      "....ksssssttttk....",
+      ".kkkkssssttttTkkkk.",
+      "kssssVVVVVVVVVVsssk",
+      "kttttttttTttttttttk",
+      ".klhlhlhlTThlhlhlhk",
+      ".khlhlhlhwdlhlhlhlk",
+      ".klhlhlhlhlhlhlhlhk",
+      ".khlhlhlhlhlhlhlhlk",
+      "..khlhlhlhlhlhlhlk.",
+      "..klhlhlhlhlhlhlhk.",
+      "..khlhlhlhlhlhlhlk.",
+      "..klhlhlhlhlhlhlhk.",
+      ".kmmmmmmmmmmmmmmmmk",
+      "..kkkkkkkwdkkkkkkk.",
+      "........kwdk.......",
+      "........kwdk.......",
+      "........kwdk.......",
+      "........kwdk.......",
+      "........kwdk.......",
+      "........kwdk.......",
+      ".....kkkkwdkkkk....",
+      "....kWWWWWWWWddk...",
+      "....kDDDDDDDDDDk...",
+      ".....kkkkkkkkkk...."
+     ],
+     "pal": {
+      "D": "#4a2e1c",
+      "S": "#f0d690",
+      "T": "#7a5c2a",
+      "V": "#6c52a8",
+      "W": "#c89058",
+      "d": "#6e4628",
+      "h": "#7aa0b8",
+      "k": "#20202c",
+      "l": "#cfe6f2",
+      "m": "#a8b0bc",
+      "s": "#d4b062",
+      "t": "#a8843e",
+      "w": "#9a6a3e"
+     }
+    },
+    {
+     "id": "bee-comb-arch",
+     "n": "벌집 아치",
+     "k": "놀이",
+     "glow": 0,
+     "d": "육각 벌집 칸을 둥글게 이어 붙인 꿀색 아치예요. 군데군데 꿀이 차 있고 꼭대기에서 꿀 한 방울이 맺혀 있어요.",
+     "fit": "양봉장 입구, 길 위",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "벌집 아치 아래를 지나가며 꼭대기 꿀 방울을 올려다봐요",
+       "x": {
+        "m": "through peek"
+       },
+       "l": [
+        "벌집 아치 아래를 지나가며 꿀 방울을 올려다봤다.",
+        "벌집 아치를 이쪽에서 저쪽으로 지나갔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "아치를 타고 꼭대기까지 기어 올라가요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "벌집 아치를 타고 꼭대기까지 기어 올라갔다."
+       ]
+      },
+      {
+       "w": "벌레 타입",
+       "a": "벌집 칸에 얼굴을 대고 남은 꿀을 핥아 먹어요",
+       "x": {
+        "at": [
+         0.2,
+         0.75
+        ],
+        "an": "Eat"
+       },
+       "l": [
+        "벌집 아치 칸에 얼굴을 대고 남은 꿀을 핥아 먹었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "아치 둘레를 빙 돌다 꼭대기에 내려앉아요",
+       "x": {
+        "m": "circ fly",
+        "at": "top"
+       },
+       "l": [
+        "벌집 아치 둘레를 빙 돌다 꼭대기에 내려앉았다."
+       ]
+      }
+     ],
+     "px": [
+      "............kkk..............",
+      "........kkkkoook.kkk.........",
+      ".......kooooyyyykoook........",
+      "......koYYYoyyyyoyyyok.......",
+      ".....kkoYOooyyyYoyOookk......",
+      "....koooYYYooookoyyyoook.....",
+      "...koyyyoookkkk.koooYYYok....",
+      "...koyyyokk.kLLk.kkoYYYok....",
+      "...koyyyok.kykyk..koYYYok....",
+      "..kkkoook...k.k....koookkk...",
+      ".koookkk............kkkoook..",
+      "koyyyok..............koyyyok.",
+      "koyOook..............koyOook.",
+      "koyyyok..............koyyyok.",
+      ".koook................koook..",
+      ".koook.................koook.",
+      "koYYYok...............koyyyok",
+      "koYYYok...............koyyyok",
+      "koYYYok...............koyyyok",
+      "kYYook................kYYook.",
+      "kYyook................kYyook.",
+      "kYyook................kYyook.",
+      "kYyook................kYyook.",
+      "kOOOOk................kOOOOk.",
+      ".kkkk..................kkkk.."
+     ],
+     "pal": {
+      "L": "#dff2fa",
+      "O": "#8a5414",
+      "Y": "#ffe08a",
+      "k": "#20202c",
+      "o": "#c98420",
+      "y": "#f2b63c"
+     }
+    },
+    {
+     "id": "bee-flower-box",
+     "n": "꿀벌 꽃 상자",
+     "k": "꽃",
+     "glow": 0,
+     "d": "빨강·분홍·보라·하양·노랑 꽃을 빽빽이 심은 나무 꽃 상자예요. 꿀벌들이 꽃 사이를 바쁘게 오가요.",
+     "fit": "벌통 앞, 울타리 옆",
+     "acts": [
+      {
+       "w": "벌레·풀·페어리 타입",
+       "a": "꽃 사이에 얼굴을 묻고 꿀을 쪽쪽 빨아요",
+       "x": {
+        "at": "top",
+        "an": "Eat"
+       },
+       "l": [
+        "꿀벌 꽃 상자에 얼굴을 묻고 꽃꿀을 빨았다.",
+        "꽃 상자 꽃 사이에서 꿀을 찾았다."
+       ]
+      },
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "꽃에서 꽃으로 꿀벌처럼 옮겨 다녀요",
+       "x": {
+        "m": "flap walk"
+       },
+       "l": [
+        "꽃 상자 위를 꽃에서 꽃으로 날아다녔다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "꽃 상자에 물을 촉촉하게 뿌려 줘요",
+       "x": {
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "꽃 상자에 물을 촉촉하게 뿌려 줬다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "꽃 상자 앞에 앉아 꽃향기를 맡으며 눈을 감아요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "꽃 상자 앞에 앉아 꽃향기를 맡았다."
+       ]
+      }
+     ],
+     "px": [
+      "....................kk.....",
+      "...........kk......kLLk....",
+      "..........kLLk....kykyk....",
+      "...k.....kykyk....kk.k.....",
+      "..krk....kk.k....kpk....k..",
+      ".krfrk..kvk....kkpfpk..kvk.",
+      "..krRkkkvfvk..kykkpPkkkvfvk",
+      "..kGkkpkkvVkkkyOykGkkrkkvVk",
+      "..kGkpfpkGkkCkkyokGkrfrkGk.",
+      ".kgGkkpPkGkCfCkGkkGgkrRkGk.",
+      "..kGkkGkgGkkCckGkkGkkGkkGgk",
+      "..kGkkGkkGkkGkgGkkGkkGkkGk.",
+      ".kkGkkGgkGkkGkkGkkGkgGkkGk.",
+      "kWWWWWWWWWWWWgWWWWWWWWWWWdk",
+      "kWwwwwwdwwwwwwdwwwwwwdwwddk",
+      "kWwwwwwdwwwwwwdwwwwwwdwwddk",
+      "kdddddddddddddddddddddddddk",
+      "kWwwwwwdwwwwwwdwwwwwwdwwddk",
+      "kWwwwwwdwwwwwwdwwwwwwdwwddk",
+      "kWwwwwwdwwwwwwdwwwwwwdwwddk",
+      "kDDDDDDDDDDDDDDDDDDDDDDDDDk",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "C": "#f4ecd6",
+      "D": "#4a2e1c",
+      "G": "#3f7a34",
+      "L": "#dff2fa",
+      "O": "#8a5414",
+      "P": "#c46a92",
+      "R": "#b84448",
+      "V": "#6c52a8",
+      "W": "#c89058",
+      "c": "#d8ccae",
+      "d": "#6e4628",
+      "f": "#ffd84a",
+      "g": "#6aa84a",
+      "k": "#20202c",
+      "o": "#c98420",
+      "p": "#f2a0c0",
+      "r": "#e86a6a",
+      "v": "#9a7ad8",
+      "w": "#9a6a3e",
+      "y": "#f2b63c"
+     }
+    },
+    {
+     "id": "bee-dipper-sign",
+     "n": "꿀 막대 간판",
+     "k": "장식",
+     "glow": 0,
+     "d": "나무 기둥 팔에 커다란 꿀 막대 모양 간판을 매달았어요. 끝에서 꿀 한 방울이 똑 떨어질 듯 맺혀 있어요.",
+     "fit": "양봉장 입구",
+     "acts": [
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "간판을 매단 나무 팔 위에 날아와 앉아요",
+       "x": {
+        "at": [
+         0.55,
+         0.04
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "꿀 막대 간판 팔 위에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "꿀 막대 간판을 툭 쳐서 흔들흔들 흔들어요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "꿀 막대 간판을 툭 쳐서 흔들흔들 흔들었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "간판 아래 서서 떨어질 듯한 꿀 방울을 입 벌리고 기다려요",
+       "x": {
+        "at": [
+         0.6,
+         1
+        ],
+        "m": "peek"
+       },
+       "l": [
+        "꿀 막대 간판 아래서 꿀 방울이 떨어지길 입 벌리고 기다렸다."
+       ]
+      }
+     ],
+     "px": [
+      "...kk................",
+      "..kWdkkkkkkkkkkkkkkk.",
+      "..kdddddddddddddddddk",
+      "..kwdkkknkkkkkkkknkk.",
+      "..kwdk.knkkWwwk.knk..",
+      "..kwdk..kkYwddykkk...",
+      "..kwdk.kYYYYyyyyyk...",
+      "..kwdkkoooooooooook..",
+      "..kwdkYYYyyyyyyyyook.",
+      "..kwdkYYyyyyyyyyoook.",
+      "..kwdkoooooooooooook.",
+      "..kwdkyyyyyyyooooook.",
+      "..kwdkyyyyyyoooooOOk.",
+      "..kwdkkoooooooooOOk..",
+      "..kwdk.kyooooooOOk...",
+      "..kwdk..kkoooOOkk....",
+      "..kwdk....kkykk......",
+      "..kwdk.....kyk.......",
+      "..kwdk.....kYk.......",
+      "..kwdk......k........",
+      "..kwdk...............",
+      "..kwdk...............",
+      ".kkwdkk..............",
+      "kDDDDDDk.............",
+      ".kkkkkk.............."
+     ],
+     "pal": {
+      "D": "#4a2e1c",
+      "O": "#8a5414",
+      "W": "#c89058",
+      "Y": "#ffe08a",
+      "d": "#6e4628",
+      "k": "#20202c",
+      "n": "#707888",
+      "o": "#c98420",
+      "w": "#9a6a3e",
+      "y": "#f2b63c"
+     }
+    },
+    {
+     "id": "bee-wax-lantern",
+     "n": "밀랍 초 등불",
+     "k": "조명",
+     "glow": 1,
+     "d": "벌집 밀랍으로 만든 노란 초를 유리 등 안에 켜 둔 등불이에요. 밤이면 꿀빛 불빛이 은은하게 번져요.",
+     "fit": "벌통 옆, 길가",
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "등불 앞에서 불꽃을 살짝 보태 초를 더 밝게 켜요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "an": "Attack",
+        "fx": "glow"
+       },
+       "l": [
+        "밀랍 초 등불에 불꽃을 살짝 보태 더 밝게 켰다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "불빛 둘레를 빙빙 돌며 꿀빛 불빛을 쬐어요",
+       "x": {
+        "m": "circ",
+        "fx": "glow"
+       },
+       "l": [
+        "밀랍 초 등불 불빛 둘레를 빙빙 돌았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "등불 옆에 앉아 은은한 불빛을 쬐며 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "밀랍 초 등불 옆에서 은은한 불빛을 쬐며 졸았다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "등불에 다가갔다가 따뜻한 열기에 살짝 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "밀랍 초 등불에 다가갔다가 열기에 살짝 물러났다."
+       ]
+      }
+     ],
+     "px": [
+      "....kknnkk....",
+      "...kWWWWddk...",
+      ".kkkDDDDDDkkk.",
+      "kWWWWWWWWWWddk",
+      "kDDDDDDDDDDDDk",
+      ".kdlllllllhDk.",
+      ".kdlllllllhDk.",
+      ".kdlllYlllhDk.",
+      ".kdlllflllhDk.",
+      ".kdllFfFllhDk.",
+      ".kdlllDxllhDk.",
+      ".kdlllDlllhDk.",
+      ".kdllyyoolhDk.",
+      ".kdllyyoolhDk.",
+      ".kdllyooolhDk.",
+      ".kdllyyoolhDk.",
+      ".kdllyyoolhDk.",
+      ".kdllyyoolhDk.",
+      ".kdllyooolhDk.",
+      ".kdlloooolhDk.",
+      ".kdhhhhhhhhDk.",
+      "kWWWWWWWWWWddk",
+      "kWwwwwwwwwwddk",
+      "kDDDDDDDDDDDDk",
+      ".kkWWWWWWddkk.",
+      "..kDDDDDDDDk..",
+      "...kkkkkkkk..."
+     ],
+     "pal": {
+      "D": "#4a2e1c",
+      "F": "#ff8a2a",
+      "W": "#c89058",
+      "Y": "#ffe08a",
+      "d": "#6e4628",
+      "f": "#ffd84a",
+      "h": "#7aa0b8",
+      "k": "#20202c",
+      "l": "#cfe6f2",
+      "n": "#707888",
+      "o": "#c98420",
+      "w": "#9a6a3e",
+      "x": "#d8402a",
+      "y": "#f2b63c"
+     }
+    }
+   ]
+  },
+  {
    "at": 1797288492721,
    "theme": "숲속 꼬마 탐정 사무소",
    "note": "오늘은 숲속 꼬마 탐정 사무소예요! 간판·단서 게시판·잠복 나무통까지, 포켓몬들이 숨고 엿보고 추리하는 놀이를 많이 넣었어요. 책상 스탠드와 전화 부스는 밤에 불이 켜져요.",
