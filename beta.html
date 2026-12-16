@@ -8609,7 +8609,7 @@ async function permPaint() { if (!locH) return; const sec = $('#permSec'); if (!
   sec.querySelectorAll('.op-row[data-k]').forEach(r => { const k = r.dataset.k; r.hidden = !(k in (P || {})); r.querySelector('.op-sw').setAttribute('aria-checked', P?.[k] === 'ok' ? 'true' : 'false'); }); }
 if (locH) { document.addEventListener('visibilitychange', () => { if (!document.hidden) permPaint(); }); window.pokeLoc = () => permPaint(); addEventListener('DOMContentLoaded', permPaint); setTimeout(permPaint, 1500); }
 function wxGeo() { return new Promise(res => { if (!navigator.geolocation || localStorage.getItem('pk-wx-geo') === 'no' || !locOk) return res(null);
-  navigator.geolocation.getCurrentPosition(p => { wxAcc = +p.coords.accuracy || 0; res([p.coords.latitude, p.coords.longitude]); }, e => { if (e.code === 1) try { localStorage.setItem('pk-wx-geo', 'no'); } catch (x) {} res(null); }, { timeout: 8000, maximumAge: 3 * 3600e3, enableHighAccuracy: false }); }); }
+  navigator.geolocation.getCurrentPosition(p => { wxAcc = +p.coords.accuracy || 0; res([p.coords.latitude, p.coords.longitude]); }, e => { if (e.code === 1) try { localStorage.setItem('pk-wx-geo', 'no'); } catch (x) {} res(null); }, { timeout: 8000, maximumAge: 10 * 60e3, enableHighAccuracy: false }); }); }
 async function wxGet(la, lo, here) {
   const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${la.toFixed(2)}&longitude=${lo.toFixed(2)}&current=weather_code,precipitation&timezone=auto`, { cache: 'no-store' }); if (!r.ok) throw 0;
   const c = (await r.json()).current || {}; const w = wxOfCode(+c.weather_code || 0, +c.precipitation || 0);
@@ -8623,7 +8623,7 @@ async function fetchWx(force, maxAge = 30 * 60e3) {
     const first = ll0 ? wxGet(ll0[0], ll0[1], true).catch(() => {}) : null;
     const pos = await geo;
     const jmp = pos ? wxJump(pos, Date.now()) : false, sure = pos && !jmp && !(wxAcc > 1500);
-    if (pos && !jmp) { wxLL = pos; try { localStorage.setItem('pk-wx-ll', JSON.stringify(pos)); } catch (e) {} }
+    if (pos && !jmp) { wxLL = pos; try { localStorage.setItem('pk-wx-ll', JSON.stringify(pos)); localStorage.setItem('pk-wx-llt', String(Date.now())); } catch (e) {} }
     if (sure) { try { auArrive(pos); } catch (e) {} try { auEvLoad(); auEvArrive(pos); } catch (e) {} } try { evIco(); } catch (e) {}   // v22.15: 낯선 지역이면 새로운 지역! 알림창
     const far = !ll0 || (pos && (Math.abs(pos[0] - ll0[0]) > .05 || Math.abs(pos[1] - ll0[1]) > .06));
     await first;
@@ -16854,7 +16854,8 @@ const auEvD = (s, e) => Date.parse(s + (e ? 'T23:59:59+09:00' : 'T00:00:00+09:00
 function auEvLoad() { if (Date.now() - auEvT < 3 * 3600e3) return; auEvT = Date.now();
   fetch('config/spawn-ev.json?t=' + Math.floor(Date.now() / 3600e3), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => { if (!d || !Array.isArray(d.ev)) return;
     AU_EV = d.ev.filter(e => e && e.id && isFinite(e.la) && isFinite(e.lo) && isFinite(e.r) && e.from && e.to && Array.isArray(e.L)).map(e => ({ id: String(e.id), n: String(e.n || ''), la: +e.la, lo: +e.lo, r: Math.min(+e.r, 20000), a: auEvD(e.from), b: auEvD(e.to, 1), from: e.from, to: e.to, L: e.L.map(Number), q: Math.min(Math.max(+e.q || .3, 0), .6), why: String(e.why || e.n || ''), msg: String(e.msg || ''), at: String(e.at || '') }));
-    try { if (wxLL) auEvArrive(wxLL); } catch (e) {} try { evIco(); } catch (e) {} }).catch(() => { auEvT = 0; }); }
+    try { const L = evLL(); if (L && Date.now() - L.t < 3600e3) auEvArrive(L.ll); } catch (e) {} try { evIco(); } catch (e) {} }).catch(() => { auEvT = 0; }); }
+if (!VISIT && !/studio/.test(location.search)) setTimeout(() => { try { auEvLoad(); } catch (e) {} }, 0);   /* v29.33: 위치가 확실해지기 전에도 이벤트 목록을 받아 둠 (앱이 꺼진 동안 걸은 몫을 켤 때 받을 때도 이벤트 알이 나오게) */
 const auEvNow = (t = Date.now()) => AU_EV.filter(e => t >= e.a && t <= e.b);
 const auEvSp = e => [...new Set(e.L.filter(sp => SPECIES[sp] && !SP_OFF.has(sp) && !auLeg(sp)).map(sp => TIER[sp] ? sp : baseOf(sp)))];
 function auEvL(ll, rnd) { if (!auOk(ll)) return []; return auEvNow().filter(e => distM(ll, [e.la, e.lo]) <= e.r).flatMap(e => { const L = auEvSp(e), q = L.length ? 1 - (1 - e.q) ** (1 / L.length) : 0; return L.sort(rnd).map(sp => [sp, 1, `${e.why}이 느껴진다`, 1, q, 'ev:' + e.id]); }); }
@@ -16862,9 +16863,11 @@ function auEvArrive(ll) { if (!auOk(ll) || !bootOk || /studio/.test(location.sea
   const e = auEvNow().find(e => !S.evS.includes(e.id) && distM(ll, [e.la, e.lo]) <= e.r && auEvSp(e).length); if (!e) return;
   const go = n => { const nt = $('#noti'); if (document.body.classList.contains('gymMode') || notiOpen || document.hidden || (nt && !nt.hidden) || !$('#hatch')?.hidden) { if (n < 15) setTimeout(() => go(n + 1), 4000); return; } if (S.evS.includes(e.id)) return; S.evS.push(e.id); if (S.evS.length > 60) S.evS.splice(0, S.evS.length - 60); try { save(); } catch (x) {} auEvPop(e, ll).catch(() => {}); };
   setTimeout(() => go(0), 3500); }
-const evHere = () => { let ll = null; try { ll = wxLL; } catch (x) {} if (!auOk(ll) || !AU_EV) return null; let b = null, bd = 1e12; for (const e of auEvNow()) { const d = distM(ll, [e.la, e.lo]); if (d <= e.r && d < bd && auEvSp(e).length) { b = e; bd = d; } } return b; };   /* 겹치면 가까운 이벤트 */
+/* v29.33 경완 '이벤트 지역 들어온 것 같은데 왜 이벤트 표시 안 뜨지?': 알은 걷기 좌표(앱이 보낸 자리)로 이벤트 알이 나왔는데 깃발은 웹 위치(wxLL, 30분마다·3시간 묵은 값도 받음)만 봐서 안 뜸 → 걷기 좌표·웹 위치 중 더 최근 것 (evLL), 이벤트 목록은 켤 때 바로 받음 */
+const evLL = () => { let a = null, at = 0; try { a = wxLL; at = +localStorage.getItem('pk-wx-llt') || 0; } catch (x) {} const w = S.walkLL; if (w && auOk(w.ll) && (!auOk(a) || w.t > at)) return { ll: w.ll, t: w.t }; return auOk(a) ? { ll: a, t: at } : null; };
+const evHere = () => { const ll = evLL()?.ll; if (!auOk(ll) || !AU_EV) return null; let b = null, bd = 1e12; for (const e of auEvNow()) { const d = distM(ll, [e.la, e.lo]); if (d <= e.r && d < bd && auEvSp(e).length) { b = e; bd = d; } } return b; };   /* 겹치면 가까운 이벤트 */
 function evIco() { const b = $('#evIc'); if (!b) return; let e = null; try { e = evHere(); } catch (x) {} b.hidden = !e;
-  b.onclick = x => { x.stopPropagation(); x.preventDefault(); const nt = $('#noti'); if (notiOpen || (nt && !nt.hidden)) return; const e = evHere(); if (!e) { b.hidden = true; return; } auEvPop(e, wxLL, 1).catch(() => {}); }; }
+  b.onclick = x => { x.stopPropagation(); x.preventDefault(); const nt = $('#noti'); if (notiOpen || (nt && !nt.hidden)) return; const e = evHere(); if (!e) { b.hidden = true; return; } auEvPop(e, evLL()?.ll, 1).catch(() => {}); }; }
 setInterval(() => { try { evIco(); } catch (x) {} }, 60e3);
 async function auEvPop(e, ll, uo) {
   const L = auEvSp(e).slice(0, 5); await Promise.all(L.map(sp => ensureSprite(sp).catch(() => {})));
@@ -17160,10 +17163,11 @@ window.pokeRunWalk = (km, place, tags, la, lo) => {
   // 걷는 동안 이미 쌓은 만큼은 빼고 나머지만 알·짝꿍에 (앱이 꺼져 있던 동안 걸은 거리 등)
   const rest = km - S.fedPend; S.fedPend = Math.max(0, S.fedPend - km); if (rest > .005) { const n = Date.now(); feedKm(rest); noteFed(n, n, rest); }
   { const raw = String(tags || '').split(','), ct = catThemes(raw.find(k => k.startsWith('cat:'))); tags = ct.length ? ct : raw.filter(k => THEMES[k]); }   // v5.67 경완: 카카오 세부 종류가 게임 테마 낱말에 맞으면 그걸로
+  if (ll) S.walkLL = { ll, t: Date.now() };   /* v29.33: 이벤트 깃발이 걷기 좌표도 봄 (evLL) */
   if (place) { S.lastPlace = { n: String(place), tags, t: Date.now() }; if (ll) S.lastPlace.ll = ll; notePlace(place, tags, Date.now(), ll); }
   else { const lp = S.lastPlace; if (lp?.n && Date.now() - lp.t < 3 * 3600e3) { place = lp.n; tags = lp.tags || []; if (!ll && lp.ll) ll = lp.ll; } }   /* v27.44 경완 '왜 주운 곳 기록 없는 알이 있지? 애플워치로 주운 알인가?': 워치만으로 잰 거리(WatchWalk)·위치 이름 못 찾은 거리는 장소 없이 와서 '주운 곳 기록 없음' 알이 생김 → 3시간 안 마지막 장소로 (워치 운동 routePlace 와 같게) */
   const [ek, D] = retCap(km), got = ek > 0 ? collectEggs(ek, place || '', tags, null, ll) : []; if (D) D.n += got.length;
-  gotLog(got, '', place || '');   // v4.14 경완: 걸으며 주운 알은 '걸어서 ~km' 없이
+  try { evIco(); } catch (e) {} gotLog(got, '', place || '');   // v4.14 경완: 걸으며 주운 알은 '걸어서 ~km' 없이
   save(); renderRun(); return true;
 };
 // 아이폰 앱: 워치 런닝(watch), 또는 모션 기록에서 찾아낸 달리기(auto, 시작·끝 시각 포함)
