@@ -1,6 +1,977 @@
 {
  "days": [
   {
+   "at": 1797461270938,
+   "theme": "숲속 꼬마 정비소",
+   "note": "오늘은 숲속 꼬마 정비소예요! 타이어 더미·옛날 주유기·수리 중인 꼬마 자동차까지, 기름 냄새 나는 정비소 한 칸을 담았어요. 격투 타입은 밀고, 강철·전기 타입은 고치는 시늉을 하고, 주유기 등과 작업등은 밤에 노랗게 켜져요.",
+   "items": [
+    {
+     "id": "gar-tire-stack",
+     "n": "타이어 더미",
+     "k": "놀이",
+     "glow": 0,
+     "d": "검은 타이어 세 개를 차곡차곡 쌓은 더미예요. 맨 위 타이어는 위에서 내려다본 고리 모양이라 가운데 구멍이 보이고, 옆면엔 홈 무늬와 흰 페인트 표시를 넣었어요.",
+     "fit": "정비소 앞마당, 공구함 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "맨 위 타이어로 기어 올라가 고리 가운데 구멍에 쏙 웅크리고 낮잠을 자요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "an": "Sleep"
+       },
+       "l": [
+        "타이어 더미 꼭대기로 기어 올라가 구멍 속에 웅크리고 잠들었다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "타이어 더미를 주먹으로 퍽퍽 쳐서 튕겨 나오는 반동을 연습해요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "타이어 더미를 퍽퍽 쳐서 튕겨 나오는 반동을 연습했다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "맨 위 타이어 가장자리에 날아와 앉아 고무 냄새를 킁킁 맡아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "타이어 더미 위에 날아와 앉아 고무 냄새를 킁킁 맡았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "타이어 옆에 몸을 숨겼다가 고개만 빼꼼 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "타이어 더미 뒤에 숨었다가 고개만 빼꼼 내밀었다."
+       ]
+      }
+     ],
+     "px": [
+      ".....kkkkkkkkkkkk.....",
+      "...kkIIIIIHHHHHHHkk...",
+      "..kIIIIHHHHHHHGGGGGk..",
+      ".kIIHHHccIIIIccGGGGGk.",
+      "kIHHHHcIIIIIIIIIcGGGGk",
+      "kHHHHGIIIIIIIIIIGFFGGk",
+      ".kHGGGGIIIIIIIIFFFGGk.",
+      "..kGGGGGHHHHHHHFGGGk..",
+      ".kFFFGGGGGGGGGGGGFFFk.",
+      "kFGHGGHGGHGGHGGHGGHGHk",
+      "kFGHSSSSSHGGHGGHGGHGHk",
+      "kFGHGGHGGHGGHGGHGGHGHk",
+      "kFGHGGHGGHGGHGGHGGHGHk",
+      ".kIIIIIIIIIIIIIIIIIIk.",
+      ".kFFFFFFFFFFFFFFFFFFk.",
+      "kFGHGGHGGHGGHGGHGGHGHk",
+      "kFGHGGHGGHGGHSSSSSHGHk",
+      "kFGHGGHGGHGGHGGHGGHGHk",
+      "kFGHGGHGGHGGHGGHGGHGHk",
+      ".kIIIIIIIIIIIIIIIIIIk.",
+      "..kkkkkkkkkkkkkkkkkk..",
+      "......................"
+     ],
+     "pal": {
+      "F": "#7a7a88",
+      "G": "#56566a",
+      "H": "#3c3c4a",
+      "I": "#2c2c36",
+      "S": "#eef2f6",
+      "c": "#c8962a",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "gar-oil-drum",
+     "n": "빨간 드럼통",
+     "k": "놀이",
+     "glow": 0,
+     "d": "띠 두 줄이 둘러진 빨간 기름 드럼통이에요. 뚜껑엔 은색 마개가 있고, 가운데 노란 물방울 표시를 찍었어요.",
+     "fit": "주유기 옆, 정비소 벽 쪽",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "드럼통을 통통 두드려 둥둥 울리는 소리를 내요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "빨간 드럼통을 통통 두드려 둥둥 소리를 냈다.",
+        "드럼통을 북처럼 두드리며 장단을 맞췄다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "드럼통 뚜껑 위로 기어 올라가 마개 옆에 앉아 주변을 둘러봐요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "드럼통 뚜껑 위로 기어 올라가 앉아 주변을 둘러봤다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "드럼통에서 한 발짝 떨어져 조심조심 냄새만 맡고 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "드럼통 냄새를 조심조심 맡더니 한 발짝 물러났다."
+       ]
+      },
+      {
+       "w": "큰 포켓몬",
+       "a": "드럼통에 등을 기대고 앉아 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "빨간 드럼통에 등을 기대고 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      "....kkkkkkkk....",
+      "..kkEEDDDDEEkk..",
+      ".kDDDDDDDSTDDDk.",
+      "kBDDDDDDDTTDDDEk",
+      "kBBEEEDDDDEEEEEk",
+      "kBBAAABBBBDDDEEk",
+      "kBBAAABBBBDDDEEk",
+      "kBAAAAAAAAAAAADk",
+      "kEEEEEEEEEEEEEEk",
+      "kBBAAABbBBDDDEEk",
+      "kBBAAAbbbBDDDEEk",
+      "kBBAAAabbBDDDEEk",
+      "kBBAAAbbcBDDDEEk",
+      "kBAAAAAAAAAAAADk",
+      "kEEEEEEEEEEEEEEk",
+      "kBBAAABBBBDDDEEk",
+      "kBBAAABBBBDDDEEk",
+      "kBBAAABBBBDDDEEk",
+      "kBBAAABBBBDDDEEk",
+      "kBEEEEEEEEEEEEEk",
+      ".kEEEEEEEEEEEEk.",
+      "..kkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "A": "#f07a5a",
+      "B": "#d0483a",
+      "D": "#9c2e30",
+      "E": "#66202a",
+      "S": "#eef2f6",
+      "T": "#b8c2cc",
+      "a": "#fff0a0",
+      "b": "#f2c84a",
+      "c": "#c8962a",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "gar-gas-pump",
+     "n": "옛날 주유기",
+     "k": "놀이",
+     "glow": 1,
+     "d": "꼭대기에 둥근 유리 등을 단 옛날식 빨간 주유기예요. 숫자 창과 노란 띠가 있고, 옆 걸이에 노즐을 건 검은 호스가 늘어져 있어요. 밤엔 꼭대기 등이 노랗게 켜져요.",
+     "fit": "정비소 입구, 드럼통 옆",
+     "acts": [
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "꼭대기 유리 등 둘레를 빙빙 날며 불빛을 구경해요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "주유기 꼭대기 등 둘레를 빙빙 날며 불빛을 구경했다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "주유기 숫자 창 앞에 서서 찌릿 전기를 흘려 숫자를 빙글빙글 돌려요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "주유기 앞에서 찌릿 전기를 흘려 숫자 창을 빙글빙글 돌렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "옆에 늘어진 호스를 앞발로 툭툭 건드려 흔들어 봐요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "주유기 호스를 툭툭 건드려 흔들어 봤다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "유리 등 위에 날아와 앉아 따뜻한 불빛에 몸을 녹여요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "옛날 주유기 유리 등 위에 날아와 앉아 몸을 녹였다."
+       ]
+      }
+     ],
+     "px": [
+      ".....kkoobkk........",
+      "....kooobbblk.......",
+      "...koobbbblllk......",
+      "...kobbblllllk......",
+      "...kbbbllllllk......",
+      "...kbABBBBBBBk......",
+      "...kABBBBBBBBBk.....",
+      "...klllllLLllk......",
+      "....klllLlllk.......",
+      ".....kklllkk........",
+      "...kkkSVVVVVkkk.....",
+      "..kAAAAAAAAAAAAk....",
+      "..kABBBBBBBBBBDkkk..",
+      "..kABSSSSSSSSBDkVVk.",
+      "..kABSxhxhxhUBDSSUk.",
+      "..kABSVVVVVVUBDSUk..",
+      "..kABSxhxxhxUBDSVk..",
+      "..kABSVVVVVVVBDkIk..",
+      "..kABBBBBBBBBBDkkIk.",
+      "..kABBBBBBBBBBDkkIk.",
+      "..kAbbbbbbbbbbDk.kIk",
+      "..kAccccccccccDk.kIk",
+      "..kABBBBBBBBBBDk.kIk",
+      "..kABBBSSSSBBBDk.kIk",
+      "..kABBBSTTUBBBDkkIk.",
+      "..kABBBSVVVBBBDkkIk.",
+      "..kABBBBBBBBBBDkIk..",
+      "..kABBBBBBBBBBDIk...",
+      ".kSSSSSSSSSSSSSSk...",
+      ".kSVVVVVVVVVVVVVk...",
+      "..kkkkkkkkkkkkkk....",
+      "...................."
+     ],
+     "pal": {
+      "A": "#f07a5a",
+      "B": "#d0483a",
+      "D": "#9c2e30",
+      "I": "#2c2c36",
+      "L": "#fffbe0",
+      "S": "#eef2f6",
+      "T": "#b8c2cc",
+      "U": "#8590a0",
+      "V": "#5a6474",
+      "b": "#f2c84a",
+      "c": "#c8962a",
+      "h": "#26456e",
+      "k": "#20202c",
+      "l": "#ffe48a",
+      "o": "#f2a040",
+      "x": "#d4e4ee"
+     }
+    },
+    {
+     "id": "gar-tool-chest",
+     "n": "바퀴 공구함",
+     "k": "놀이",
+     "glow": 0,
+     "d": "은색 손잡이가 달린 서랍 네 칸짜리 빨간 공구함이에요. 위 뚜껑에 스패너 하나를 올려 두었고, 아래 작은 바퀴로 굴러다녀요.",
+     "fit": "작업대 옆",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "공구함을 두 손으로 밀어 바퀴를 드르륵 굴려요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "바퀴 공구함을 두 손으로 밀어 드르륵 굴렸다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "공구함 위로 올라가 스패너 옆에 앉아 서랍을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "공구함 위로 올라가 스패너 옆에 앉았다."
+       ]
+      },
+      {
+       "w": "강철 타입",
+       "a": "공구함 앞에 서서 서랍 속 공구에 비친 제 모습을 들여다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "공구함 앞에서 반짝이는 공구에 비친 제 모습을 들여다봤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "공구함 뒤에 숨었다가 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "바퀴 공구함 뒤에 숨었다가 옆으로 고개를 내밀었다."
+       ]
+      }
+     ],
+     "px": [
+      "........kSSSSSSk........",
+      ".kkkkkkkkSkkkkVkkkkkkkk.",
+      "kAASAAAAAAAASAAAAAAAAAAk",
+      "kABkTTTTTTTTUBBBBBBBBBDk",
+      "kAEEEEEEEEEEEEEEEEEEEEEk",
+      "kAEEEEEEEEEEEEEEEEEEEEDk",
+      "kABBBBBBSSSSSSSSBBBBBBDk",
+      "kABBBBBBUUUUUUUUBBBBBBVk",
+      "kAEEEEEEEEEEEEEEEEEEEEVk",
+      "kABBBBBBSSSSSSSSBBBBBBVk",
+      "kABBBBBBUUUUUUUUBBBBBBVk",
+      "kAEEEEEEEEEEEEEEEEEEEEVk",
+      "kABBBBBBSSSSSSSSBBBBBBDk",
+      "kABBBBBBUUUUUUUUBBBBBBDk",
+      "kAEEEEEEEEEEEEEEEEEEEEDk",
+      "kABBBBBBSSSSSSSSBBBBBBDk",
+      "kABBBBBBUUUUUUUUBBBBBBDk",
+      "kAEEEEEEEEEEEEEEEEEEEEEk",
+      ".kkIHkkkkkkkkkkkkkkIHkk.",
+      ".kIHGGk..........kIHGGk.",
+      ".kHGGGk..........kHGGGk.",
+      "..kGGk............kGGk.."
+     ],
+     "pal": {
+      "A": "#f07a5a",
+      "B": "#d0483a",
+      "D": "#9c2e30",
+      "E": "#66202a",
+      "G": "#56566a",
+      "H": "#3c3c4a",
+      "I": "#2c2c36",
+      "S": "#eef2f6",
+      "T": "#b8c2cc",
+      "U": "#8590a0",
+      "V": "#5a6474",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "gar-toy-car",
+     "n": "수리 중인 꼬마 자동차",
+     "k": "놀이",
+     "glow": 0,
+     "d": "보닛을 활짝 열고 받침대로 받쳐 둔 하늘색 꼬마 자동차예요. 열린 보닛 아래로 엔진이 살짝 보이고, 앞엔 노란 전조등, 뒤엔 빨간 미등이 있어요.",
+     "fit": "정비소 가운데, 타이어 더미 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "자동차 지붕 위로 올라가 앉아 운전하는 흉내를 내요",
+       "x": {
+        "at": [
+         0.45,
+         0.18
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "꼬마 자동차 지붕에 올라가 운전하는 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "자동차 뒤에 서서 힘껏 밀어 앞뒤로 들썩이게 해요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "꼬마 자동차를 힘껏 밀어 앞뒤로 들썩이게 했다."
+       ]
+      },
+      {
+       "w": "강철·전기 타입",
+       "a": "열린 보닛 앞에 서서 엔진을 들여다보며 고치는 시늉을 해요",
+       "x": {
+        "at": [
+         0.85,
+         0.5
+        ],
+        "m": "peek",
+        "an": "Attack"
+       },
+       "l": [
+        "열린 보닛 앞에서 엔진을 들여다보며 뚝딱뚝딱 고치는 시늉을 했다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "자동차 옆에 엎드려 바퀴 밑을 빼꼼 들여다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "꼬마 자동차 옆에 엎드려 바퀴 밑을 들여다봤다."
+       ]
+      }
+     ],
+     "px": [
+      "................................",
+      "................................",
+      "............................k...",
+      "........kkkkkkkkkkkkk......kek..",
+      ".......keeeeeeeeeeeeek...kkefk..",
+      ".......kefwSSSSfwSSSgk..keefk...",
+      ".......kefSxxxefSxxegVkkeffk....",
+      ".......kefSxxxefSxxegVkefkkk....",
+      ".......kefSxxxefSxxegVefUTkUkk..",
+      ".kkkkkkkefSfffffSfffgVVVVVVVVVk.",
+      "keeeeeeeehhhhhhhhhhhheeeeeeeeeek",
+      "kBfffffffffffffgfffffffffffffflk",
+      "kBffffffffffSSfgfffffffffffffflk",
+      "kSSfffIHfffffffgfffffffIHffffSSk",
+      "kSUfIIHHGGfffffgfffffIIHHGGffSUk",
+      "kSVfIHVUGGfffffgfffffIHVUGGffSVk",
+      "kehIHVUTTGGhhhhhhhhhIHVUTTGGhhhk",
+      ".kkHHUTTTFGkkkkkkkkkHHUTTTFGkkk.",
+      "...kGGTTFGk.........kGGTTFGk....",
+      "...kGGGFGGk.........kGGGFGGk....",
+      "....kkGGkk...........kkGGkk.....",
+      "......kk...............kk......."
+     ],
+     "pal": {
+      "B": "#d0483a",
+      "F": "#7a7a88",
+      "G": "#56566a",
+      "H": "#3c3c4a",
+      "I": "#2c2c36",
+      "S": "#eef2f6",
+      "T": "#b8c2cc",
+      "U": "#8590a0",
+      "V": "#5a6474",
+      "e": "#a8d8f4",
+      "f": "#5a98d4",
+      "g": "#3a6aa4",
+      "h": "#26456e",
+      "k": "#20202c",
+      "l": "#ffe48a",
+      "w": "#ffffff",
+      "x": "#d4e4ee"
+     }
+    },
+    {
+     "id": "gar-air-pump",
+     "n": "공기 주입기",
+     "k": "놀이",
+     "glow": 0,
+     "d": "노란 기둥 위에 둥근 압력계가 달린 타이어 공기 주입기예요. 옆엔 검은 호스가 둘둘 감겨 걸려 있고, 바늘은 빨간색이에요.",
+     "fit": "타이어 더미 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "호스 끝을 입에 물고 볼을 빵빵하게 부풀렸다가 푸 하고 뱉어요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "공기 주입기 호스를 물고 볼을 빵빵하게 부풀렸다가 푸 뱉었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "압력계 앞에 서서 바늘이 움직이는 걸 신기하게 올려다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "공기 주입기 압력계 바늘을 신기하게 올려다봤다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "주입기 꼭대기에 날아와 앉아 꼬리를 살랑거려요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "공기 주입기 꼭대기에 날아와 앉아 꼬리를 살랑였다."
+       ]
+      },
+      {
+       "w": "비행 타입",
+       "a": "호스에서 나오는 바람을 맞으며 날개를 활짝 펴고 깃털을 말려요",
+       "x": {
+        "m": "flap"
+       },
+       "l": [
+        "공기 주입기 바람을 맞으며 날개를 펴고 깃털을 말렸다."
+       ]
+      }
+     ],
+     "px": [
+      "................",
+      "................",
+      "...kkkkkkkkk....",
+      "..kaaaaaaaaak...",
+      "..kabUUxxbbck...",
+      "..kaUxxVSEbck...",
+      "..kaxxSSESbck...",
+      "..kaxVSESSbck...",
+      "..kaSSSSSSbcHk..",
+      "..kabSSSSbbckHk.",
+      "..kabbbbbbbckHk.",
+      "..kadddddddckkHk",
+      "..kaddddddddHHHk",
+      "...kkbabcdkHkkHk",
+      "....kbabcdkHkkHk",
+      "....kSSSSSkkHHHk",
+      "....kSgSgTk.kkHk",
+      "....kSUUUUk..kHk",
+      "....kbabcdk.kHk.",
+      "....kbabcdk.kHk.",
+      "....kbabcdk.kHk.",
+      "....kbabcdk.kTk.",
+      "....kbabcdk.kVk.",
+      "....kbabcdk..k..",
+      "....kbabcdk.....",
+      "...kkbabcdkk....",
+      "..kSSSSSSSSSk...",
+      "..kSVVVVVVVVk...",
+      "...kkkkkkkkk....",
+      "................"
+     ],
+     "pal": {
+      "E": "#66202a",
+      "H": "#3c3c4a",
+      "S": "#eef2f6",
+      "T": "#b8c2cc",
+      "U": "#8590a0",
+      "V": "#5a6474",
+      "a": "#fff0a0",
+      "b": "#f2c84a",
+      "c": "#c8962a",
+      "d": "#8a6418",
+      "g": "#3a6aa4",
+      "k": "#20202c",
+      "x": "#d4e4ee"
+     }
+    },
+    {
+     "id": "gar-wrench-sign",
+     "n": "스패너 간판",
+     "k": "쉼터",
+     "glow": 0,
+     "d": "나무 기둥 두 개에 판자를 댄 정비소 간판이에요. 판자 한가운데에 커다란 은색 스패너를 못으로 박아 두어 멀리서도 정비소인 걸 알 수 있어요.",
+     "fit": "정비소 입구 길가",
+     "acts": [
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "간판 기둥 꼭대기에 날아와 앉아 길 쪽을 내려다봐요",
+       "x": {
+        "at": [
+         0.22,
+         0
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "스패너 간판 기둥 꼭대기에 날아와 앉아 길을 내려다봤다."
+       ]
+      },
+      {
+       "w": "큰 포켓몬",
+       "a": "간판 기둥에 등을 기대고 앉아 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "스패너 간판에 등을 기대고 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "간판 앞에 서서 커다란 스패너를 따라 고개를 갸웃갸웃 기울여요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "간판 속 커다란 스패너를 보며 고개를 갸웃했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "간판 뒤로 쏙 들어가 숨었다가 옆으로 빼꼼 나와요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "스패너 간판 뒤에 숨었다가 옆으로 빼꼼 나왔다."
+       ]
+      }
+     ],
+     "px": [
+      "....kkk..........kkk....",
+      "...kYXZk........kYXZk...",
+      "...kXXZk........kXXZk...",
+      ".kkkXXZkkkkkkkkkkXXZkkk.",
+      "kWWWWWWWWWWWWWWWWWWWWWWk",
+      "kWVXXXXXXXXXXXXXXXXXXVYk",
+      "kWXXXXXXXXXXXXXXXXXXXXYk",
+      "kWYVUUTYYYYYYYYYYYVUYYYk",
+      "kWVUkkTTXXXXYXXXXVUUTXYk",
+      "kWUUkkTSSSSSSSSSVUTTTTYk",
+      "kWUTkkSTTTTTTTTTUTTVSTYk",
+      "kWXTTSTUUUUUUUUUUTTSTXYk",
+      "kWXXXXXXXXXXXXXXXXTTXXYk",
+      "kWYYYYYYYYYYYYYYYYYYYYYk",
+      "kWVXXXXXXXXXXXXXXXXXXVYk",
+      "kWZZZZZZZZZZZZZZZZZZZZZk",
+      ".kkkXXZkkkkkkkkkkXXZkkk.",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "...kXXZk........kXXZk...",
+      "....kkk..........kkk....",
+      "........................"
+     ],
+     "pal": {
+      "S": "#eef2f6",
+      "T": "#b8c2cc",
+      "U": "#8590a0",
+      "V": "#5a6474",
+      "W": "#e0b27a",
+      "X": "#c08850",
+      "Y": "#8e5e34",
+      "Z": "#5e3c22",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "gar-vise-bench",
+     "n": "바이스 작업대",
+     "k": "쉼터",
+     "glow": 0,
+     "d": "두꺼운 나무 상판 왼쪽에 은색 바이스를 달고 오른쪽에 망치를 올려 둔 작업대예요. 아래 선반엔 빨간 부품 상자가 놓여 있어요.",
+     "fit": "공구함 옆, 정비소 안쪽",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "작업대 아래 선반 칸에 쏙 들어가 부품 상자 옆에서 낮잠을 자요",
+       "x": {
+        "at": [
+         0.5,
+         0.72
+        ],
+        "an": "Sleep",
+        "back": true
+       },
+       "l": [
+        "작업대 아래 선반에 쏙 들어가 부품 상자 옆에서 잠들었다."
+       ]
+      },
+      {
+       "w": "격투·강철 타입",
+       "a": "작업대 앞에서 망치를 땅땅 두드리는 흉내를 내요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "바이스 작업대 앞에서 땅땅 망치질 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "바이스 손잡이 위에 날아와 앉아 균형을 잡아요",
+       "x": {
+        "at": [
+         0.25,
+         0.1
+        ],
+        "m": "fly wobble"
+       },
+       "l": [
+        "바이스 손잡이 위에 날아와 앉아 뒤뚱뒤뚱 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "작업대 옆에 서서 위에 놓인 공구를 하나하나 구경해요",
+       "x": {
+        "m": "peek"
+       },
+       "l": [
+        "바이스 작업대 위 공구를 하나하나 구경했다."
+       ]
+      }
+     ],
+     "px": [
+      "..............................",
+      "...kkk...kk...................",
+      "..kSSSk.kSSk.k................",
+      "..kSTUk.kSUkkSk.........kkkk..",
+      "..kSVVkkkSVkkTk........kSSSSk.",
+      "..kSTTTTTTUkkTk........kSTTUk.",
+      "..kSTTTTTTUVVTk...kkkkkkSTTUk.",
+      "..kSTTTTTTUkkTk..kWWWWWWSVVVk.",
+      ".kkSVVVVVVVkkTkkkkXXXXXXXXXkk.",
+      "kWWWWWWWWWWWWUWWWWWWWWWWWWWWWk",
+      "kWXXXXYXXXXXXYXXXXXXYXXXXXXXYk",
+      "kWZZZZZZZZZZZZZZZZZZZZZZZZZZZk",
+      ".kkXXZkkkkkkkkkkkkkkkkkkXXZkk.",
+      "..kXXZk........kkkkkkk.kXXZk..",
+      "..kXXZk.......kAAAAAAAkkXXZk..",
+      "..kXXZk.......kABSSSBDkkXXZk..",
+      "..kXXZkkkkkkkkkAEEEEEEkkXXZk..",
+      "..kWWWWWWWWWWWWWWWWWWWWWWWWk..",
+      "..kWZZZZZZZZZZZZZZZZZZZZZZZk..",
+      "..kXXZkkkkkkkkkkkkkkkkkkXXZk..",
+      "..kXXZk................kXXZk..",
+      "..kXXZk................kXXZk..",
+      "...kkk..................kkk...",
+      ".............................."
+     ],
+     "pal": {
+      "A": "#f07a5a",
+      "B": "#d0483a",
+      "D": "#9c2e30",
+      "E": "#66202a",
+      "S": "#eef2f6",
+      "T": "#b8c2cc",
+      "U": "#8590a0",
+      "V": "#5a6474",
+      "W": "#e0b27a",
+      "X": "#c08850",
+      "Y": "#8e5e34",
+      "Z": "#5e3c22",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "gar-wash-bucket",
+     "n": "세차 양동이",
+     "k": "놀이",
+     "glow": 0,
+     "d": "하얀 거품이 몽글몽글 넘치는 파란 세차 양동이예요. 은색 손잡이가 달려 있고, 옆에 노란 스펀지 하나를 기대 두었어요.",
+     "fit": "꼬마 자동차 옆, 연못 가까이",
+     "acts": [
+      {
+       "w": "물 타입",
+       "a": "양동이 거품 속에 머리를 쏙 넣었다가 거품 모자를 쓰고 나와요",
+       "x": {
+        "m": "peek",
+        "fx": "glow"
+       },
+       "l": [
+        "세차 양동이에 머리를 넣었다가 거품 모자를 쓰고 나왔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "스펀지를 들고 양동이 옆을 쓱쓱 닦는 흉내를 내요",
+       "x": {
+        "m": "walk"
+       },
+       "l": [
+        "노란 스펀지로 양동이 옆을 쓱쓱 닦는 흉내를 냈다."
+       ]
+      },
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "양동이 위를 맴돌며 날아오르는 비눗방울을 쫓아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "세차 양동이 위를 맴돌며 비눗방울을 쫓았다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "거품이 튈까 봐 양동이에 다가왔다가 화들짝 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "세차 양동이 거품이 튈까 봐 화들짝 피해 갔다."
+       ]
+      }
+     ],
+     "px": [
+      ".....kkkkkkkkk......",
+      "....kVVTTTTTVVk.....",
+      "...kVkkkkkkkkkVk....",
+      "..kVkkkxxxkkkkkVk...",
+      ".kVkxxxxwwxxwwkkVk..",
+      ".kVxxwxwwwxwwxxwVk..",
+      ".kewwwwwwwwwwwwwek..",
+      ".kggwwggwggwwwwwgk..",
+      "..kffeefffffgghhk...",
+      "..kffeefffffgghhkkk.",
+      "..kffeeSSSSSgghhaaak",
+      "..kffeeSSqSxgghhabck",
+      "..kffeeSTTTTgghhacck",
+      "..kffeefffffgghhabck",
+      "..kffeefffffgghhcbck",
+      "..kffeefffffgghhaddk",
+      "...kkkkkkkkkkkkkkkk.",
+      "...................."
+     ],
+     "pal": {
+      "S": "#eef2f6",
+      "T": "#b8c2cc",
+      "V": "#5a6474",
+      "a": "#fff0a0",
+      "b": "#f2c84a",
+      "c": "#c8962a",
+      "d": "#8a6418",
+      "e": "#a8d8f4",
+      "f": "#5a98d4",
+      "g": "#3a6aa4",
+      "h": "#26456e",
+      "k": "#20202c",
+      "q": "#6ab0e4",
+      "w": "#ffffff",
+      "x": "#d4e4ee"
+     }
+    },
+    {
+     "id": "gar-work-lamp",
+     "n": "삼발이 작업등",
+     "k": "쉼터",
+     "glow": 1,
+     "d": "세 다리 받침 위에 철망을 씌운 전구를 단 작업등이에요. 빨간 갓 아래 전구가 노랗게 빛나고, 검은 전선이 옆으로 늘어져 있어요. 밤엔 정비소를 환하게 밝혀요.",
+     "fit": "꼬마 자동차 옆, 작업대 옆",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "작업등 전구 높이에 떠서 불빛 둘레를 빙빙 돌아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "삼발이 작업등 불빛 둘레를 빙빙 날았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "작업등 아래에 앉아 따뜻한 불빛을 쬐며 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "작업등 따뜻한 불빛 아래에서 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "작업등 옆에서 찌릿 전기를 보내 전구를 번쩍 더 밝게 켜요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "작업등에 찌릿 전기를 보내 전구를 번쩍 밝혔다."
+       ]
+      },
+      {
+       "w": "고스트 타입",
+       "a": "작업등 뒤에서 스르르 사라졌다가 불빛 앞에 다시 나타나요",
+       "x": {
+        "m": "blink",
+        "back": true
+       },
+       "l": [
+        "작업등 뒤에서 스르르 사라졌다가 불빛 앞에 나타났다."
+       ]
+      }
+     ],
+     "px": [
+      "....kAAAAAAAk.....",
+      "....kDEEEEEEk.....",
+      "....koobVbllk.....",
+      "...koVbbbllVlk....",
+      "...koVbbVllVlk....",
+      "...kbVbllllVlk....",
+      "...kVVVVVVVVVk....",
+      "...kbVlllllVlk....",
+      "...klVllVLLVlk....",
+      "....kVllLLlVk.....",
+      ".....kllVllk......",
+      "......kkUVk.......",
+      ".......kUVk.......",
+      ".......kUVk.......",
+      ".......kTVk.......",
+      ".......kTVIk......",
+      ".......kTVkIk.....",
+      ".......kTVkIk.....",
+      ".......kTVkkIk....",
+      ".......kTVkkIk....",
+      ".......kTVk.kIk...",
+      ".......kTVk.kIk...",
+      ".......kTVk..kIk..",
+      ".......kTVk...kIk.",
+      "......kkTVkk..kIk.",
+      ".....kVVTVVVk..kIk",
+      "....kVkkUkkkVk.kIk",
+      "...kVk.kUk..kVk.k.",
+      "..kVk..kUk...kVk..",
+      "...k....k.....k..."
+     ],
+     "pal": {
+      "A": "#f07a5a",
+      "D": "#9c2e30",
+      "E": "#66202a",
+      "I": "#2c2c36",
+      "L": "#fffbe0",
+      "T": "#b8c2cc",
+      "U": "#8590a0",
+      "V": "#5a6474",
+      "b": "#f2c84a",
+      "k": "#20202c",
+      "l": "#ffe48a",
+      "o": "#f2a040"
+     }
+    }
+   ]
+  },
+  {
    "at": 1797374850881,
    "theme": "숲속 꼬마 양봉장",
    "note": "오늘은 숲속 꼬마 양봉장이에요! 층층 벌통·짚 벌통·꿀 채밀기까지 꿀 모으는 하루를 담았어요. 벌레·풀 타입이 꿀을 맛보고, 밀랍 초 등불은 밤에 꿀빛으로 켜져요.",
