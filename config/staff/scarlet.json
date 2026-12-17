@@ -1,6 +1,918 @@
 {
  "days": [
   {
+   "at": 1797547723322,
+   "theme": "숲속 꼬마 도자기 공방",
+   "note": "오늘은 숲속 꼬마 도자기 공방이에요! 장작불 일렁이는 흙가마부터 물레·달항아리·청자 매병·커다란 찻주전자까지 열 가지를 담았어요. 불꽃 타입은 가마 불을 키우고, 땅·물 타입은 진흙을 밟고, 날개 있는 작은 친구들은 굴뚝·국자·사발 탑 꼭대기에 앉아요. 흙가마는 밤에 주황빛으로 둘레를 밝혀요.",
+   "items": [
+    {
+     "id": "pot-kiln",
+     "n": "흙가마",
+     "k": "놀이",
+     "glow": 1,
+     "d": "둥근 벽돌 지붕에 굴뚝이 달린 작은 흙가마예요. 아치 입구 속에서 장작불이 일렁이고, 지붕 양쪽 작은 엿보기 구멍도 주황빛으로 반짝여요. 벽돌 줄눈은 한 단씩 엇갈리게 넣었어요.",
+     "fit": "공방 마당 한쪽, 장작더미 옆",
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "가마 입구 앞에 앉아 불을 쬐며 불길에 숨을 후 불어 넣어요",
+       "x": {
+        "at": "front",
+        "an": "Attack",
+        "fx": "glow"
+       },
+       "l": [
+        "흙가마 입구에 앉아 불길에 후 하고 숨을 불어 넣었다.",
+        "흙가마 불을 쬐며 불꽃을 더 세게 키웠다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "가마 옆벽에 등을 기대고 따끈한 벽돌 온기에 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "따끈한 흙가마 벽에 등을 기대고 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "굴뚝 꼭대기에 날아와 앉아 올라오는 따뜻한 바람에 깃털을 부풀려요",
+       "x": {
+        "at": [
+         0.7,
+         0.06
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "흙가마 굴뚝 위에 날아와 앉아 따뜻한 바람에 깃털을 부풀렸다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "가마 가까이 다가왔다가 뜨거운 열기에 놀라 뒤로 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "흙가마에 다가갔다가 뜨거운 열기에 화들짝 물러났다."
+       ]
+      }
+     ],
+     "px": [
+      "................kkkkk.......",
+      "...............kABBCDk......",
+      "...............kBCCDDk......",
+      "................kACDk.......",
+      "................kACDk.......",
+      "................kBCDk.......",
+      "................kABDk.......",
+      "............kkkkkABDk.......",
+      ".........kkkBBCCkBCDk.......",
+      ".......kkBAAAABBBBCDk.......",
+      "......kAABAAAABBBBBCCk......",
+      ".....kBBBLLBBBBCCCLLDDk.....",
+      "....kAABAMMABABBBCMMCCDk....",
+      "...kAAABAAAABABBBCBBCCDCk...",
+      "...kBBBBBBBBBCCCCCCCDDDDk...",
+      "..kAABAAAABJJJJJJBBBDCCCCk..",
+      ".kAAABAAAAJJJMMJJJBBDCCCCDk.",
+      ".kBBBBBBBJJJMMMMJJJCDDDDDDk.",
+      "kAABAAAABJJMMMMMMJJCCCCDCCCk",
+      "kAABAAABCJJMMLLMMJJCCCCDDDDk",
+      "kBBBBBCCCJNMMLLMMNJDDDDDDDDk",
+      "kBAAAACBBJNMMLLMMNJCCDCDDDDk",
+      "kBAAAACBBJNMMLLMMNJCCDCDDDDk",
+      "kBBBBBCCCNNMMLLMMNNDDDDDDDDk",
+      "kAAABABBBNNMMLLMMNNDCCCDDDDk",
+      "kAAABABBBNNMMLLMMNNDCCCDDDDk",
+      "kBFFFFFGGFFFFFFFFGGGGGGGGGGk",
+      "kBFEEEEFFFFFFFFFFGGGGGGGGGGk",
+      ".kEEEEEFFFFFFFFFFGGGGGGGGGGk",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "A": "#d08a5a",
+      "B": "#b06a42",
+      "C": "#8a4c30",
+      "D": "#633222",
+      "E": "#a49c90",
+      "F": "#847c72",
+      "G": "#645e58",
+      "J": "#2e1a18",
+      "L": "#ffe27a",
+      "M": "#f89a34",
+      "N": "#d84a28",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-wheel",
+     "n": "도자기 물레",
+     "k": "놀이",
+     "glow": 0,
+     "d": "나무 받침대 위에 회색 돌림판이 놓이고, 그 위에 빚다 만 진흙 그릇이 올라간 물레예요. 젖은 진흙은 윗면에 반들반들 물기를 넣어 막 돌리던 느낌을 살렸어요.",
+     "fit": "공방 작업대 옆, 진흙 통 곁",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "물레 앞에 서서 앞발로 진흙 그릇을 조물조물 빚어요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "도자기 물레 앞에서 진흙 그릇을 조물조물 빚었다.",
+        "도자기 물레를 돌리며 그릇 모양을 조금씩 다듬었다."
+       ]
+      },
+      {
+       "w": "땅 타입",
+       "a": "물레 옆에서 진흙을 한 줌 떠서 맛있다는 듯 냠냠 먹어요",
+       "x": {
+        "an": "Eat"
+       },
+       "l": [
+        "도자기 물레 옆에서 진흙을 한 줌 떠서 냠냠 먹었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "물레 받침대 위로 올라가 돌림판 둘레를 빙글빙글 따라 돌아요",
+       "x": {
+        "at": "top",
+        "m": "climb circ"
+       },
+       "l": [
+        "도자기 물레 위로 올라가 돌림판을 따라 빙글빙글 돌았다."
+       ]
+      },
+      {
+       "w": "에스퍼 타입",
+       "a": "물레 앞에서 염력으로 진흙 그릇을 살짝 띄워 빙그르 돌려요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "도자기 물레 앞에서 염력으로 진흙 그릇을 빙그르 돌렸다."
+       ]
+      }
+     ],
+     "px": [
+      ".......kkkkkkkk.......",
+      "......kIKKKKKKJk......",
+      "......kHHIIIJJk.......",
+      ".....kHHIHIJJJKk......",
+      ".....kHHHIJJJKKk......",
+      "...kkkkIIIJJKKkkkk....",
+      "..kEEEEJIJKKKKFFFFk...",
+      ".kkEEEEFFFGGGGGGGGkkk.",
+      "kAABGGGGGGGGGGGGGGBAAk",
+      "kAAABCCCCCCCCDDDDDCDDk",
+      "kAAAABBBBBBBBCCCCCCDDk",
+      ".kADkkkkkkkkkkkkkkADk.",
+      ".kADkkkkkkkkkkkkkkADk.",
+      ".kADkCCCCCCCCCCCCkADk.",
+      ".kADkkkkkkkkkkkkkkADk.",
+      ".kADk............kADk.",
+      ".kADk............kADk.",
+      "..kk..............kk.."
+     ],
+     "pal": {
+      "A": "#c99a62",
+      "B": "#a87a48",
+      "C": "#845c34",
+      "D": "#5e4024",
+      "E": "#b4b8c0",
+      "F": "#8a8e98",
+      "G": "#5e626c",
+      "H": "#d8a880",
+      "I": "#b8845c",
+      "J": "#946444",
+      "K": "#6a4630",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-moon-jar",
+     "n": "달항아리",
+     "k": "장식",
+     "glow": 0,
+     "d": "둥근 달처럼 배가 불룩한 하얀 항아리예요. 우윳빛 유약에 왼쪽 위 반짝임 한 점과 잔잔한 빙열(유약 금)을 넣었고, 입과 굽은 작게 줄여 달 모양이 돋보이게 했어요.",
+     "fit": "공방 마루 끝, 꽃밭 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "항아리 뒤에 쏙 숨었다가 옆으로 고개만 빼꼼 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "달항아리 뒤에 숨었다가 옆으로 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "항아리 입 위에 날아와 앉아 안을 들여다보며 고개를 갸웃해요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "달항아리 입에 날아와 앉아 안을 들여다보며 고개를 갸웃했다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "항아리 앞에 앉아 동그란 몸에 비친 제 얼굴을 신기하게 바라봐요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "달항아리에 비친 제 얼굴을 신기한 듯 바라봤다."
+       ]
+      },
+      {
+       "w": "노말·페어리 타입",
+       "a": "항아리를 꼭 끌어안고 매끈한 표면에 볼을 비비다 스르르 잠들어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "달항아리를 꼭 끌어안고 볼을 비비다 스르르 잠들었다."
+       ]
+      }
+     ],
+     "px": [
+      "........kkkkkk........",
+      ".......kADDDDCk.......",
+      ".....kkkAAABBCkkk.....",
+      "....kAAAAAAABBBBCk....",
+      "....kAAAAAABBBBCCk....",
+      "...kAAAAAAAABBBBBCk...",
+      "..kAAAEBAAABBBBBCCCk..",
+      ".kAAAEBAAABBBBBBCCCCk.",
+      ".kAAAEBAABBBBBBBCCCCk.",
+      "kAAAABAABBBBBBBCCCCCCk",
+      "kAAAAAABBBBBBBCCCCCCDk",
+      "kAAAAABBBBBBBCCCCCCDDk",
+      "kAAAABBBBBBBCCCCCCDDDk",
+      "kAAABBBBBBBCCCCCCDDDDk",
+      "kAABBBBBBBCCCCCCDDDDDk",
+      "kABBBBBBBCCCCCCDDDDDDk",
+      ".kBBBBBBCCCCCCDDDDDDk.",
+      "..kBBBBBCCCCCDDDDDDk..",
+      "..kBBBBCCCCCDDDDDDDk..",
+      "...kBBBCCCCDDDDDDDk...",
+      "....kBBBCCCDDDDDDk....",
+      ".....kkBCCCDDDDkk.....",
+      ".......kBCCDDDk.......",
+      "........kkkkkk........"
+     ],
+     "pal": {
+      "A": "#f6f0e2",
+      "B": "#e2d8c4",
+      "C": "#c4b8a2",
+      "D": "#9a8e7c",
+      "E": "#ffffff",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-celadon-vase",
+     "n": "청자 매병",
+     "k": "장식",
+     "glow": 0,
+     "d": "어깨가 넓고 굽으로 갈수록 날씬해지는 비취색 청자 매병이에요. 굽 둘레는 유약이 안 묻은 흙빛으로 남겼어요. 어깨에 흰 구름 띠를, 몸통엔 날아가는 학 세 마리를 흰 상감으로 박았어요.",
+     "fit": "공방 진열대 옆, 달항아리 곁",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "매병 둘레를 날갯짓하며 빙빙 돌다가 그려진 학 무늬를 따라 춤춰요",
+       "x": {
+        "m": "flap circ"
+       },
+       "l": [
+        "청자 매병 둘레를 날며 학 무늬를 따라 빙빙 춤췄다."
+       ]
+      },
+      {
+       "w": "풀·물 타입",
+       "a": "매병 앞에 서서 비취색 빛깔이 맘에 드는지 꼬리를 살랑살랑 흔들어요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "청자 매병의 비취색이 맘에 드는지 꼬리를 살랑살랑 흔들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "매병 뒤에 숨었다가 위로 고개를 쏙 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "청자 매병 뒤에 숨었다가 위로 고개를 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "매병 옆에 앉아 매끈한 유약에 등을 대고 쉬어요",
+       "x": {
+        "at": "under"
+       },
+       "l": [
+        "청자 매병에 등을 기대고 느긋하게 쉬었다."
+       ]
+      }
+     ],
+     "px": [
+      ".......kkkkkk.......",
+      "......kAADDBCk......",
+      ".......kBBCDk.......",
+      "......kkAABCkk......",
+      ".....kAAAABBBCk.....",
+      "....kAAAAAABBBCk....",
+      "...kAAAAAAABBBBCk...",
+      "..kAAAAAAAABBBBBCk..",
+      ".kAAAAAAAAABBBBBBCk.",
+      "kAAAAAABBBBBBBCCCCCk",
+      "kAABBBBBBCCCCCDDDDDk",
+      "kAABEBEBECECECEDEDDk",
+      ".kABBBBBBCCCCCDDDDk.",
+      ".kABBBBBBCCCCCDDDDk.",
+      ".kAABBBBEFCECCDDDDk.",
+      "..kABBBEBEECCDDDDk..",
+      "..kABBBBBECCCDDDDk..",
+      "..kAABBBBCCCCDDDDk..",
+      "...kABBBBCCCCDDDk...",
+      "...kABBBBCCCFEDDk...",
+      "...kABBBBCCCEDEDk...",
+      "....kAEBECCCCEDk....",
+      "....kABEBCCCDDDk....",
+      "....kABBBCCCDDDk....",
+      ".....kBEBCECDDk.....",
+      ".....kABFECCDDk.....",
+      ".....kABBBCCDDk.....",
+      "......kHHHHHHk......",
+      "......kGHHHHHk......",
+      ".......kkkkkk......."
+     ],
+     "pal": {
+      "A": "#a8d0b8",
+      "B": "#82b49c",
+      "C": "#5e927c",
+      "D": "#3e6a5a",
+      "E": "#f2f2ea",
+      "F": "#2c3436",
+      "G": "#a8907a",
+      "H": "#7a6654",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-dry-shelf",
+     "n": "그릇 말림 선반",
+     "k": "장식",
+     "glow": 0,
+     "d": "세 칸짜리 나무 선반에 아직 굽지 않은 회갈색 그릇들을 줄지어 말리는 선반이에요. 항아리·사발·잔 모양을 칸마다 섞어 놓았고, 선반 앞판은 밝은 윗면과 어두운 아랫면으로 두께를 살렸어요.",
+     "fit": "흙가마 옆, 볕 잘 드는 곳",
+     "acts": [
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "선반 꼭대기 가로대에 날아와 앉아 그릇들을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "그릇 말림 선반 꼭대기에 날아와 앉아 그릇들을 내려다봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "선반 아래 칸 그릇 사이에 숨었다가 옆으로 빼꼼 얼굴을 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "그릇 말림 선반 뒤에 숨었다가 빼꼼 얼굴을 내밀었다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "선반 앞에서 따뜻한 숨을 후후 불어 그릇이 빨리 마르게 도와줘요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "그릇 말림 선반 앞에서 따뜻한 숨을 불어 그릇을 말려 줬다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "선반 앞을 왔다 갔다 하며 마음에 드는 그릇을 골라 봐요",
+       "x": {
+        "m": "walk"
+       },
+       "l": [
+        "그릇 말림 선반 앞을 오가며 마음에 드는 그릇을 골라 봤다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kAAAAAAAAAAAAAAAAAAAAAAAAAAk",
+      "kBBBBBBBBBBBBBBBBBBBBBBBBBBk",
+      ".kADkkHHkkkkkkkkkkFHHGkkADk.",
+      ".kADkEFFGkEEHHFGkkEFGHkkADk.",
+      ".kADkFFGHkkFGHHk.kEFGHkkADk.",
+      ".kADkkGHkkkFGHHkkkFGHHkkADk.",
+      ".kAAAABBAAABBBBAAABBBBAAAAk.",
+      ".kCCCCCCCCCCCCCCCCCCCCCCCCk.",
+      ".kADkHHHkkkkkkkkkkkHHkkkADk.",
+      ".kADFEFFGkkkkkkkkkEEFGkkADk.",
+      ".kADFFFGHkEEHHHFGkFFGHkkADk.",
+      ".kADGFGHHkkFGGHHkkFFGHkkADk.",
+      ".kADkFHHkkkkFHHkkkkGHkkkADk.",
+      ".kAAABBBAAAABBBAAAABBAAAAAk.",
+      ".kCCCCCCCCCCCCCCCCCCCCCCCCk.",
+      ".kADkkkkkkkkkFHHGkkkkkkkADk.",
+      ".kADkEHHHHFkkEFGGkkkkkkkADk.",
+      ".kADkFFGGHHkkEFGGkEEHFGkADk.",
+      ".kADkkFGGHk.kEFGGkkFGHkkADk.",
+      ".kADkkFGHHkkkFGHHkkFGHkkADk.",
+      ".kAAAABBBBAAABBBBAABBBAAAAk.",
+      ".kCCCCCCCCCCCCCCCCCCCCCCCCk.",
+      ".kADkkkkkkkkkkkkkkkkkkkkADk.",
+      ".kADk..................kADk.",
+      ".kADk..................kADk.",
+      "..kk....................kk.."
+     ],
+     "pal": {
+      "A": "#c99a62",
+      "B": "#a87a48",
+      "C": "#845c34",
+      "D": "#5e4024",
+      "E": "#cdbba6",
+      "F": "#ad9a84",
+      "G": "#8a7866",
+      "H": "#665848",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-clay-tub",
+     "n": "진흙 반죽 통",
+     "k": "놀이",
+     "glow": 0,
+     "d": "반으로 자른 나무통에 질척한 진흙을 가득 채운 반죽 통이에요. 나무 쪽판 결과 쇠테 두 줄을 넣었고, 진흙 위엔 누가 밟고 간 발자국이 콕 찍혀 있어요.",
+     "fit": "도자기 물레 옆, 물 가까운 곳",
+     "acts": [
+      {
+       "w": "땅·물 타입",
+       "a": "통 위로 올라가 진흙을 꾹꾹 밟아 반죽해요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "fx": "swing"
+       },
+       "l": [
+        "진흙 반죽 통 위에서 진흙을 꾹꾹 밟아 반죽했다.",
+        "진흙 반죽 통에 올라가 발자국을 콕콕 찍었다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "통 앞에서 진흙 덩어리를 주먹으로 탕탕 두드려 공기를 빼요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "진흙 반죽 통을 탕탕 두드려 진흙 속 공기를 뺐다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "통 뒤에 숨었다가 진흙 묻은 얼굴로 고개를 쏙 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "진흙 반죽 통 뒤에 숨었다가 진흙 묻은 얼굴을 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "통 가장자리에 앞발을 걸치고 말랑한 진흙을 콕콕 찔러 봐요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "진흙 반죽 통에 앞발을 걸치고 말랑한 진흙을 콕콕 찔러 봤다."
+       ]
+      }
+     ],
+     "px": [
+      "....kkkkkkkkkkkkkkk....",
+      ".kkkIIIIIIIIIIIIIIIkkk.",
+      "kIIIIHHIKIIIIKHIHIIIIIk",
+      "kIIIIIIHIKIKIIIHIIIIIIk",
+      "kCBBJIIIIIKIKIIIIIIDDDk",
+      "kBAACBCDCCDCCDDDDDDDDDk",
+      "kEEEEEEFEEFEEGFFGFFGGGk",
+      "kBAABBBCBBCBBDCCDCCDDDk",
+      "kBAABBBCBBCBBDCCDCCDDDk",
+      "kBAABBBCBBCBBDCCDCCDDDk",
+      "kBAABBBCBBCBBDCCDCCDDDk",
+      "kBAABBBCBBCBCDCCDCCDDDk",
+      "kEEEEEEFEEFEFGFFGFFGGGk",
+      "kBAABBBCBBCBCDCCDCDDDDk",
+      "kCBBCCCDCCDDDDDDDDDDDDk",
+      ".kkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "A": "#c08a58",
+      "B": "#9c6c40",
+      "C": "#7a522e",
+      "D": "#563820",
+      "E": "#9aa0aa",
+      "F": "#6e7480",
+      "G": "#4c505a",
+      "H": "#b8906c",
+      "I": "#967050",
+      "J": "#76543a",
+      "K": "#563c28",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-glaze-pails",
+     "n": "유약 통 삼 형제",
+     "k": "장식",
+     "glow": 0,
+     "d": "파랑·하양·초록 유약을 담은 양철 통 세 개예요. 가운데 큰 통엔 국자가 꽂혀 있고, 통마다 유약이 흘러내린 자국을 한 줄씩 남겼어요.",
+     "fit": "물레와 가마 사이 작업 마당",
+     "acts": [
+      {
+       "w": "물 타입",
+       "a": "유약 통 앞에서 물을 살짝 뿜어 유약을 휘휘 저어 줘요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "유약 통에 물을 살짝 뿜어 유약을 휘휘 저어 줬다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "통 사이를 오가며 하나씩 킁킁 냄새를 맡다가 재채기를 해요",
+       "x": {
+        "m": "walk"
+       },
+       "l": [
+        "유약 통 사이를 오가며 킁킁 냄새를 맡다가 에취 재채기를 했다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "가운데 통에 꽂힌 국자 끝에 날아와 앉아 균형을 잡아요",
+       "x": {
+        "at": [
+         0.72,
+         0.08
+        ],
+        "m": "fly wobble"
+       },
+       "l": [
+        "유약 통 국자 끝에 날아와 앉아 아슬아슬 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "통 뒤에 몸을 숨겼다가 옆으로 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "유약 통 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      }
+     ],
+     "px": [
+      "....................k......",
+      "...................kIk.....",
+      "..................kIk......",
+      ".................kIk.......",
+      "................kIk........",
+      ".........kkkkkkkIkk........",
+      "........kAHHHHHHHHDk.......",
+      ".kkkkkkkkABCHCDDDDDkkkkkkk.",
+      "kAEEEEEEEBBCHDDDDDDFFFFFFDk",
+      ".kBCECDDDDABCBCCCDBCFDDDDDk",
+      ".kBCEDDDDDABBBCCDDCCFDDDDDk",
+      ".kABCBCCDDABBBCCDDABCCCCDDk",
+      ".kABBBCCDDABBBCCDDABBCCCDk.",
+      ".kABBBCCDDABBBCCDDABBCCCDk.",
+      ".kABBBCCDDABBBCCDDABBCCCDk.",
+      "..kABBCCDkkABBCCDkABBCCDDk.",
+      "..kBCCDDDkkBCCDDDkBBCDDDDk.",
+      "...kkkkkk..kkkkkk.kkkkkkk.."
+     ],
+     "pal": {
+      "A": "#d2d6dc",
+      "B": "#a6acb6",
+      "C": "#7c828e",
+      "D": "#565a66",
+      "E": "#4a7ac0",
+      "F": "#6aa86a",
+      "H": "#e8e2d4",
+      "I": "#a87a48",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-bowl-stack",
+     "n": "사발 탑",
+     "k": "놀이",
+     "glow": 0,
+     "d": "크고 작은 사발을 일곱 개 엎어 쌓은 탑이에요. 흰 사발과 푸른 무늬 사발을 번갈아 쌓아 줄무늬처럼 보이고, 사발마다 테두리 금빛 띠로 층을 구분했어요.",
+     "fit": "공방 진열대 앞, 그릇 선반 옆",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "사발 탑을 살짝 툭 쳐서 흔들리는 탑이 다시 서는지 지켜봐요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "사발 탑을 툭 쳤다가 흔들리는 탑을 조마조마 지켜봤다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "맨 위 사발에 날아와 앉아 아슬아슬하게 균형을 잡아요",
+       "x": {
+        "at": "top",
+        "m": "fly wobble"
+       },
+       "l": [
+        "사발 탑 꼭대기에 날아와 앉아 아슬아슬 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "에스퍼 타입",
+       "a": "사발 탑 옆에서 염력으로 맨 위 사발을 살짝 띄웠다 내려놓아요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "사발 탑의 맨 위 사발을 염력으로 띄웠다가 살며시 내려놓았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "사발 탑 둘레를 빙 돌며 사발이 몇 개인지 하나씩 세어 봐요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "사발 탑 둘레를 돌며 사발이 몇 개인지 하나씩 세어 봤다."
+       ]
+      }
+     ],
+     "px": [
+      ".....kkkkkkkk.....",
+      "....kIJJJJJJCk....",
+      "....kCCDDDDDDk....",
+      "....kkBCCDDDkk....",
+      "...kEJJJJJJJIHk...",
+      "....kGGHHHHHHk....",
+      "...kkkFGGHHHkkk...",
+      "..kAJIJJJJJJICCk..",
+      "...kCCCDDDDDDDk...",
+      "...kkBBCCDDDDkk...",
+      "..kIIJJJJJJJJIHk..",
+      "...kGGHHHHHHHHk...",
+      "..kkkFGGGHHHHkkk..",
+      ".kAJIJJJJJJJJICCk.",
+      "..kCCCDDDDDDDDDk..",
+      "..kkBBCCCDDDDDkk..",
+      ".kIIJJJJJJJJJJIHk.",
+      ".kGGGGHHHHHHHHHHk.",
+      ".kkFFFGGGHHHHHHkk.",
+      "kAJJJJJJJJJJJJJIDk",
+      ".kCCCDDDDDDDDDDDk.",
+      "..kBBCCCCDDDDDDk..",
+      "...kkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "A": "#f6f2e8",
+      "B": "#e0d8c8",
+      "C": "#c2b8a4",
+      "D": "#9a907e",
+      "E": "#8ab0d8",
+      "F": "#5e88b8",
+      "G": "#44689a",
+      "H": "#2e4a74",
+      "I": "#e8c070",
+      "J": "#b8903e",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-giant-teapot",
+     "n": "커다란 찻주전자",
+     "k": "놀이",
+     "glow": 0,
+     "d": "포켓몬이 숨을 수 있을 만큼 큰 갈색 찻주전자예요. 왼쪽 손잡이, 오른쪽 위로 솟은 주둥이, 뚜껑 꼭지까지 갖췄고, 몸통엔 크림색 띠와 하얀 꽃 두 송이를 그렸어요.",
+     "fit": "공방 찻자리, 꽃밭 옆",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "찻주전자 뒤에 쏙 숨었다가 뚜껑 위로 고개를 빼꼼 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "커다란 찻주전자 뒤에 숨었다가 뚜껑 위로 고개를 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "주둥이 끝 옆에 서서 물을 졸졸 뿜어 차를 따르는 시늉을 해요",
+       "x": {
+        "at": [
+         0.92,
+         0.4
+        ],
+        "m": "skill"
+       },
+       "l": [
+        "커다란 찻주전자 주둥이 옆에서 물을 졸졸 뿜어 차 따르는 시늉을 했다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "뚜껑 꼭지 위에 날아와 앉아 포근하게 깃털을 고르며 쉬어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "커다란 찻주전자 뚜껑 꼭지에 날아와 앉아 깃털을 골랐다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "찻주전자 배에 등을 기대고 앉아 따뜻한 차 냄새를 맡으며 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "커다란 찻주전자에 등을 기대고 차 냄새를 맡으며 꾸벅 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      "................kkkk................",
+      "...............kAABCk...............",
+      ".............kkkAABBkkk.............",
+      "..........kkkAAAAAABBBCkkk..........",
+      ".........kAABDCCCCCCCCCDCCk......kk.",
+      "........kAAAAAAAAAABBBBBBCCk....kBCk",
+      ".kkkkkkkAAAAAAAAAAABBBBBBBCCk..kBCk.",
+      "kAAAAAAAAAAAAAAAABBBBBBBBCCCCk.kBCk.",
+      "kBCkkkAAAAAAAAAABBBBBBBBCCCCCCkBCk..",
+      "kBCk.kAAAAAAAABBBBBBBBBCCCCCCCkBCk..",
+      "kBCk.kEEEEEEEEEEEEEEEFFFFFFFFFkBCk..",
+      "kBCk.kAAAAABBBBBBBBBCCCCCCCDDDBCk...",
+      "kBCk.kAAABBBBBBBBBCCCCCCCDDDDBBCk...",
+      "kBCk.kAABBBBBGBBBCCCCCCCDDDDDBBCk...",
+      "kBCk.kABBBBBGHGCCCCCCCGDDDDDBBCk....",
+      "kBCk..kBBBBBBGCCCCCCDGHGDDDDBBCk....",
+      "kBCk...kBBBBBCCCCCCDDDGDDDDDBBCk....",
+      "kBCkkkk.kBBBCCCCCCDDDDDDDDDkkkk.....",
+      "kCCCCCCk.kBBBCCCCCDDDDDDDDk.........",
+      ".kkkkkk...kBBBCCCCDDDDDDDk..........",
+      "...........kkBBCCCDDDDDkk...........",
+      ".............kkBCCDDDkk.............",
+      "..............kBCCDDDk..............",
+      "...............kkkkkk..............."
+     ],
+     "pal": {
+      "A": "#c48452",
+      "B": "#a0623a",
+      "C": "#7c462a",
+      "D": "#56301e",
+      "E": "#ecd8a8",
+      "F": "#c8b080",
+      "G": "#fff6ea",
+      "H": "#f0b040",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "pot-shard-bench",
+     "n": "조각 타일 벤치",
+     "k": "놀이",
+     "glow": 0,
+     "d": "깨진 그릇 조각을 모아 박은 낮은 돌 벤치예요. 파랑·초록·하양·빨강·노랑 조각이 흩어진 모자이크라 보기만 해도 알록달록하고, 앉는 윗면 가장자리에도 조각을 띄엄띄엄 박았어요.",
+     "fit": "공방 마당 가장자리, 꽃밭 앞",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "벤치 위로 올라가 나란히 앉아 다리를 달랑달랑 흔들어요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "조각 타일 벤치에 올라앉아 다리를 달랑달랑 흔들었다.",
+        "조각 타일 벤치에 앉아 느긋하게 해바라기를 했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "벤치 위에서 동그랗게 몸을 말고 따뜻해진 돌 위에서 낮잠을 자요",
+       "x": {
+        "at": "top",
+        "an": "Sleep"
+       },
+       "l": [
+        "조각 타일 벤치 위에 몸을 동그랗게 말고 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "바위·강철 타입",
+       "a": "벤치에 박힌 반짝이는 조각을 앞발로 톡톡 두드려 소리를 들어 봐요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "조각 타일 벤치의 반짝이는 조각을 톡톡 두드려 소리를 들어 봤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "벤치 끝에서 끝까지 걸으며 알록달록한 조각을 하나씩 구경해요",
+       "x": {
+        "m": "walk"
+       },
+       "l": [
+        "조각 타일 벤치를 따라 걸으며 알록달록한 조각을 구경했다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kAAAEGAAAEGAAAEGAAAEGAAAEGAAAABk",
+      "kAAAAAAAAAAAAAAAAAAAAAAAAAAAAABk",
+      "kABBBBIIEEBFFBIIEEEHHHBBBGGIIBDk",
+      "kABFFFIIEEBFFBIIEEEHHHBBBGGIIBDk",
+      "kABFFFIIEEBFFBBBBBBHHHIIIGGIIBDk",
+      "kABFFFBBBBBFFBBBBBBHHHIIIGGBBBDk",
+      "kABFFFBBBBBBBBBBBBBBBBBBBBBBBBDk",
+      "kABBBBBBBBBBBBBBBBBBBBBBBBBBBBDk",
+      "kACCCCCCCCCCCCCCCCCCCCCCCCCCCCDk",
+      "kADDDDDDDDDDDDDDDDDDDDDDDDDDDDDk",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "A": "#d8cfc0",
+      "B": "#bab0a0",
+      "C": "#968c7e",
+      "D": "#6e665c",
+      "E": "#4a7ac0",
+      "F": "#6aa86a",
+      "G": "#f4f0e6",
+      "H": "#c85a48",
+      "I": "#e8c050",
+      "k": "#20202c"
+     }
+    }
+   ]
+  },
+  {
    "at": 1797461270938,
    "theme": "숲속 꼬마 정비소",
    "note": "오늘은 숲속 꼬마 정비소예요! 타이어 더미·옛날 주유기·수리 중인 꼬마 자동차까지, 기름 냄새 나는 정비소 한 칸을 담았어요. 격투 타입은 밀고, 강철·전기 타입은 고치는 시늉을 하고, 주유기 등과 작업등은 밤에 노랗게 켜져요.",
