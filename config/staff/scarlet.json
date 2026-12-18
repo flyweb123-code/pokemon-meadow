@@ -1,6 +1,1043 @@
 {
  "days": [
   {
+   "at": 1797634113612,
+   "theme": "숲속 꼬마 방송국",
+   "note": "오늘은 숲속 꼬마 방송국이에요! 빨간 온에어 간판부터 스탠드 마이크·방송 카메라·스튜디오 조명·송신탑·날씨 지도판·브라운관 텔레비전까지 열 가지를 담았어요. 전기 타입은 간판·송신탑·텔레비전 불을 켜고, 날개 있는 작은 친구들은 안테나와 간판 꼭대기에 앉아요. 간판·조명·송신탑·텔레비전은 밤에 둘레를 밝히고, 슬레이트 막대는 경첩에서 딱딱 흔들려요.",
+   "items": [
+    {
+     "id": "bc-onair-sign",
+     "n": "온에어 간판",
+     "k": "놀이",
+     "glow": 1,
+     "d": "은색 틀 안에 빨간 불빛 판이 들어간 방송 중 간판이에요. 크림색 글씨로 ON AIR를 또박또박 찍고, 기둥과 묵직한 받침은 금속 하이라이트 한 줄로 살렸어요. 밤에는 빨간 빛이 은은하게 번져요.",
+     "fit": "방송국 입구, 마이크와 카메라 사이",
+     "acts": [
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "간판 꼭대기에 날아와 앉아 빨간 불빛을 등지고 의젓하게 서 있어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "온에어 간판 위에 날아와 앉아 의젓하게 자리를 지켰다.",
+        "온에어 간판 꼭대기에 앉아 방송 시작을 기다렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "간판 앞에 서서 빨간 불이 켜진 글씨를 신기한 듯 올려다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "온에어 간판의 빨간 불빛을 신기한 듯 올려다봤다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "간판 옆에서 찌릿 전기를 흘려 불빛을 더 환하게 깜박여요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "온에어 간판에 찌릿 전기를 흘려 불빛을 반짝 키웠다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "간판 기둥에 등을 기대고 방송이 끝나길 기다리다 꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "온에어 간판 기둥에 기대 방송을 기다리다 꾸벅 졸았다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkk.",
+      "kGGGGGGGGGGGGGGGGGGGGGIk",
+      "kGSSSSSSSSSSSSSSSSSSSNIk",
+      "kGRRRRRRRRRRRRRRRRRRRNIk",
+      "kGRLLLRLLRRRRLRRLRLLRNIk",
+      "kGRLRLRLRLRRLRLRLRLRLNIk",
+      "kGRLRLRLRLRRLLLRLRLLRNIk",
+      "kGRLRLRLRLRRLRLRLRLRLNIk",
+      "kGRLLLRLRLRRLRLRLRLRLNIk",
+      "kGRRRRRRRRRRRRRRRRRRRNIk",
+      "kGNNNNNNNNNNNNNNNNNNNNIk",
+      "kJJJJJJJJJJJJJJJJJJJJJJk",
+      ".kkkkkkkIIHGHIIIkkkkkkk.",
+      "........kkHGHIkk........",
+      ".........kHGHIk.........",
+      ".........kHGHIk.........",
+      ".........kHGHIk.........",
+      ".........kHGHIk.........",
+      ".........kHGHIk.........",
+      ".........kHGHIk.........",
+      ".........kHGHIk.........",
+      "......kkkkHGHIkkkk......",
+      ".....kPPPPPPPPPPPQk.....",
+      ".....kPQQQQQQQQQQQk.....",
+      ".....kTTTTTTTTTTTTk.....",
+      "......kkkkkkkkkkkk......",
+      "........................"
+     ],
+     "pal": {
+      "G": "#d8d4dc",
+      "H": "#a8a4b0",
+      "I": "#7c7888",
+      "J": "#58546a",
+      "R": "#e0503c",
+      "S": "#f07a5a",
+      "N": "#b03a2e",
+      "L": "#fff2c8",
+      "P": "#6e6a78",
+      "Q": "#4e4a5a",
+      "T": "#383444",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "bc-mic-stand",
+     "n": "스탠드 마이크",
+     "k": "놀이",
+     "d": "둥근 그물망 머리에 금빛 띠를 두른 옛날 스탠드 마이크예요. 그물망은 한 칸씩 엇갈려 찍어 촘촘한 느낌을 냈고, 손잡이엔 작은 빨간 녹음 불을 달았어요.",
+     "fit": "무대 가운데, 온에어 간판 앞",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "마이크 앞에 서서 목청껏 노래를 불러요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "스탠드 마이크 앞에서 목청껏 노래를 불렀다.",
+        "스탠드 마이크에 대고 오늘의 소식을 또박또박 전했다."
+       ]
+      },
+      {
+       "w": "노말·페어리 타입",
+       "a": "마이크 앞에서 귀여운 목소리로 울음소리를 길게 뽑아요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "스탠드 마이크 앞에서 울음소리를 길게 뽑아 모두를 놀라게 했다."
+       ]
+      },
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "마이크 머리 위에 날아와 앉아 그물망을 콕콕 쪼아 봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "스탠드 마이크 머리 위에 날아와 앉아 그물망을 콕콕 쪼았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "마이크 뒤에 숨었다가 옆으로 고개만 빼꼼 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "스탠드 마이크 뒤에 숨었다가 고개만 빼꼼 내밀었다."
+       ]
+      }
+     ],
+     "px": [
+      "......kkk.......",
+      ".....kAAAk......",
+      "....kAWACBk.....",
+      "...kAWACBCCk....",
+      "...kAACBCCDk....",
+      "...kBCBCCDCk....",
+      "...kCBCCDCDk....",
+      "...kBCCDCDDk....",
+      "....kCDCDDk.....",
+      ".....kCDDkk.....",
+      "....kEEEEEEk....",
+      "....kFFFFFFk....",
+      ".....kIHIJk.....",
+      ".....kIHRJk.....",
+      ".....kIHNJk.....",
+      ".....kIHIJk.....",
+      ".....kIHIJk.....",
+      "......kACk......",
+      "......kACk......",
+      "......kACk......",
+      "......kACk......",
+      "......kACk......",
+      "......kACk......",
+      "......kACk......",
+      "......kACk......",
+      "......kACk......",
+      "......kACk......",
+      "....kkkACkkk....",
+      "..kkBAAABBBBkk..",
+      ".kCBBCCCCCCCCCk.",
+      "..kDDDDDDDDDDk..",
+      "...kkkkkkkkkk..."
+     ],
+     "pal": {
+      "A": "#e8e8ee",
+      "B": "#b8b8c6",
+      "C": "#8a8a9c",
+      "D": "#5e5e72",
+      "W": "#ffffff",
+      "E": "#d8b25a",
+      "F": "#b08a3a",
+      "G": "#806228",
+      "H": "#5a5a6c",
+      "I": "#44444f",
+      "J": "#33333e",
+      "M": "#28282f",
+      "R": "#ff5a4a",
+      "N": "#c03a30",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "bc-tv-camera",
+     "n": "방송 카메라",
+     "k": "놀이",
+     "d": "파란 몸통에 노란 줄을 두른 커다란 방송 카메라예요. 앞쪽 렌즈엔 하늘빛 반사 두 칸을, 위에는 뷰파인더와 빨간 촬영 불을 달고, 세 발 삼각대와 뒤로 뻗은 손잡이까지 그렸어요.",
+     "fit": "무대 맞은편, 조명 옆",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "카메라 렌즈 앞에 서서 이리저리 포즈를 잡아요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "방송 카메라 앞에서 이리저리 멋진 포즈를 잡았다.",
+        "방송 카메라 렌즈를 보며 활짝 웃어 보였다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "카메라 뒤로 돌아가 뷰파인더로 친구들을 몰래 찍어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "방송 카메라 뒤에 숨어 뷰파인더로 친구들을 몰래 찍었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "카메라 몸통 위에 날아와 앉아 렌즈 쪽을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "방송 카메라 위에 날아와 앉아 렌즈 쪽을 내려다봤다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "삼각대 손잡이를 잡고 카메라를 영차 돌려 방향을 바꿔요",
+       "x": {
+        "m": "push"
+       },
+       "l": [
+        "방송 카메라 손잡이를 잡고 영차 방향을 돌렸다."
+       ]
+      }
+     ],
+     "px": [
+      ".................kkkkkkk......",
+      "................kAAAAAACk.....",
+      ".........kkkkkkkkAVMMMMCk.....",
+      "........kRCCCCCCkAMMMMMCk.....",
+      ".......kkRCkkkkCkDDDDDDDk.....",
+      "..kkkkkAAAAAAAAAAAAAAAACk.....",
+      ".kEEEEEEAAAAAAAAAAAAAAACkk....",
+      "kMMEEEEEBBBBBBBBBBBBBBBCBCk...",
+      "kVWFFFFFBBBBBBBBBBBBBBBCCCk...",
+      "kMMFFFFFBBBBBBBBBBBBBBBCCCk...",
+      "kMMFFFFFYYYYYYYYYYYYYYYCCCk...",
+      "kMMGGGGGZZZZZZZZZZZZZZZCCCk...",
+      "kGGGGGGGBBBBBBBBBBBBBBBCCCk...",
+      ".kHHHHHHBBBBBBBBBBBBBBBCkk....",
+      "..kkkkkDDDDDDDDDDDDDDDDDk.....",
+      ".......kkkkkEEEEEEEEkkkk......",
+      "...........kGGGGGGGFFk........",
+      "............kkFFGGGkkFkkk.....",
+      "............kFFEGkGGkkFFFk....",
+      "............kFFEGkGGk.kkkFkk..",
+      "...........kFFkEGkkGGk...kFFk.",
+      "..........kFFkkEGkkGGk....kk..",
+      ".........kFFk.kEGk.kGGk.......",
+      ".........kFFk.kHHk..kGGk......",
+      "........kFFk..kHHk..kGGk......",
+      ".......kFFk...kHHk...kGGk.....",
+      ".......kFFk...kHHk...kGGk.....",
+      "......kFFk.....kk.....kGGk....",
+      ".......kk..............kk....."
+     ],
+     "pal": {
+      "A": "#6a8ab0",
+      "B": "#4c6a90",
+      "C": "#3a5274",
+      "D": "#2a3c58",
+      "Y": "#f0c040",
+      "Z": "#c89428",
+      "E": "#a8a8b4",
+      "F": "#808090",
+      "G": "#5c5c6c",
+      "H": "#404050",
+      "M": "#1c2430",
+      "V": "#7ac0e8",
+      "W": "#d8f0ff",
+      "R": "#ff4a3a",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "bc-spotlight",
+     "n": "스튜디오 조명",
+     "k": "놀이",
+     "glow": 1,
+     "d": "회색 금속 통에 둥근 노란 렌즈가 달린 스튜디오 조명이에요. 렌즈는 가운데가 밝고 가장자리로 갈수록 주황이 되게 4단계로 칠했고, 양옆 반사판과 U자 받침, 삼각대를 달았어요. 밤에는 둘레를 환하게 밝혀요.",
+     "fit": "무대 옆, 카메라 맞은편",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "조명 앞에 서서 쏟아지는 빛을 받으며 주인공처럼 뽐내요",
+       "x": {
+        "at": "front",
+        "fx": "glow"
+       },
+       "l": [
+        "스튜디오 조명 불빛 아래서 주인공처럼 가슴을 폈다.",
+        "스튜디오 조명을 받으며 멋지게 한 바퀴 돌았다."
+       ]
+      },
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "조명 둘레를 빙글빙글 날며 빛에 비친 날개를 반짝여요",
+       "x": {
+        "m": "flap circ",
+        "fx": "glow"
+       },
+       "l": [
+        "스튜디오 조명 둘레를 빙글빙글 날며 날개를 반짝였다."
+       ]
+      },
+      {
+       "w": "불꽃·전기 타입",
+       "a": "조명 옆에서 기술을 써서 렌즈 빛을 번쩍 키워요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "스튜디오 조명 옆에서 기술을 써 불빛을 번쩍 키웠다."
+       ]
+      },
+      {
+       "w": "고스트 타입",
+       "a": "조명 뒤로 스르르 사라졌다가 빛 속에서 불쑥 나타나요",
+       "x": {
+        "m": "blink",
+        "back": true
+       },
+       "l": [
+        "스튜디오 조명 뒤로 스르르 사라졌다가 빛 속에서 불쑥 나타났다."
+       ]
+      }
+     ],
+     "px": [
+      ".....kGGGGGGGGGGk.....",
+      "....kHHHHHHHHHHHHk....",
+      "..kkGGGGGGGGGGGGGIk...",
+      ".kIkGHHHHHLHHHHHHIkk..",
+      ".kHIGHHHLLLYYHHHHIIJk.",
+      ".kHIGHHLWWYYYYHHHIIJk.",
+      ".kHIGHLLWYYYYYOHHIIJk.",
+      ".kHIGHLYYYYYOOOHHIIJk.",
+      ".kHIGHYYYYYOOOOHHIIJk.",
+      ".kHIGHYYYYOOOQQHHIIJk.",
+      ".kHIGHHYOOOOQQHHHIIJk.",
+      ".kHIGHHHOOOQQHHHHIIJk.",
+      ".kHIGHHHHHQHHHHHHIIJk.",
+      "..kkGHHHHHHHHHHHHIkk..",
+      "..kJJJJJJJJJJJJJJJJk..",
+      "..kJkkkkkkkkkkkkkkJk..",
+      "..kJkkkkkkkkkkkkkkJk..",
+      "..kGGGGGGGGGGGGGGGGk..",
+      "..kPPPPPPPPPPPPPPPPk..",
+      "...kkkkkkkGIkkkkkkk...",
+      ".........kGIk.........",
+      ".........kGIk.........",
+      ".........kGIk.........",
+      ".........kGIk.........",
+      ".........kGIk.........",
+      "........kkIJJkk.......",
+      ".......kIIPPJJJk......",
+      ".....kkIIkPPkkJJkk....",
+      "....kIIIkkPPk.kJJJk...",
+      "...kIIkk.kPPk..kkJJk..",
+      "....kk....kk.....kk..."
+     ],
+     "pal": {
+      "G": "#c8c4cc",
+      "H": "#8c8896",
+      "I": "#625e6e",
+      "J": "#45424f",
+      "P": "#34313c",
+      "L": "#fff8d8",
+      "Y": "#ffe478",
+      "O": "#f8b040",
+      "Q": "#d0802c",
+      "W": "#ffffff",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "bc-antenna-tower",
+     "n": "송신탑",
+     "k": "놀이",
+     "glow": 1,
+     "d": "빨강·하양 줄무늬 다리에 X자 철골을 엮은 작은 송신탑이에요. 꼭대기엔 깜박이는 경고등, 가운데엔 작은 접시 안테나와 노란 신호등, 아래엔 콘크리트 받침을 그렸어요. 밤엔 꼭대기 불빛이 둘레를 밝혀요.",
+     "fit": "방송국 뒤편, 넓은 풀밭",
+     "acts": [
+      {
+       "w": "작은 날갯짓하는 포켓몬",
+       "a": "송신탑 꼭대기까지 날아올라 경고등 옆에 앉아 마을을 내려다봐요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "송신탑 꼭대기에 날아올라 마을을 내려다봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "철골 사다리를 타고 영차영차 가운데 발판까지 올라가요",
+       "x": {
+        "at": [
+         0.5,
+         0.4
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "송신탑 철골을 타고 영차영차 가운데 발판까지 올라갔다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "송신탑 아래에서 전기를 쏘아 올려 꼭대기 불을 번쩍 켜요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "송신탑에 전기를 쏘아 올려 꼭대기 불을 번쩍 켰다.",
+        "송신탑 아래서 찌릿찌릿 신호를 멀리 보냈다."
+       ]
+      },
+      {
+       "w": "나는 포켓몬",
+       "a": "송신탑 둘레를 빙빙 돌며 전파를 따라 날아요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "송신탑 둘레를 빙빙 돌며 전파를 따라 날았다."
+       ]
+      }
+     ],
+     "px": [
+      ".......kLOk.......",
+      ".......kGSk.......",
+      ".......kGSk.......",
+      ".......kGSk.......",
+      "......kGGSGk......",
+      "......kWWWwk......",
+      "......kWWWwk......",
+      "......kWwWwk......",
+      ".....kRrSSRrk.....",
+      ".....kRrSSRrk.kk..",
+      ".....kRrSSRrkkLLk.",
+      ".....kRrSSRrkkLOk.",
+      "....kkWSkkSwkkkk..",
+      "...kGGGGGGGGGGk...",
+      "..kGHHHHHHHHHHk...",
+      ".kGHHWwkSSkWwk....",
+      ".kGHSRrkSSkRrk....",
+      ".kHSSSrkSSkRrk....",
+      ".kHSTrkSkkSRrk....",
+      "..kTRrSk..kSRrk...",
+      "...kWwSk..kSWwk...",
+      "...kWwkSkkSkWwk...",
+      "...kWwkkSSkkWwk...",
+      "...kWwkSkkSkWwk...",
+      "..kRrkSk..kSkRrk..",
+      "..kRrSk....kSRrk..",
+      "..kRrSkk..kkSRrk..",
+      "..kRrkSSkkSSkRrk..",
+      "..kWwkkkSSkkkWwk..",
+      ".kWwkkkSkkSkkkWwk.",
+      ".kWwkSSk..kSSkWwk.",
+      ".kWwSkkkkkkkkSWwk.",
+      "kGGGGGGGGGGGGGGGSk",
+      "kGHHHHHHHHHHHHHHSk",
+      "kTTTTTTTTTTTTTTTTk",
+      ".kkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "R": "#d0483a",
+      "r": "#a43428",
+      "W": "#ece6dc",
+      "w": "#c4bcb2",
+      "S": "#6a6878",
+      "T": "#4a4858",
+      "G": "#c8c4cc",
+      "H": "#9894a2",
+      "L": "#ffd86a",
+      "O": "#ff6a3a",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "bc-retro-radio",
+     "n": "큰 라디오",
+     "k": "놀이",
+     "d": "윗머리가 둥근 나무 라디오예요. 스피커 천 위로 나무 살을 세로로 세우고, 아래엔 크림색 주파수 창과 빨간 바늘, 동그란 손잡이 두 개를 달았어요. 나뭇결은 가장자리 밝기로 둥근 몸을 살렸어요.",
+     "fit": "처마 밑, 벤치 옆",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "라디오 앞에 앉아 흘러나오는 노래에 맞춰 몸을 들썩여요",
+       "x": {
+        "at": "front",
+        "an": "Rotate"
+       },
+       "l": [
+        "큰 라디오 앞에서 노래에 맞춰 몸을 들썩였다.",
+        "큰 라디오 손잡이를 돌려 좋아하는 노래를 찾았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "라디오 옆에 기대 잔잔한 음악을 들으며 스르르 잠들어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "큰 라디오에 기대 잔잔한 음악을 듣다 스르르 잠들었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "라디오 둥근 머리 위에 날아와 앉아 노래를 따라 지저귀어요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "큰 라디오 위에 날아와 앉아 노래를 따라 지저귀었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "라디오 뒤에 숨어 있다가 노래가 바뀌면 고개를 쏙 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "큰 라디오 뒤에 숨어 있다가 노래가 바뀌자 고개를 쏙 내밀었다."
+       ]
+      }
+     ],
+     "px": [
+      ".......kkkkkkkkk........",
+      "....kkkAAAAAAAAAkkk.....",
+      "...kAAABBBBBBBBBAAAk....",
+      "..kABBBBFECFECFBBBBAk...",
+      ".kABBBECFECFECFECBBBAk..",
+      "kABBBFECFECFECFECFBBBAk.",
+      "kABBCFECFECFECFECFEBBBAk",
+      "kABBCFECFECFECFECFEBBBCk",
+      "kABBCFECFECFECFECFECBBCk",
+      "kABBCFECFECFECFECFECBBCk",
+      "kABBCFECFECFECFECFECBBCk",
+      "kABBCFECFECFECFECFECBBCk",
+      "kABBCFECFECFECFECFECBBCk",
+      "kABBDDDDDDDDDDDDDDDDBBCk",
+      "kACCCCCCCCCCCCCCCCCCCCCk",
+      "kABBMMNMMNMRNMMNMMNNBBCk",
+      "kABBMMMMMMMRMMMMMMMNBBCk",
+      "kABBNNNNNNNRNNNNNNNNBBCk",
+      "kABBBGHHBBBBBBBBGHHBBBCk",
+      "kABBBHHIBBBBBBBBHHIBBBCk",
+      "kABBBHIJBBBBBBBBHIJBBBCk",
+      "kDDDDDDDDDDDDDDDDDDDDDDk",
+      ".kkDDkkkkkkkkkkkkkkDDkk.",
+      "..kDDk............kDDk..",
+      "...kk..............kk..."
+     ],
+     "pal": {
+      "A": "#d89a5c",
+      "B": "#b47440",
+      "C": "#8a5430",
+      "D": "#633a22",
+      "E": "#e8d6a8",
+      "F": "#c8b282",
+      "M": "#f4ecd0",
+      "N": "#b8a880",
+      "R": "#e04030",
+      "G": "#5a4a40",
+      "H": "#3e322c",
+      "I": "#2c2420",
+      "J": "#1e1816",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "bc-weather-board",
+     "n": "날씨 지도판",
+     "k": "놀이",
+     "d": "나무 이젤에 세운 날씨 지도판이에요. 하늘색 바다 위 초록 땅, 왼쪽엔 해와 눈송이, 오른쪽엔 비구름과 파란 빗방울 칸을 넣었어요. 판 아래 받침대엔 분필을 올려 둘 수 있어요.",
+     "fit": "무대 옆, 카메라가 잘 보이는 자리",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "지도판 앞에 서서 앞발로 구름을 가리키며 오늘 날씨를 알려 줘요",
+       "x": {
+        "at": "front",
+        "an": "Attack"
+       },
+       "l": [
+        "날씨 지도판 앞에서 구름을 가리키며 오늘 날씨를 알렸다.",
+        "날씨 지도판 앞에서 \"내일은 맑음!\" 하고 외쳤다."
+       ]
+      },
+      {
+       "w": "물·얼음 타입",
+       "a": "지도판 옆에서 기술을 써 빗방울·눈송이를 진짜로 흩날려요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "날씨 지도판 옆에서 진짜 빗방울을 흩날려 보였다."
+       ]
+      },
+      {
+       "w": "불꽃·풀 타입",
+       "a": "지도판의 해 그림 앞에 서서 햇살을 쬐듯 기지개를 켜요",
+       "x": {
+        "at": [
+         0.25,
+         0.6
+        ]
+       },
+       "l": [
+        "날씨 지도판 해 그림 앞에서 햇살을 쬐듯 기지개를 켰다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "이젤 다리 사이로 쏙 들어가 지도판 밑에 숨어요",
+       "x": {
+        "at": "under",
+        "m": "hide",
+        "back": true
+       },
+       "l": [
+        "날씨 지도판 이젤 밑으로 쏙 들어가 숨었다."
+       ]
+      }
+     ],
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kAAAAAAAAAAAAAAAAAAAAAAACk",
+      "kABBBBBBBBBBBBBBBBBBBBBBCk",
+      "kABTTTTTTTTTTTTTTTTTTTTBCk",
+      "kABSSSOSSSSSGGHSSSSSSSSBCk",
+      "kABSOSYSSOSSGGHSSWWWWWSBCk",
+      "kABSSYLYSSSGGGGHSWWWWWWBCk",
+      "kABOSYYYSSOGHGGHSWWWWWWBCk",
+      "kABSSSYSSSSGGGGHSVVVVVVBCk",
+      "kABSOSSSSOSSGGGGHSSSSSSBCk",
+      "kABSSSOSSSSSGHGGHSUSUSUBCk",
+      "kABSSSSSSSSSGGGGHSSSSSSBCk",
+      "kABSSSWSSSSSSGGHSUSUSUSBCk",
+      "kABSSWVWSSSSSGGHSSSSSSSBCk",
+      "kABSSSWSSSSSSGGHSSSSSSSBCk",
+      "kABSSSSSSSSSSSSSSSSSSSSBCk",
+      "kABBBBBBBBBBBBBBBBBBBBBBCk",
+      "kDDDDDDDDDDDDDDDDDDDDDDDDk",
+      "kAAAAAAAAAAAAAAAAAAAAAAAAk",
+      "kCCCCCCCCCCCCCCCCCCCCCCCCk",
+      ".kkkkCCkkkkkDDkkkkkkCCkkk.",
+      "....kCCk...kDDk....kCCk...",
+      "...kCCk....kDDk.....kCCk..",
+      "...kCCk....kDDk.....kCCk..",
+      "..kCCk.....kDDk......kCCk.",
+      "..kCCk.....kDDk......kCCk.",
+      ".kCCk......kDDk.......kCCk",
+      ".kCCk.......kk........kCCk",
+      "..kk...................kk."
+     ],
+     "pal": {
+      "A": "#d8a46a",
+      "B": "#b47e48",
+      "C": "#8a5a34",
+      "D": "#603c24",
+      "S": "#8cc8e6",
+      "T": "#b4dcf0",
+      "G": "#86b85a",
+      "H": "#5e9040",
+      "Y": "#ffd648",
+      "L": "#fff4b0",
+      "O": "#f8a838",
+      "W": "#f8f8fc",
+      "V": "#c4c8d8",
+      "U": "#4a8ad8",
+      "J": "#e8e0d0",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "bc-director-chair",
+     "n": "감독 의자",
+     "k": "놀이",
+     "d": "나무 틀에 빨간 천을 댄 접이식 감독 의자예요. 등받이엔 노란 별을 수놓고, 다리는 X자로 엇갈려 접히게 그렸어요. 팔걸이는 밝은 윗면과 어두운 옆면으로 나눴어요.",
+     "fit": "카메라 뒤, 무대가 보이는 자리",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "의자에 폴짝 올라타 앉아 감독처럼 무대를 바라봐요",
+       "x": {
+        "at": [
+         0.5,
+         0.5
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "감독 의자에 올라타 앉아 감독처럼 무대를 지켜봤다.",
+        "감독 의자에 앉아 \"레디, 액션!\" 하고 외쳤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "의자 다리에 등을 기대고 촬영이 끝나길 기다리며 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "감독 의자에 기대 촬영을 기다리다 꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "등받이 꼭대기에 날아와 앉아 별 무늬를 콕콕 쪼아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "감독 의자 등받이에 날아와 앉아 별 무늬를 콕콕 쪼았다."
+       ]
+      }
+     ],
+     "px": [
+      "..kk............kk..",
+      ".kACkkkkkkkkkkkkACk.",
+      ".kACSSSSSSSSSSSSACk.",
+      ".kACRRRRRYYRRRRNACk.",
+      ".kACRRRRYYYYRRRNACk.",
+      ".kACRRRRRYYRRRRNACk.",
+      ".kACRRRRYRRYRRRNACk.",
+      ".kACNNNNNNNNNNNNACk.",
+      ".kACkkkkkkkkkkkkACk.",
+      ".kACkkkkkkkkkkkkACk.",
+      "kAAAAAAAAAAAAAAAAAAk",
+      "kCCCCCCCCCCCCCCCCCCk",
+      ".kACSSSSSSSSSSSSACk.",
+      ".kACNNNNNNNNNNNNACk.",
+      ".kACCkkkkkkkkkkBACk.",
+      ".kACkCCk....kBBkACk.",
+      ".kACkkkCk..kBkkkACk.",
+      ".kACkkkkCkkBkkkkACk.",
+      ".kACDDDDDDDDDDDDACk.",
+      ".kACkkkkBkkCkkkkACk.",
+      ".kACkkkBk..kCkkkACk.",
+      ".kACkBBk....kCCkACk.",
+      ".kACBkk......kkCACk.",
+      ".kACk..........kACk.",
+      "..kk............kk.."
+     ],
+     "pal": {
+      "A": "#e0b47a",
+      "B": "#c08e56",
+      "C": "#946638",
+      "D": "#6a4628",
+      "R": "#c8463a",
+      "S": "#e0685a",
+      "N": "#94302a",
+      "Y": "#ffe07a",
+      "k": "#20202c"
+     }
+    },
+    {
+     "id": "bc-clapperboard",
+     "n": "큰 슬레이트",
+     "k": "놀이",
+     "d": "커다란 촬영용 슬레이트예요. 위쪽 흑백 줄무늬 막대는 왼쪽 경첩에 달려 딱딱 여닫히고, 까만 판엔 분필로 칸을 나누고 글씨 자국을 남겼어요. 작은 나무 다리로 세워 둬요.",
+     "fit": "카메라 앞, 무대 가장자리",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "슬레이트 막대를 내리쳐 딱! 하고 촬영 시작을 알려요",
+       "x": {
+        "m": "push",
+        "fx": "swing"
+       },
+       "l": [
+        "큰 슬레이트를 딱! 내리치며 촬영 시작을 알렸다.",
+        "큰 슬레이트를 힘차게 딱딱 쳤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "슬레이트 앞에 서서 분필 글씨를 신기한 듯 들여다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "큰 슬레이트에 적힌 분필 글씨를 신기한 듯 들여다봤다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "줄무늬 막대 위에 날아와 앉아 막대가 흔들리는 대로 함께 까딱여요",
+       "x": {
+        "at": "top",
+        "m": "fly ride",
+        "fx": "swing"
+       },
+       "l": [
+        "큰 슬레이트 막대 위에 앉아 흔들리는 대로 까딱였다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "슬레이트 뒤에 숨었다가 딱 소리에 깜짝 놀라 고개를 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "큰 슬레이트 뒤에 숨었다가 딱 소리에 놀라 고개를 내밀었다."
+       ]
+      }
+     ],
+     "px": [
+      "........................",
+      "........................",
+      "..kkkkkkkkkkkkkkkkkkkk..",
+      ".kHWWWMMMWWWMMMWWWMMMWk.",
+      ".kHWWMMMWWWMMMWWWMMMWWk.",
+      ".kHWMMMWWWMMMWWWMMMWWWk.",
+      ".kNNNNNNNNNNNNNNNNNNNNk.",
+      ".kHHkkkkkkkkkkkkkkkkkk..",
+      ".kWWWMMMWWWMMMWWWMMMWWk.",
+      ".kMWWWMMMWWWMMMWWWMMMWk.",
+      ".kNAAAAAAAAAAAAAAAAAAMk.",
+      ".kNBBBBBBBBLBBBBBBBBMMk.",
+      ".kNBBWWWWBBLBWWWBBBBMMk.",
+      ".kNBLLLLLLLLLLLLLLLLMMk.",
+      ".kNBBBBBBBBLBBBBBBBBMMk.",
+      ".kNBBWWWBBBLBWWWWWBBMMk.",
+      ".kNBLLLLLLLLLLLLLLLLMMk.",
+      ".kNBBBBBBBBLBBBBBBBBMMk.",
+      ".kNBBWWBBBBLBWWWBBBBMMk.",
+      ".kNBBBBBBBBLBBBBBBBBMMk.",
+      ".kMMMMMMMMMMMMMMMMMMMMk.",
+      "..kkkPPkkkkkkkkkkPPkkk..",
+      "....kPPk........kPPk....",
+      "...kQQQQk......kQQQQk...",
+      "....kkkk........kkkk...."
+     ],
+     "pal": {
+      "W": "#f4f0e8",
+      "M": "#2c2c36",
+      "N": "#45455a",
+      "A": "#4c4c5c",
+      "B": "#38384a",
+      "L": "#8a8aa0",
+      "H": "#b8b8c6",
+      "P": "#a87848",
+      "Q": "#7a5432",
+      "k": "#20202c"
+     },
+     "mv": {
+      "st": [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24
+      ],
+      "mp": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "o": [
+       3,
+       6
+      ],
+      "k": "swing",
+      "amp": 2.4
+     }
+    },
+    {
+     "id": "bc-crt-tv",
+     "n": "브라운관 텔레비전",
+     "k": "놀이",
+     "glow": 1,
+     "d": "토끼 귀 안테나를 단 나무 상자 텔레비전이에요. 둥근 모서리 화면엔 하늘빛 주사선과 반짝임을, 오른쪽엔 채널 손잡이 두 개와 스피커 구멍을 넣었어요. 밤에는 화면 빛이 둘레를 푸르게 밝혀요.",
+     "fit": "처마 밑, 라디오 옆",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "텔레비전 앞에 앉아 화면을 뚫어져라 바라봐요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "브라운관 텔레비전 앞에 앉아 화면을 뚫어져라 봤다.",
+        "브라운관 텔레비전에서 나오는 만화를 보며 깔깔 웃었다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "텔레비전에 전기를 흘려 꺼진 화면을 번쩍 켜요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "브라운관 텔레비전에 전기를 흘려 화면을 번쩍 켰다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "토끼 귀 안테나에 날아와 앉아 몸을 기울여 신호를 잡아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "텔레비전 안테나에 날아와 앉아 신호를 잡아 줬다."
+       ]
+      },
+      {
+       "w": "고스트 타입",
+       "a": "화면 속으로 스르르 사라졌다가 다시 불쑥 튀어나와요",
+       "x": {
+        "m": "blink",
+        "fx": "glow"
+       },
+       "l": [
+        "브라운관 텔레비전 화면 속으로 스르르 사라졌다가 불쑥 튀어나왔다."
+       ]
+      }
+     ],
+     "px": [
+      "..kRRRk.........kRRRk...",
+      "...kRSk..........kRk....",
+      "....kkSk........kSk.....",
+      "......kSk......kSk......",
+      ".......kSk....kSk.......",
+      "........kSkkkkSk........",
+      ".kkkkkkkkJJJJJkkkkkkkkk.",
+      "kAAAAAAAAAAAAAAAAAAAAACk",
+      "kABBBBBBBBBBBBBBBBBBBBCk",
+      "kABBJJJJJJJJJJJJBBBGBBCk",
+      "kABJJJJJJJJJJJJJJBGHHBCk",
+      "kABJTWWTTTTTTTTTJBHIIBCk",
+      "kABJTWUUUUUUUUUTJBBJBBCk",
+      "kABJTTTTTTTTTTTTJBBGBBCk",
+      "kABJTTTTTTTTTTTTJBGHHBCk",
+      "kABJTUUUUUUUUUUTJBHIIBCk",
+      "kABJTTTTTTTTTTTTJBBJBBCk",
+      "kABJTTTTTTTTTTTTJBBBBBCk",
+      "kABJTUUUUUUUUUUTJBDDDDCk",
+      "kABJJJJJJJJJJJJJJBBBBBCk",
+      "kABBJJJJJJJJJJJJBBDDDDCk",
+      "kABBBBBBBBBBBBBBBBBBBBCk",
+      "kDDDDDDDDDDDDDDDDDDDDDDk",
+      ".kkDkkkkkkkkkkkkkkkkDkk.",
+      ".kDk...............kDk..",
+      ".kDk................kDk.",
+      "..k..................k.."
+     ],
+     "pal": {
+      "A": "#c88a52",
+      "B": "#a46a3a",
+      "C": "#7e4e2a",
+      "D": "#58341c",
+      "J": "#2a2a34",
+      "T": "#9ad4e8",
+      "U": "#78b8d4",
+      "W": "#e8fbff",
+      "S": "#a8a8b8",
+      "R": "#e04a3a",
+      "G": "#e8d6b0",
+      "H": "#c0a880",
+      "I": "#8a7656",
+      "k": "#20202c"
+     }
+    }
+   ]
+  },
+  {
    "at": 1797547723322,
    "theme": "숲속 꼬마 도자기 공방",
    "note": "오늘은 숲속 꼬마 도자기 공방이에요! 장작불 일렁이는 흙가마부터 물레·달항아리·청자 매병·커다란 찻주전자까지 열 가지를 담았어요. 불꽃 타입은 가마 불을 키우고, 땅·물 타입은 진흙을 밟고, 날개 있는 작은 친구들은 굴뚝·국자·사발 탑 꼭대기에 앉아요. 흙가마는 밤에 주황빛으로 둘레를 밝혀요.",
