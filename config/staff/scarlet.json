@@ -1,6 +1,983 @@
 {
  "days": [
   {
+   "at": 1797720560588,
+   "theme": "숲속 꼬마 동지 팥죽 마당",
+   "note": "12월 22일 동지를 앞두고, 일 년 중 가장 긴 밤을 보내는 한옥 마당을 꾸몄어요. 팥죽 끓이는 가마솥부터 화로·등잔대·솜이불까지 따뜻하게 모여 놀 자리를 많이 만들었고, 빛 나는 소품 셋은 밤에 둘레를 밝혀요.",
+   "items": [
+    {
+     "id": "dj-red-bean-cauldron",
+     "n": "팥죽 가마솥",
+     "k": "놀이",
+     "glow": 1,
+     "px": [
+      "........................k...",
+      ".......................kAk..",
+      "......................kABk..",
+      ".....................kABk...",
+      "........kkkkkkkkkkkkkBBk....",
+      ".....kkkIIIIIIIIIIIIBBk.....",
+      "....kIIIQQQQQQQQQQQBBIIk....",
+      "...kIIPPPPHHPPPWPPDBPPIIk...",
+      ".kkkIIIIQQQQWQQQQWDQIIIMkkk.",
+      "kIIIIIJJIIIIIIIIIIIIJJJJJJJk",
+      "kLLLLLLLLLLLLLLLLLLLLLLLLLLk",
+      ".kkkIIJJJJJJJJJJJJLLLLMMkkk.",
+      "...kIIJJJJJJJJJJJJLLLLMMk...",
+      "..kssIJJJJJJJJJJJJLLLLMvvk..",
+      "..kssstJJJJJJJJJJJLLLuvvvk..",
+      "..ksssttutJJJJJJJJuuuuvvvk..",
+      "..kuuuuuuuuuuuuuuuuuuuvvvk..",
+      "..ksssutttttutttttuuuuvvvk..",
+      "..ksssuttttqqqqqqtuuuuvvvk..",
+      "..ksssutttqqqqqqqquuuuvvvk..",
+      "..kuuuuuuuqqqqqqqquuuuvvvk..",
+      "..kssstttuqqqqoqqquuuuvvvk..",
+      "..kssstttuqqqoyrqquuuuvvvk..",
+      "..kssstttuqqroyorquuuuvvvk..",
+      "..ksssttttqrororrquuuuvvvk..",
+      "...kkkkkkkkkkkkkkkkkkkkkk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "q": "#2e2228",
+      "r": "#d24a2a",
+      "o": "#f2922e",
+      "y": "#ffd860",
+      "I": "#8c8a9a",
+      "J": "#5e5c6e",
+      "L": "#44424f",
+      "M": "#33313c",
+      "P": "#a4473f",
+      "Q": "#7e3331",
+      "H": "#c46a5a",
+      "W": "#f4ecdc",
+      "s": "#d6c6a8",
+      "t": "#b8a282",
+      "u": "#927c60",
+      "v": "#6a5844",
+      "A": "#ecc48e",
+      "B": "#c99358",
+      "D": "#9c6a3c",
+      "E": "#6e4628"
+     },
+     "d": "돌로 쌓은 아궁이 위에 무쇠 가마솥을 얹고 팥죽을 끓이는 중이에요. 솥 안엔 하얀 새알심이 동동 떠 있고, 나무 주걱이 비스듬히 꽂혀 있어요. 아궁이 속 숯불이 밤에 따뜻하게 번져요.",
+     "fit": "마당 가운데, 장작 더미 옆",
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "아궁이 앞에 쪼그려 앉아 불씨를 후 불어 숯불을 살려요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "가마솥 아궁이에 불씨를 후 불어 넣어 숯불을 살렸다.",
+        "아궁이 앞에 앉아 팥죽이 끓도록 불을 지켰다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "솥 옆에 서서 보글보글 끓는 팥죽을 고개 내밀어 들여다봐요",
+       "x": {
+        "at": "side",
+        "m": "peek"
+       },
+       "l": [
+        "가마솥 옆에서 고개를 내밀어 보글보글 끓는 팥죽을 들여다봤다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "솥 테두리에 날아와 앉아 주걱 끝을 콕 쪼아 맛을 봐요",
+       "x": {
+        "at": "top",
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "가마솥 테두리에 날아와 앉아 주걱 끝 팥죽을 콕 쪼아 먹었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "따뜻한 아궁이 돌벽에 등을 기대고 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "따끈한 아궁이 돌벽에 기대 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-saealsim-table",
+     "n": "새알심 빚는 소반",
+     "k": "놀이",
+     "px": [
+      "......kWWgk.............",
+      ".....kWWWgWk............",
+      "....kWWgWWggkkkkkkk.....",
+      "..kkkwwwwwwBBBWWBWWkkk..",
+      ".kAAwwwwwwwwBBWgBWgBWBk.",
+      "kBBBBxxxxxxBBBBWgBWggBBk",
+      "kBBBBBxxxxBBBBBBBBBBBBEk",
+      ".kBBDBBBBBBBBBBBBBBEEEk.",
+      "..kkDDDDDDDDDDDDEEEEEEk.",
+      "...kDEkkkDEkkkDEkkkEEk..",
+      "...kDEk.kDEk.kDEk.kDEk..",
+      "...kDEk.kDEkkkDEk.kDEk..",
+      "..kDEk..kDDDDDDEk..kDEk.",
+      "..kDEk..kDEkkkDEk..kDEk.",
+      ".kDEk...kDEk.kDEk...kDEk",
+      "..kk.....kk...kk.....kk.",
+      "........................",
+      "........................"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "w": "#5a8fb0",
+      "x": "#3e6a8a",
+      "W": "#f6efe2",
+      "g": "#d8cdbb",
+      "A": "#ecc48e",
+      "B": "#c99358",
+      "D": "#9c6a3c",
+      "E": "#6e4628"
+     },
+     "d": "다리가 살짝 휜 동그란 소반 위에 찹쌀 반죽과 동글동글 빚은 새알심이 줄지어 있어요. 파란 사기 그릇엔 먼저 빚은 새알심이 소복해요.",
+     "fit": "가마솥 옆, 마루 앞",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "소반 앞에 앉아 앞발로 반죽을 굴려 새알심을 동그랗게 빚어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "소반 앞에 앉아 찹쌀 반죽을 굴려 새알심을 동그랗게 빚었다.",
+        "새알심을 하나 빚을 때마다 소반 위에 가지런히 줄 세웠다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "소반 위에 올라가 새알심 하나를 몰래 집어 먹어요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "an": "Eat"
+       },
+       "l": [
+        "소반 위에 몰래 올라가 새알심 하나를 냉큼 집어 먹었다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "소반 옆에서 찬 숨을 불어 빚은 새알심을 단단하게 식혀요",
+       "x": {
+        "m": "skill"
+       },
+       "l": [
+        "소반 위 새알심에 찬 숨을 불어 단단하게 식혔다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-red-bean-sacks",
+     "n": "팥 자루 더미",
+     "k": "놀이",
+     "px": [
+      "........................",
+      "............kkkkkkk.....",
+      "...........kstttttuk....",
+      "............kstttuk.....",
+      "............ktttttk.....",
+      "...........ksrrrrrk.....",
+      "...kkkkkkkksstttttrk....",
+      "..ksssPPPPsssttttturk...",
+      ".kttPPHPPHPPttttttuuuk..",
+      "..kttPPHPPHtttttttuuuvk.",
+      "..kssstttttuutttttuuuvk.",
+      ".ksssstttttuuvttttuuuvk.",
+      ".ksssstttttuuvttttuuuvk.",
+      "kssssstttttuuvvtttPPuvk.",
+      ".ksssstttttuuvtAPHPPHPEk",
+      ".kssuuuuuuuvvvtDBBBBDDEk",
+      "..kssstttttuuttDBBBBDDEk",
+      "...ksstttttusttDBBBBDDEk",
+      "....kstttttkstPDBBBBDDEP",
+      ".....kkkkkkkPkkkkkkkkkkk"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "s": "#e4cf9e",
+      "t": "#c9ae78",
+      "u": "#a68a58",
+      "v": "#7c6440",
+      "r": "#b2563a",
+      "P": "#8a2f33",
+      "H": "#c25a52",
+      "A": "#ecc48e",
+      "B": "#c99358",
+      "D": "#9c6a3c",
+      "E": "#6e4628"
+     },
+     "d": "끈으로 질끈 묶은 삼베 자루와 입을 벌린 자루가 기대 있어요. 벌린 자루엔 검붉은 팥이 소복하고, 앞에는 팥을 퍼 담은 나무 됫박이 놓여 있어요.",
+     "fit": "가마솥과 소반 사이",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "푹신한 자루에 몸을 폭 기대고 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "팥 자루에 몸을 폭 기대고 새근새근 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "자루 꼭대기에 기어 올라가 산 정상처럼 둘러봐요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "팥 자루 꼭대기에 기어 올라가 마당을 휘휘 둘러봤다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "됫박 가장자리에 날아와 앉아 팥알을 콕콕 쪼아요",
+       "x": {
+        "at": [
+         0.78,
+         0.7
+        ],
+        "m": "fly",
+        "an": "Eat"
+       },
+       "l": [
+        "나무 됫박에 날아와 앉아 팥알을 콕콕 쪼아 먹었다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "묶인 자루를 툭툭 쳐서 팥을 고르게 다져요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "묶인 팥 자루를 툭툭 쳐서 팥을 고르게 다졌다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-jangdokdae",
+     "n": "장독대",
+     "k": "놀이",
+     "px": [
+      "....................k.......",
+      ".................kkkbkkk....",
+      ".......k........kaaabbbbk...",
+      ".....kkbkk.....kbbbbccccck..",
+      "....kaabbbk....kccccccccck..",
+      "...kbbbcccck..kcbbbbbbccdk..",
+      "..kkccccccck.kcbbbbbbbcccdk.",
+      ".kcbbbbbbccdkbcqrrqrrqrrqrk.",
+      ".kcbbbbbbccdaabhbbbbbbcccdk.",
+      ".kahbbbbbccbbbccbbbbbbcccdk.",
+      ".kahbbbbbcccccccbbbbbbcccdk.",
+      ".kdbbbbbbcabhbbccbbbbbcccdk.",
+      ".kdbbbbbbcabhbbccbbbbbccdk..",
+      "..kkdbbbbdkbbbbcddbbbbddk...",
+      ".kkkkkkkkkkkkdkkkkkkkkkkkkk.",
+      "kssssssssssssssssssstttttttk",
+      "ksssttuttttttuttttuuuuuuvvvk",
+      "ksssttuttttttuttttuuuuuuvvvk",
+      "kssuttttttuttttttuuuuuuuuvvk",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "s": "#d8ccb4",
+      "t": "#b8aa90",
+      "u": "#948670",
+      "v": "#6c6050",
+      "a": "#a86a48",
+      "b": "#7e4a30",
+      "c": "#5e3624",
+      "d": "#42261a",
+      "h": "#d09a74",
+      "r": "#d8b070",
+      "q": "#c63a2a"
+     },
+     "d": "낮은 돌 단 위에 크기가 다른 옹기 독 세 개가 옹기종기 모여 있어요. 가장 큰 독 목에는 고추를 꿴 새끼줄을 둘렀고, 반질반질한 어깨에 빛이 맺혀요.",
+     "fit": "마당 구석, 햇볕 잘 드는 곳",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "작은 독 뒤에 쏙 숨었다가 고개만 빼꼼 내밀어요",
+       "x": {
+        "at": [
+         0.48,
+         0.75
+        ],
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "장독 뒤에 쏙 숨었다가 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "가장 큰 독 뚜껑 위에 날아와 앉아 햇볕을 쬐어요",
+       "x": {
+        "at": [
+         0.72,
+         0.08
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "큰 장독 뚜껑 위에 날아와 앉아 햇볕을 쬐었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "햇볕에 데워진 독에 등을 대고 꾸벅 졸아요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "햇볕에 따끈해진 장독에 등을 대고 꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "장독 뚜껑에 물을 뿌려 반질반질 닦아 줘요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "장독 뚜껑에 물을 촤악 뿌려 반질반질 닦아 줬다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-charcoal-brazier",
+     "n": "숯불 화로",
+     "k": "놀이",
+     "glow": 1,
+     "px": [
+      "..................",
+      ".........k........",
+      ".....kk.kok.kkk...",
+      "...kkrnkoyrkrnnk..",
+      ".kkqroqroyoqroqkk.",
+      "kaahhhhaaaaaaaaaak",
+      "kcccccccccccccccck",
+      ".kabbbbbbbbbcccdk.",
+      ".kabbbbbbbbbcccdk.",
+      ".kabbbbbbbbbcccdk.",
+      "..kbbbbbbbbbccck..",
+      "...kbbbbbbbbcck...",
+      "....kkbbbbbbkk....",
+      "...kckkkcckkkck...",
+      "...kdk.kddk.kdk...",
+      "....k...kk...k...."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "a": "#e8c060",
+      "b": "#c4943a",
+      "c": "#946a26",
+      "d": "#64461a",
+      "h": "#fbe6a0",
+      "q": "#3a2a2a",
+      "r": "#d24a2a",
+      "o": "#f2922e",
+      "y": "#ffd860",
+      "n": "#7a4a2c"
+     },
+     "d": "반짝이는 놋쇠 화로에 숯불이 빨갛게 달아 있어요. 가장자리엔 군밤 몇 알이 익어 가고, 세 발로 단단히 서 있어요. 밤엔 둘레를 따뜻한 빛으로 밝혀요.",
+     "fit": "툇마루 앞, 긴 밤을 보내는 자리",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "화로 앞에 앉아 앞발을 내밀고 손을 녹여요",
+       "x": {
+        "at": "front"
+       },
+       "l": [
+        "숯불 화로 앞에 앉아 앞발을 내밀고 손을 녹였다.",
+        "화로 곁에 바짝 붙어 앉아 긴 밤 추위를 녹였다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "화로 옆에서 불꽃을 살짝 뿜어 숯불을 활활 키워요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "숯불 화로에 불꽃을 살짝 뿜어 숯을 활활 살렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "화로 가장자리에서 잘 익은 군밤을 하나 집어 먹어요",
+       "x": {
+        "at": "side",
+        "an": "Eat"
+       },
+       "l": [
+        "화로 가장자리에서 잘 익은 군밤을 집어 호호 불며 먹었다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "화로 쪽으로 다가왔다가 뜨거운 기운에 깜짝 놀라 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "숯불 화로에 다가갔다가 뜨거운 기운에 화들짝 물러났다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-oil-lamp-stand",
+     "n": "긴 밤 등잔대",
+     "k": "놀이",
+     "glow": 1,
+     "px": [
+      "......kyk.....",
+      ".....krook....",
+      "....kkkrk.....",
+      "...kwwwnxk....",
+      "...kwWwxxk....",
+      "..kkwwwxxkkk..",
+      ".kABBBBBBDDEk.",
+      "..kDDDDDDDDk..",
+      "...kkkBDkkk...",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      ".....kBDk.....",
+      "...kkkBDkkk...",
+      "..kABBAEDDEk..",
+      ".kABBBBBBDDEk.",
+      ".kABBBBBBDDEk.",
+      ".kABBBBBBDDEk.",
+      "..kkkkkkkkkk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "w": "#ece4d4",
+      "x": "#bfb4a2",
+      "W": "#ffffff",
+      "n": "#3a2a2a",
+      "r": "#d24a2a",
+      "o": "#f2922e",
+      "y": "#ffe070",
+      "A": "#ecc48e",
+      "B": "#c99358",
+      "D": "#9c6a3c",
+      "E": "#6e4628"
+     },
+     "d": "나무 기둥 꼭대기 받침에 하얀 사기 등잔을 올린 옛날 등잔대예요. 동짓날 가장 긴 밤을 밝히는 작은 불꽃이 깜박이고, 밤에 둘레를 은은하게 밝혀요.",
+     "fit": "툇마루 끝, 화로 옆",
+     "acts": [
+      {
+       "w": "나는 포켓몬",
+       "a": "등잔 불빛 둘레를 천천히 빙빙 돌며 떠다녀요",
+       "x": {
+        "at": "top",
+        "m": "circ"
+       },
+       "l": [
+        "등잔 불빛 둘레를 천천히 빙빙 돌며 떠다녔다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "등잔대 아래 기대앉아 불빛을 올려다보다 스르르 잠들어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "등잔대 아래 기대앉아 불빛을 보다 스르르 잠들었다."
+       ]
+      },
+      {
+       "w": "불꽃·전기 타입",
+       "a": "등잔 옆에서 기운을 살짝 보태 불꽃을 반짝 키워요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "등잔불에 기운을 살짝 보태 불꽃을 반짝 키웠다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-firewood-stack",
+     "n": "장작 더미와 모탕",
+     "k": "놀이",
+     "px": [
+      "..........................",
+      "..........................",
+      "..........................",
+      "........kk................",
+      ".......kEEk...............",
+      "......kEBBEk..............",
+      ".....kEBAABEk...k.........",
+      ".....kEBAABEk..kBk........",
+      ".....kkEBBEkk...kBk..kkk..",
+      "....kEBEEEEBEk..kDBkkmMMk.",
+      "...kEnnnEEnnnEk..kDBkmmmk.",
+      "...kBnAnBBnAnBk..kkDBllmk.",
+      "...kEnnnEEnnnEk.kAAAnBAAAk",
+      "..kEEEBEEEEBEEEk.kaAAAAcdk",
+      ".kEBBEkEBBEkEBBEkkabbbbcdk",
+      "kEBAABEBAABEBAABEkabbbbcdk",
+      "kEBAABEBAABEBAABEkabbbbcdk",
+      ".kEBBEkEBBEkEBBEkkabbbbcdk",
+      "..kEEk.kEEk.kEEk.kabbbbcdk",
+      "...kk...kk...kk...kkkkkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "n": "#b0784a",
+      "m": "#9a9aa8",
+      "M": "#dcdce6",
+      "l": "#6a6a78",
+      "a": "#a2724a",
+      "b": "#84583a",
+      "c": "#64402a",
+      "d": "#4a2e1e",
+      "A": "#ecc48e",
+      "B": "#c99358",
+      "D": "#9c6a3c",
+      "E": "#6e4628"
+     },
+     "d": "나이테가 보이는 장작을 차곡차곡 쌓아 두고, 옆 그루터기 모탕엔 도끼가 콕 박혀 있어요. 아궁이에 넣을 장작을 패는 자리예요.",
+     "fit": "가마솥 아궁이 옆",
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "모탕 앞에서 기합을 넣고 장작을 수도로 탁 쪼개요",
+       "x": {
+        "at": [
+         0.82,
+         0.9
+        ],
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "모탕 앞에서 기합을 넣고 장작을 수도로 탁 쪼갰다.",
+        "장작을 쪼갤 때마다 모탕 옆에 가지런히 쌓았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "장작 더미 꼭대기에 기어 올라가 앉아요",
+       "x": {
+        "at": [
+         0.35,
+         0.2
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "장작 더미 꼭대기에 기어 올라가 의젓하게 앉았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "장작 더미 뒤에 숨었다가 빼꼼 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "장작 더미 뒤에 숨었다가 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "풀·벌레 타입",
+       "a": "장작 나이테에 코를 대고 나무 냄새를 킁킁 맡아요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "장작 나이테에 코를 대고 나무 냄새를 킁킁 맡았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-beoseon-line",
+     "n": "동지 버선 빨랫줄",
+     "k": "놀이",
+     "px": [
+      "..............................",
+      ".kkkk....................kkkk.",
+      "kBADDk..................kBADDk",
+      "kDDDDk..................kDDDDk",
+      ".kBDrmkkkk...........kkkkrBDk.",
+      ".kBDqqqrrrkkkkkkkkkkkrrrrkBDk.",
+      ".kBDWghkkkrrmrrrrrrmrkkkkkBDk.",
+      ".kBDWghk..kbbbkkkkqqqk...kBDk.",
+      ".kBDWghk..kWghk..kWghk...kBDk.",
+      ".kBDWghkkkkWghk..kWghk...kBDk.",
+      ".kBDWghkgWkWghk..kWghk...kBDk.",
+      ".kBDWWWgggkWghkkkkWghkkk.kBDk.",
+      ".kBDghhhhkkWghkgWkWghkgWkkBDk.",
+      ".kBDkkkkk.kWWWgggkWWWgggkkBDk.",
+      ".kBDk.....kghhhhkkghhhhk.kBDk.",
+      ".kBDk......kkkkk..kkkkk..kBDk.",
+      ".kBDk....................kBDk.",
+      ".kBDk....................kBDk.",
+      ".kBDk....................kBDk.",
+      ".kBDk....................kBDk.",
+      ".kBDk....................kBDk.",
+      "..kk......................kk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "r": "#c8a070",
+      "m": "#8a5a3a",
+      "W": "#fffaf0",
+      "g": "#e6ddcc",
+      "h": "#bdb2a0",
+      "q": "#c8443a",
+      "b": "#4f7fae",
+      "A": "#ecc48e",
+      "B": "#c99358",
+      "D": "#9c6a3c",
+      "E": "#6e4628"
+     },
+     "d": "두 나무 기둥 사이 새끼줄에 하얀 버선 세 짝을 나무 집게로 널었어요. 버선코가 뾰족 올라가고, 목엔 빨강·파랑 단을 둘렀어요. 동지에 버선을 지어 드리던 풍습에서 따왔어요.",
+     "fit": "마당 가장자리, 장독대 뒤",
+     "acts": [
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "빨랫줄 가운데에 날아와 앉아 버선 사이에서 줄을 타며 균형을 잡아요",
+       "x": {
+        "at": [
+         0.5,
+         0.32
+        ],
+        "m": "fly wobble"
+       },
+       "l": [
+        "버선 빨랫줄 가운데 날아와 앉아 흔들흔들 균형을 잡았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "빨랫줄 아래 서서 흔들리는 버선을 올려다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "빨랫줄 아래에서 바람에 흔들리는 버선을 올려다봤다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "줄 옆에서 날갯짓으로 바람을 일으켜 버선을 보송보송 말려요",
+       "x": {
+        "m": "flap",
+        "fx": "swing"
+       },
+       "l": [
+        "날갯짓으로 바람을 일으켜 버선을 보송보송 말렸다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "기둥에 등을 기대고 앉아 꾸벅 졸아요",
+       "x": {
+        "at": [
+         0.1,
+         1
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "빨랫줄 기둥에 등을 기대고 앉아 꾸벅 졸았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-bangpae-kite",
+     "n": "방패연 걸이",
+     "k": "놀이",
+     "px": [
+      "...kkkkkkkkkkkkkk...",
+      "..khbbbbbbbbbbbbhk..",
+      "..kWhWWWqqqgggghgk..",
+      "..kWWhWWqqqggghggk..",
+      "..kWWWhWWWggghgggk..",
+      "..kWWWWhkkkghggggk..",
+      "..kWWWWk...kgggggk..",
+      "..kWWWWk...kgggggk..",
+      "..kWWWWk...kgggggk..",
+      "..kWWWWWkkkhgggggk..",
+      "..kWWWWhWWgghggggk..",
+      "..kyyyhWWWggghyyyk..",
+      "..kyyhWWWWgggghyyk..",
+      "..kyhyWWWWggggyhyk..",
+      "..khyyWWWWggggyyhk..",
+      "...kkkkkkBDkkkkkk...",
+      "........kDEk........",
+      "........kDEk........",
+      ".....k..kDEk..k.....",
+      "....kEkkkDEkkkEk....",
+      "....kEAAAAAAAAEk....",
+      "....kEBwwwwwwBEk....",
+      "....kEDDDDDDDDEk....",
+      "....kEkkkDEkkkEk....",
+      ".....k..kDEk..k.....",
+      "........kDEk........",
+      ".....kkkkDEkkkk.....",
+      "....kssssssssssk....",
+      "....ktttttttuuuk....",
+      ".....kkkkkkkkkk....."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "W": "#fbf6ea",
+      "g": "#e2d8c4",
+      "h": "#c9b48a",
+      "q": "#d4463a",
+      "b": "#4f7fae",
+      "y": "#e8b840",
+      "w": "#f0ece0",
+      "s": "#c8baa0",
+      "t": "#a2927a",
+      "u": "#7a6c5a",
+      "A": "#ecc48e",
+      "B": "#c99358",
+      "D": "#9c6a3c",
+      "E": "#6e4628"
+     },
+     "mv": {
+      "st": [
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "mp": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "o": [
+       9.5,
+       15.5
+      ],
+      "k": "swing",
+      "amp": 1.6
+     },
+     "d": "장대 꼭대기에 가운데 방구멍이 뚫린 방패연을 매달았어요. 이마엔 빨간 꼭지, 아래엔 노란 발을 붙였고, 장대엔 실을 감은 얼레가 걸려 있어 바람이 불면 연이 살랑 흔들려요.",
+     "fit": "마당 가운데 트인 곳, 바람 잘 드는 자리",
+     "acts": [
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "연 앞에서 날갯짓으로 바람을 보내 연을 살랑살랑 흔들어요",
+       "x": {
+        "m": "flap",
+        "fx": "swing"
+       },
+       "l": [
+        "방패연 앞에서 날갯짓으로 바람을 보내 연을 살랑살랑 흔들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "연 뒤로 가서 방구멍으로 얼굴을 쏙 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.28
+        ],
+        "m": "win",
+        "back": true
+       },
+       "l": [
+        "방패연 뒤로 돌아가 방구멍으로 얼굴을 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "장대 아래에서 흔들리는 연을 올려다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "장대 아래에서 흔들리는 방패연을 올려다봤다."
+       ]
+      },
+      {
+       "w": "비행 타입",
+       "a": "연 둘레를 빙빙 돌며 같이 하늘을 나는 흉내를 내요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "방패연 둘레를 빙빙 돌며 함께 하늘을 나는 흉내를 냈다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dj-toenmaru-quilt",
+     "n": "툇마루와 솜이불",
+     "k": "놀이",
+     "px": [
+      "...............kkkkkkkkkk...",
+      "..............khhhhhppppvk..",
+      "...kkkkkkkk...kpppppppPPvk..",
+      "..kRRRRRRRRk..kbbbbbbbccvk..",
+      "..krrryyrrrk..kbbbbbbbccvk..",
+      ".kkmrrrrrrmkkkkyyyyyyyYYvkk.",
+      "kAAAAAAAAAAAAAAAAAAAAAAAAAAk",
+      "kBBBBBBDBBBBBBDBBBBBBDBBBBBk",
+      "kBBBBBBDBBBBBBDBBBBBBDBBBBBk",
+      "kDDDDDDDDDDDDDDDDDDDDDDDDDDk",
+      "kEEEEEEEEEEEEEEEEEEEEEEEEEEk",
+      ".kDEkkkkkkkkDEkkkkkkkkkDEkk.",
+      ".kDEk......kDEk.......kDEk..",
+      ".kDEk......kDEk.......kDEk..",
+      ".kDEk......kDEk.......kDEk..",
+      "..kk........kk.........kk..."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "p": "#e88a9a",
+      "P": "#c4697a",
+      "h": "#f6b4c0",
+      "b": "#5a8ab8",
+      "c": "#406a94",
+      "y": "#ecc458",
+      "Y": "#c49a38",
+      "v": "#5a3a4a",
+      "r": "#b84a46",
+      "R": "#d8645c",
+      "m": "#8a3434",
+      "A": "#ecc48e",
+      "B": "#c99358",
+      "D": "#9c6a3c",
+      "E": "#6e4628"
+     },
+     "d": "반들반들한 나무 툇마루 위에 빨간 방석 하나와 분홍·파랑 솜이불을 차곡차곡 개어 두었어요. 동짓날 긴 밤, 화로 곁에서 이불 덮고 쉬어 가는 자리예요.",
+     "fit": "화로와 등잔대 사이",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "툇마루 방석 위에 올라가 앉아 마당을 내다봐요",
+       "x": {
+        "at": [
+         0.25,
+         0.3
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "툇마루 방석 위에 올라앉아 마당을 내다봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "개어 둔 솜이불 위에 올라가 몸을 동그랗게 말고 잠들어요",
+       "x": {
+        "at": [
+         0.72,
+         0.05
+        ],
+        "m": "climb",
+        "an": "Sleep"
+       },
+       "l": [
+        "푹신한 솜이불 위에 올라가 몸을 동그랗게 말고 잠들었다.",
+        "솜이불 더미에 파묻혀 긴 밤을 새근새근 잤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "툇마루 밑에 쏙 들어가 숨었다가 빼꼼 내다봐요",
+       "x": {
+        "at": "under",
+        "m": "hide speek"
+       },
+       "l": [
+        "툇마루 밑에 쏙 숨었다가 빼꼼 내다봤다."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": 1797634113612,
    "theme": "숲속 꼬마 방송국",
    "note": "오늘은 숲속 꼬마 방송국이에요! 빨간 온에어 간판부터 스탠드 마이크·방송 카메라·스튜디오 조명·송신탑·날씨 지도판·브라운관 텔레비전까지 열 가지를 담았어요. 전기 타입은 간판·송신탑·텔레비전 불을 켜고, 날개 있는 작은 친구들은 안테나와 간판 꼭대기에 앉아요. 간판·조명·송신탑·텔레비전은 밤에 둘레를 밝히고, 슬레이트 막대는 경첩에서 딱딱 흔들려요.",
@@ -59386,767 +60363,6 @@
       }
      ],
      "fit": "연못 위, 밤"
-    }
-   ]
-  },
-  {
-   "at": 1792618421339,
-   "theme": "가을 수확 축제",
-   "note": "첫날이라 계절부터 잡았어요! 10월 풀밭에 어울리게 수확한 것들(호박·사과·옥수수·도토리·밤)과 그걸 지키는 허수아비, 겨울 준비 장작까지 한 세트로 맞췄고, 색은 주황·빨강·노랑에 그림자는 풀밭 초록으로 깔아서 지금 필드에 바로 섞이게 했어요.",
-   "items": [
-    {
-     "id": "harvest-pumpkin",
-     "n": "수확 호박",
-     "k": "먹이",
-     "d": "둥근 골이 세 개 진 큰 주황 호박이에요. 꼭지 옆으로 덩굴이 살짝 말려 있어요.",
-     "px": [
-      ".....kkk........kk....kkk.....",
-      "....kEEEkk....kkTtk..keEek....",
-      "...keeeEEEk..kTttk..kEkkkek...",
-      "....knnneEEk.kTtukkkekEkknk...",
-      ".....knnnneEkeTTtkeek.kenk....",
-      "......knnenneTttuukkk..kk.....",
-      "....kkkkknnebTttuubbakkkkk....",
-      "...kAaaaabbAAbbbBBbBaaabbbk...",
-      "..kAaAaabbAAaabbAaabbaaabbbk..",
-      ".kAAAAHabbAHHabbaHabBaaabbBBk.",
-      ".kAAAHabbAAHaabbaaabbbaabbbBk.",
-      "kAAAAaabbAAaaabbaaabbbaabbbBBk",
-      "kAAAaaabbAAaaabbaaabbbabbbbBBk",
-      "kaAaaaabbAaaaabbaabbbbabbbBBBk",
-      "kaaaaaabBAaaabbbaabbbbbbbbBBBk",
-      "kaaaaaabBaaaabbbabbbbbbbbBBBBk",
-      "kaaaaaabBaaabbbbabbbBBbbbBBBBk",
-      "kaaaabbbBaaabbbbbbbbBBbbBBBBBk",
-      ".kbbbbbbbbabbbbbbbbBBbbBBBBBk.",
-      ".kbbbbbbbBbbbbBBbbBBBbBBBBBBk.",
-      "..kbbbbbBBBbbBBBbBBBbBBBBBBk..",
-      "...kkbBkkBBbbBkkBBBBBkkBBkk...",
-      ".....kk..kkkkk..kkkkk..kk....."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "H": "#ffe2a8",
-      "A": "#ffbc6a",
-      "a": "#ec8c3a",
-      "b": "#c4622a",
-      "B": "#8a3e22",
-      "T": "#b4a464",
-      "t": "#7e7a3e",
-      "u": "#4e5030",
-      "E": "#9cc468",
-      "e": "#6a9e4a",
-      "n": "#3e6e36",
-      "z": "#2c4a28"
-     },
-     "acts": [
-      {
-       "w": "작은 풀·벌레 타입",
-       "a": "호박 앞에 앉아 조금씩 갉아 먹어요",
-       "x": {
-        "at": "front",
-        "an": "Eat"
-       }
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "호박 뒤에 숨어 있다가 고개만 내밀어요",
-       "x": {
-        "at": [
-         0.5,
-         0.95
-        ],
-        "m": "hide peek",
-        "back": true
-       }
-      },
-      {
-       "w": "큰 격투·노말 타입",
-       "a": "호박을 굴리듯 몸으로 부딪쳐 밀어요",
-       "x": {
-        "m": "push"
-       }
-      }
-     ],
-     "fit": "열매나무 옆, 가을"
-    },
-    {
-     "id": "scarecrow",
-     "n": "허수아비",
-     "k": "쉼터",
-     "d": "밀짚모자를 쓴 허수아비예요. 체크무늬 대신 단추 두 개 달린 초록 조끼를 입었고, 소매와 밑단으로 지푸라기가 삐져나와요.",
-     "px": [
-      "...............kkkkk...............",
-      "..............kYYyyok..............",
-      "..............kYyyoOk..............",
-      "..............kYYyoOk..............",
-      "..........kkkkrrrrrrrkkkk..........",
-      ".......kkYYYYyYYyoooyyyoookk.......",
-      "......kyYYyYYYyYyyoooooooOOOk......",
-      ".......kkoyyyoyyoyyooooOOOkk.......",
-      ".............kcccbbbBk.............",
-      ".............kckcbbkBk.............",
-      ".............kccObbbBk.............",
-      ".............krcbbbbrk.............",
-      ".............kbOBOBOBk.............",
-      "..............kbbbBBk..............",
-      "..............kOoOoOk..............",
-      ".....kyk.kkkkkVvEvvekkkkk..kyk.....",
-      "....kyYkccOccVvvEvvveEccOcckYyk....",
-      "....kYyOcbbcbVvvEvrveEbcbbcOyYk....",
-      ".....kykkkkkkVvvEvrreEkkkkkkyk.....",
-      "............kVvvEvvveek............",
-      "............kVvEvvvveEk............",
-      "............kVvvEvvveek............",
-      "............kVevvEvvvek............",
-      "............kYyYybYyYyk............",
-      ".............kykbBOkyk.............",
-      "...............kbBOk...............",
-      "...............kbBOk...............",
-      "...............kbBOk...............",
-      "...............kbBOk...............",
-      "...............kbBOk...............",
-      "...............kbBOk...............",
-      "...............kbBOk...............",
-      "................kkk................"
-     ],
-     "pal": {
-      "k": "#20202c",
-      "Y": "#f0d68e",
-      "y": "#d4ac5a",
-      "o": "#a67c3c",
-      "O": "#6a4c30",
-      "c": "#e4d0a4",
-      "b": "#c1a274",
-      "B": "#927452",
-      "V": "#a2bf6e",
-      "v": "#729848",
-      "e": "#4e703a",
-      "E": "#30482c",
-      "r": "#a8483e",
-      "z": "#2c4a28"
-     },
-     "acts": [
-      {
-       "w": "작은 날개 있는 포켓몬 / 비행 타입",
-       "a": "팔 막대 끝에 날아와 앉아요 (횃대처럼)",
-       "x": {
-        "at": [
-         0.86,
-         0.47
-        ],
-        "m": "fly"
-       },
-       "l": [
-        "허수아비 팔 막대 끝에 날아와 앉았다.",
-        "허수아비 팔 위에 앉아 들판을 둘러본다."
-       ]
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "허수아비 발치에 앉아 그늘에서 쉬어요",
-       "x": {
-        "at": "under",
-        "an": "Sleep"
-       },
-       "l": [
-        "허수아비 발치에 앉아 그늘에서 쉰다.",
-        "허수아비 그늘 아래에서 느긋하게 쉬고 있다."
-       ]
-      },
-      {
-       "w": "고스트 타입",
-       "a": "허수아비 뒤에서 나타났다 사라졌다 해요",
-       "x": {
-        "at": [
-         0.5,
-         0.95
-        ],
-        "m": "hide blink",
-        "back": true
-       },
-       "l": [
-        "허수아비 뒤에서 스르르 나타났다 사라졌다 한다.",
-        "허수아비 뒤에 숨었다가 불쑥 나타나 장난을 친다."
-       ]
-      },
-      {
-       "w": "불꽃 타입",
-       "a": "지푸라기에 불이 붙을까 봐 가까이 가지 않아요",
-       "x": {
-        "m": "avoid"
-       },
-       "l": [
-        "지푸라기에 불이 옮을까 봐 허수아비에게서 멀찍이 떨어졌다.",
-        "허수아비 근처에서 조심조심 뒷걸음질 친다."
-       ]
-      }
-     ],
-     "fit": "꽃밭·밭 가운데, 가을",
-     "fr": [
-      [
-       "................kkkkk..............",
-       "...............kYYyyok.............",
-       "...............kYyyoOk.............",
-       "...............kYYyoOk.............",
-       "...........kkkkrrrrrrrkkkk.........",
-       ".......kkYYYYYyYYyoooyyyoook.......",
-       ".......kyYYyYYYyYyyoooooooOOOk.....",
-       "........kkoyyyoyyoyoooooOOOkk......",
-       "..............kcccbbbBk............",
-       "..............kckcbbkBk............",
-       "..............kccObbbBk............",
-       ".............krcbbbbrk.............",
-       "..............kOBOBOBk.............",
-       "..............kbbbBBBk.............",
-       "..............kOoOoOkk.............",
-       ".....kyk.kkkkkVvEvvvekkkk...yk.....",
-       "....kyYkccOccVVvEvvveEccOcckYyk....",
-       ".....kyOcbbcbVvvEvrveEbcbbcOyyk....",
-       "......ykkkkkkVvvEvrreEkkkkkkykk....",
-       "............kVvvEvvveek............",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       ".................kkkkk.............",
-       "................kYYyyok............",
-       "................kYyyoOk............",
-       "...............kkYYyoOk............",
-       ".........k..kkkkrrrrrrkkkk.........",
-       "........kkYYYYYyYyyoooyyook........",
-       "........kYYyyYYyYyyooooooookkk.....",
-       ".........koyyyoyyoyyoooooOOOOk.....",
-       "..............kcccbbbBk............",
-       "..............kckcbbkBk............",
-       "..............kccObbbBk............",
-       "..............krcbbbbrk............",
-       "..............kbOBOBOBk............",
-       "..............kbbbbBBk.............",
-       "..............kkOoOoOk.............",
-       ".....kyy..kkkkVvvEvvekkkk...ky.....",
-       ".....kYkccOccVVvEvvveEccOcckYyk....",
-       ".....kYOccbccVvvEvrreEbcbbcOyyk....",
-       "......ykkkkkkVvvEvvreekkkkkkykk....",
-       "............kVvvEvvveekk...........",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       ".................kkkkkk............",
-       ".................kYyyok............",
-       "................kYyyyok............",
-       "...............kkYYyoOk............",
-       ".........kkYYkkkrrrrrrkk...........",
-       "........kyYYYYYyYYyoooyykkk........",
-       "........kkkoyYYyyYyoooooooookk.....",
-       "............yyoyyoyyooooooOOOk.....",
-       "..............kcccbbbBk....kk......",
-       "..............kckcbbkBk............",
-       "..............kccObbbBk............",
-       "..............krcbbbbrk............",
-       "..............kbOBOBOBk............",
-       "...............kbbbBBk.............",
-       "..............kkOoOoOk.............",
-       ".....kyy..kkkkVvvEvvekkkk...ky.....",
-       ".....kYYkccOccVvvEvveeEccOcckyk....",
-       ".....kYOccbccVvvEvrreEbcbbcOyyk....",
-       "......ykkkkkkVvvEvvreekkkkkkykk....",
-       "............kVvvEvvveekk...........",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       ".................kkkkk.............",
-       "................kYYyyok............",
-       "................kYyyook............",
-       "...............kkYYyoOk............",
-       ".........kkYYkkkrrrrrrkk...........",
-       "........kyYYYYYyYYyoooyykk.........",
-       "........kkoyyYYyyyyooooooookk......",
-       "............yyoyyoyyooooooOOOk.....",
-       "..............kcccbbbBk.....k......",
-       "..............kckcbbkBk............",
-       "..............kccObbbBk............",
-       "..............krcbbbbrk............",
-       "..............kbOBOBOBk............",
-       "..............kbbbbBBk.............",
-       "..............kkOoOoOk.............",
-       ".....kyy..kkkkVvvEvvekkkk...ky.....",
-       ".....kYkccOccVVvEvvveEccOcckYyk....",
-       ".....kYOccbccVvvEvrreEbcbbcOyyk....",
-       "......ykkkkkkVvvEvvreekkkkkkykk....",
-       "............kVvvEvvveekk...........",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       "................kkkkkk.............",
-       "................kYyyok.............",
-       "...............kYyyyok.............",
-       "...............kYYyoOk.............",
-       ".........kYkkkkrrrrrrkkkk..........",
-       ".......kyYYYYYyYYyoooyyyok.........",
-       ".......kkkYyYYYyYyyooooooookk......",
-       "..........oyyyoyyoyooooooOOOOk.....",
-       "..............kcccbbbBk............",
-       "..............kckcbbkBk............",
-       "..............kccObbbBk............",
-       ".............krcbbbbrk.............",
-       "..............kOBOBOBk.............",
-       "..............kbbbBBBk.............",
-       "..............kOoOoOkk.............",
-       ".....kyk.kkkkkVvEvvvekkkk...yk.....",
-       "....kyYkccOccVVvEvvveEccOcckYyk....",
-       ".....kyOcbbcbVvvEvrveEbcbbcOyyk....",
-       "......ykkkkkkVvvEvrreEkkkkkkykk....",
-       "............kVvvEvvveek............",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       "...............kkkkk...............",
-       "..............kYYyyok..............",
-       "..............kYyyoOk..............",
-       "..............kYYyoOk..............",
-       "..........kkkkrrrrrrrkkkk..........",
-       "......kkYYYYYyYYyoooyyyoook........",
-       "......kyYYyYYYyYyyooooooooOOk......",
-       "........koyyyoyyoyyooooOOOOkk......",
-       ".............kcccbbbBk.............",
-       ".............kckcbbkBk.............",
-       ".............kccObbbBk.............",
-       ".............krcbbbbrk.............",
-       ".............kbOBOBOBk.............",
-       "..............kbbbBBk..............",
-       "..............kOoOoOk..............",
-       ".....kyk.kkkkkVvEvvekkkkk..kyk.....",
-       "....kyYkccOccVvvEvvveEccOcckYyk....",
-       "....kYyOcbbcbVvvEvrveEbcbbcOyYk....",
-       ".....kykkkkkkVvvEvrreEkkkkkkyk.....",
-       "............kVvvEvvveek............",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       "..............kkkkk................",
-       ".............kYYyyok...............",
-       ".............kYyyoOk...............",
-       ".............kYYyoOk...............",
-       ".........kkkkrrrrrrrkkkk...........",
-       ".......kYYYYyYYyoooyyyoookkk.......",
-       ".....kyYYyYYYyYyyoooooooOOOk.......",
-       "......kkoyyyoyyoyyoooooOOOk........",
-       "............kcccbbbBk..............",
-       "............kckcbbkBk..............",
-       "............kccObbbBk..............",
-       ".............krcbbbbrk.............",
-       ".............kbOBOBOk..............",
-       ".............kbbbbBBk..............",
-       ".............kkOoOoOk..............",
-       ".....ky..kkkkkvvEvvekkkkk..kyk.....",
-       "....kyYkccOccVvvEvveeEccOcckYyk....",
-       "....kyyOcbbcbVvvEvrveEbcbbcOyk.....",
-       "....kkykkkkkkVvvEvrreEkkkkkky......",
-       "............kVvvEvvveek............",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       ".............kkkkk.................",
-       "............kYYyyok................",
-       "............kYyyoOk................",
-       "............kYYyoOkk...............",
-       ".........kkkkrrrrrrkkkk.kk.........",
-       "........YYYYyYYyoooyyooooOk........",
-       ".....kkYYYYYyyYyyooooooOOOk........",
-       ".....kykoyyyoyyoyyooooOOOk.........",
-       "............kcccbbbBk..............",
-       "............kckcbbkBk..............",
-       "............kccObbbBk..............",
-       "............krcbbbbrk..............",
-       "............kbOBOBOBk..............",
-       ".............kbbbBBB...............",
-       ".............kOoOoOkk..............",
-       ".....yk..kkkkkvEvvvekkkk...yyk.....",
-       "....kyYkccOccVvvEvveeEccOcckYkk....",
-       "....kyyOcbbcbVvvEvrveEccbccOYk.....",
-       "....kkykkkkkkVvvEvrreEkkkkkky......",
-       "...........kkVvEEvvveek............",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       "............kkkkkk.................",
-       "............kYyyok.................",
-       "............kYyyoOk................",
-       "............kYYyoOkk.k.............",
-       "..........kkkrrrrrrkkoookk.........",
-       "........kkYyYYyooooyooooOOk........",
-       ".....kkYYYYYyYyyyoooooOOOkk........",
-       ".....kyYYyyyoyyoyooooo.............",
-       "......k.....kcccbbbBk..............",
-       "............kckcbbkBk..............",
-       "............kccObbbBk..............",
-       "............krcbbbbrk..............",
-       "............kbOBOBOBk..............",
-       ".............kbbbBBk...............",
-       ".............kOoOoOkk..............",
-       ".....yk..kkkkkvEvvvekkkk...yyk.....",
-       "....kykccOccVVvEvvveEccOcckYYk.....",
-       "....kyyOcbbcbVvvEvrveEccbccOYk.....",
-       "....kkykkkkkkVvvEvrreEkkkkkky......",
-       "...........kkVvEEvvveek............",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       "............kkkkkk.................",
-       "............kYYyyok................",
-       "............kYyyoOk................",
-       "............kYYyoOkk.kk............",
-       "..........kkkrrrrrrkkoookk.........",
-       ".........kYyyYyyoooyyoooOOk........",
-       ".....kkYYYYYyYYyyooooooOOkk........",
-       ".....kyYYyyyoyyoyyoooo.............",
-       "............kcccbbbBk..............",
-       "............kckcbbkBk..............",
-       "............kccObbbBk..............",
-       "............krcbbbbrk..............",
-       "............kbOBOBOBk..............",
-       ".............kbbbBBB...............",
-       ".............kOoOoOkk..............",
-       ".....yk..kkkkkvEvvvekkkk...yyk.....",
-       "....kyYkccOccVvvEvveeEccOcckYkk....",
-       "....kyyOcbbcbVvvEvrveEccbccOYk.....",
-       "....kkykkkkkkVvvEvrreEkkkkkky......",
-       "...........kkVvEEvvveek............",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ],
-      [
-       ".............kkkkkk................",
-       ".............kYyyok................",
-       ".............kYyyoOk...............",
-       ".............kYYyoOk...............",
-       "..........kkkrrrrrrrkkkook.........",
-       ".........YYYyYYyoooyyooooOOk.......",
-       "......kYYYYYYyYyyooooooOOOkk.......",
-       ".....kyYYyyyoyyoyyooooOO...........",
-       "............kcccbbbBk..............",
-       "............kckcbbkBk..............",
-       "............kccObbbBk..............",
-       ".............krcbbbbrk.............",
-       ".............kbOBOBOk..............",
-       ".............kbbbbBBk..............",
-       ".............kkOoOoOk..............",
-       ".....ky..kkkkkvvEvvekkkkk..kyk.....",
-       "....kyYkccOccVvvEvveeEccOcckYyk....",
-       "....kyyOcbbcbVvvEvrveEbcbbcOyk.....",
-       "....kkykkkkkkVvvEvrreEkkkkkky......",
-       "............kVvvEvvveek............",
-       "............kVvEvvvveEk............",
-       "............kVvvEvvveek............",
-       "............kVevvEvvvek............",
-       "............kYyYybYyYyk............",
-       ".............kykbBOkyk.............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "...............kbBOk...............",
-       "................kkk................"
-      ]
-     ],
-     "fms": 150,
-     "sz": [
-      0.7,
-      1.2
-     ]
-    },
-    {
-     "id": "apple-crate",
-     "n": "사과 상자",
-     "k": "먹이",
-     "d": "나무 판자 상자 위로 빨간 사과가 수북해요. 사과마다 왼쪽 위에 하얀 빛 점을 찍었어요.",
-     "px": [
-      "................kngggk..........",
-      "..............kknkGGGk..........",
-      ".............kaaRrrkk...........",
-      "............kaSayrrskk..........",
-      "...........kRyyyrrssRrk.........",
-      "..........kaRrrrrssRRrrk........",
-      ".....kkkkkaSRrrrssRRRrrskkk.....",
-      "....kaarRraSRRsRRRRRRrssRyrk....",
-      "...kaSarRRRRRRRaarrRrsRRRrrsk...",
-      "...kRRrrRarrrRaaarrrRRyrRRRRk...",
-      "..kayrRRSarrRraSrrrRaaayrRarrk..",
-      ".kaSyrRaSrrrRrrSrrrRaSarRSarrrk.",
-      "kyayyrRrrrrrRrrrrrRyyyrRaarrrsRk",
-      "kyyrrrRrrrrsRrrrrsRrrrrRrrrrrsRk",
-      "kvvwvvvvvvvvvvvvvvvvvvvvvvvvvvwk",
-      "kvwWWWWWWWWWWWWWWWWWWWWWWWWWvwWk",
-      "kvwWWwwWWWWWwwwwwwwWWWWwwwWWvwWk",
-      "kvnWWWWWWWWWWWWWWWWWWWWWWWWWvnWk",
-      "kvwWnnnnnnnnnnnnnnnnnnnnnnnnvwWk",
-      "kvwWWvvvvvvvvvWWWWvvvvvvvvvWvwWk",
-      "kvwWWWWwwwwwWnnnnnnwwwwwWWWWvwWk",
-      "kvnWWWWWWWWWWvvvvvvWWWWWWWWWvnWk",
-      "kvwWnnnnnnnnnnnnnnnnnnnnnnnnvwWk",
-      "kvwWWvvvvvvvvvvvvvvvvvvvvvvWvwWk",
-      "kvnWWwwwwWWWwwwwwWWWWnWwwwwWvnWk",
-      "kvWWWWWWWWWWWWWWWWWWWWWWWWWWvWWk",
-      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "S": "#fff2e2",
-      "a": "#e8806e",
-      "r": "#c4423a",
-      "s": "#93303a",
-      "R": "#5e1f2c",
-      "y": "#d88a4c",
-      "v": "#e6bf88",
-      "w": "#c38f58",
-      "W": "#93633a",
-      "n": "#5f3d26",
-      "g": "#7ea452",
-      "G": "#456c36",
-      "z": "#2c4a28"
-     },
-     "acts": [
-      {
-       "w": "모든 포켓몬",
-       "a": "상자 앞에 와서 사과를 하나 집어 먹어요",
-       "x": {
-        "at": "front",
-        "an": "Eat"
-       }
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "상자 위에 올라가 사과 사이에 앉아요",
-       "x": {
-        "at": "top"
-       }
-      },
-      {
-       "w": "풀 타입",
-       "a": "덩굴 채찍 기술로 사과를 하나 끌어와요",
-       "x": {
-        "at": "far",
-        "m": "skill"
-       }
-      }
-     ],
-     "fit": "열매나무 옆, 가을"
-    },
-    {
-     "id": "firewood-stack",
-     "n": "장작 더미",
-     "k": "쉼터",
-     "d": "통나무를 피라미드 모양으로 쌓은 장작 더미예요. 자른 면에 나이테를 그려 넣었어요.",
-     "px": [
-      ".................kBBBBkk..............",
-      "................kBBbBnbbk.............",
-      "...............kbbbbnbbnbk............",
-      "..............kbbhhhnnnbbk............",
-      ".............kbhFFFFhnnbnnk...........",
-      "............kbhhhhhhdfmnnnk...........",
-      "............kbhhFhhffffmnnk...........",
-      "............kbhhFddffdfmnk............",
-      "............kbhhdffdfFFmnk............",
-      "............knhdfddfdFmnkkkkk.........",
-      "...........kbBnfdffdFFmbBBBbnk........",
-      "..........kBBBnnfFFFmmbBBbbbbbk.......",
-      ".........kbbbbnnmmmmmbbbbnnbbbbk......",
-      "........kbhFFhnnbnbbbhhFFhhnnbbk......",
-      ".......kbFFhhhFfnbnbhFhhhhFfmnnnk.....",
-      "......kbhFhFFFfdmmnbFhFhhffdmnnnk.....",
-      "......kbFhFhhffdfmbhFFhFdfdffmnnk.....",
-      "......kbFhhfdfdffmbhhFFfddffdmnk......",
-      "......kbFhfffdfFFmbhhdddfffFdmnk......",
-      "......knhdfddfFFFmknfddffFddmnkkkk....",
-      ".....kBBnfddfdFFmkBnnffdddFmmkBbBBkk..",
-      "....kBBBnnfFFFFmBBBbnmddddmmBBbBbbnbk.",
-      "...kbbbbnbmmmmmBbbbbnmmmmmmBbbbbbnbbk.",
-      "..kbbFFFFnnbbnbbhhhhnnbbnbbbhhhhnnbnbk",
-      ".kbhFhFhhFnbnbbhhFFhhfnbnbbhFFFFhnnnnk",
-      "kbbhFhhhffdmnbhhhhhhdfmmnbhFhhhfdfmnnk",
-      "kbhhFFhdffdmnbhhFFFddffmbhhhFhfdfdmnnk",
-      "kbhhhFdfddfmbhhhFffffdfmbhFhFfdfddmnnk",
-      "kbhhdffdfddmbbFhfdfffdFmbhFfdffffdmnk.",
-      "knhdfdffdFdmnnFfdfddFFFmnnffddfdFdmnk.",
-      ".knfdffFFdmnknfdfffFdFmnknnfffFFdmnk..",
-      "..knffddFmmkkknfddddFmmkkknmfFddmmk...",
-      "...kmmmmmkk...kmmmFmmmk...kkmmmmkk....",
-      "....kkkkk......kkmmkkk......kkkk......",
-      ".................kk..................."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "h": "#ead6ae",
-      "f": "#d0b088",
-      "F": "#a8845e",
-      "d": "#7a5a3e",
-      "B": "#9a7856",
-      "b": "#5e4434",
-      "n": "#3e2c26",
-      "m": "#2e2422",
-      "z": "#2c4a28",
-      "g": "#5e8a3e",
-      "G": "#3e6630"
-     },
-     "acts": [
-      {
-       "w": "불꽃 타입",
-       "a": "장작 옆에 앉아 불을 붙이고 쬐어요 (모닥불처럼)",
-       "x": {
-        "m": "skill",
-        "fx": "glow"
-       }
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "장작 사이 틈에 쏙 들어가 숨어요",
-       "x": {
-        "at": [
-         0.5,
-         0.97
-        ],
-        "m": "speek",
-        "back": true
-       }
-      },
-      {
-       "w": "격투 타입",
-       "a": "장작 앞에서 기술을 써서 통나무를 쪼개요",
-       "x": {
-        "m": "skill",
-        "an": "Attack"
-       }
-      },
-      {
-       "w": "물·얼음 타입",
-       "a": "불 냄새가 나서 피해 가요",
-       "x": {
-        "m": "avoid"
-       }
-      }
-     ],
-     "fit": "모닥불 옆"
     }
    ]
   }
