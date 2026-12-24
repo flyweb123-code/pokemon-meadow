@@ -1,6 +1,878 @@
 {
  "days": [
   {
+   "at": 1798152565823,
+   "theme": "숲속 꼬마 캠핑장",
+   "note": "크리스마스 아침이지만 크리스마스 테마는 벌써 두 번 했어요. 그래서 오늘은 겨울에도 따뜻한 캠핑장으로 정했어요. 랜턴만 진짜로 빛을 내고, 해먹·카누는 올라타는 소품이에요. 침낭은 땅에 깔리는 낮은 소품으로 그렸어요.",
+   "items": [
+    {
+     "id": "cmp-tent",
+     "n": "꼬마 세모 텐트",
+     "k": "쉼터",
+     "d": "주황 천을 세모로 친 꼬마 텐트예요. 왼쪽 면은 햇빛을 받아 밝고, 가운데 문은 한쪽 자락을 말아 올려 안이 어둡게 보여요. 꼭대기엔 빨간 깃발.",
+     "px": [
+      "............kgffk.........",
+      "............kgkk..........",
+      "...........kHok...........",
+      "..........kHHook..........",
+      ".........kHHOoook.........",
+      ".........kHHOoook.........",
+      "........kHHOOooook........",
+      ".......kHHOOOoooook.......",
+      ".......kHHOOnnooook.......",
+      "......kHHOOynnoooook......",
+      ".....kHHOOOynnooooook.....",
+      "....kHHOOOynnnnooooodk....",
+      "....kHHOOOywnnnooooodk....",
+      "...kHHOOOywnnnnnooooddk...",
+      "..kHHOOOOywnNNNnoooodddk..",
+      "..kHHOOOOywnNNNnoooodddk..",
+      ".kHHOOOOywnnNNNnnoooodddk.",
+      "kHHOOOOOywnnNNNnnooooodddk",
+      "gddddddywnnnNNNnnndddddddg",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkk"
+     ],
+     "pal": {
+      "k": "#20202c",
+      "H": "#f6b06a",
+      "O": "#e8863a",
+      "o": "#c4622a",
+      "d": "#8a4020",
+      "n": "#4a3030",
+      "N": "#2e2026",
+      "w": "#ffe0b0",
+      "y": "#f2c890",
+      "g": "#9a9aa8",
+      "f": "#e04848"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "텐트 문으로 쏙 들어가 숨었다가 문 틈으로 고개만 빼꼼 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.95
+        ],
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "텐트 안으로 쏙 들어가 문 틈으로 고개만 빼꼼 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "텐트 문 앞에 엎드려 꾸벅꾸벅 낮잠을 자요",
+       "x": {
+        "at": "front",
+        "an": "Sleep"
+       },
+       "l": [
+        "텐트 문 앞에 엎드려 꾸벅꾸벅 낮잠을 잤다.",
+        "텐트 앞에 몸을 말고 새근새근 잠들었다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "텐트 꼭대기 깃발 옆으로 날아올라 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "텐트 꼭대기 깃발 옆에 날아올라 앉았다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "텐트 말뚝을 툭툭 박아 텐트를 단단히 세워요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "텐트 말뚝을 툭툭 박아 단단히 세웠다."
+       ]
+      }
+     ],
+     "fit": "캠핑장 한가운데, 나무 그늘 옆"
+    },
+    {
+     "id": "cmp-lantern",
+     "n": "캠핑 랜턴",
+     "k": "조명",
+     "d": "빨간 뚜껑과 손잡이 고리가 달린 석유 캠핑 랜턴이에요. 유리 안에서 작은 불꽃이 흔들리고, 밤이 되면 둘레를 노랗게 밝혀요.",
+     "px": [
+      "....kkkkkk....",
+      "...k......k...",
+      "...k.kkkk.k...",
+      "...kkLRRrkk...",
+      ".kkLLRRRRrrkk.",
+      ".kddddddddddk.",
+      "..kWyyyyyygk..",
+      "..kWyyffyygk..",
+      "..kWyfFFfygk..",
+      "..kWyfFeFfgk..",
+      "..kWyyccyygk..",
+      "..kyyyyyyggk..",
+      ".kddddddddddk.",
+      ".kLLRRRRRRrrk.",
+      ".kLRRRRRRRrrk.",
+      ".kLRRRRRRrrdk.",
+      ".kRRRRRRRrrdk.",
+      ".krrrrrrrrddk.",
+      ".kddddddddddk.",
+      "..kkkkkkkkkk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "L": "#f08a6a",
+      "R": "#d0503a",
+      "r": "#a03a2a",
+      "d": "#6a2a22",
+      "W": "#fffbe8",
+      "y": "#fff2a8",
+      "g": "#e8c878",
+      "f": "#ffd040",
+      "F": "#ff8a2a",
+      "e": "#e04030",
+      "c": "#6a4a3a"
+     },
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "랜턴 곁에 앉아 불꽃을 쬐며 꼬리를 살랑여요",
+       "x": {
+        "at": "side",
+        "an": "Eat"
+       },
+       "l": [
+        "캠핑 랜턴 곁에 앉아 불꽃을 쬐며 꼬리를 살랑였다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "랜턴 불빛 높이에서 둘레를 빙빙 날아요",
+       "x": {
+        "m": "flap circ"
+       },
+       "l": [
+        "캠핑 랜턴 불빛 둘레를 빙빙 날아다녔다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "랜턴 옆에 기대 불빛을 바라보다 스르르 잠들어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "캠핑 랜턴 옆에 기대 불빛을 보다 스르르 잠들었다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "랜턴에 다가갔다가 뜨거운 유리에 놀라 뒤로 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "캠핑 랜턴에 다가갔다가 뜨거운 유리에 화들짝 물러났다."
+       ]
+      }
+     ],
+     "fit": "텐트 옆, 의자 옆 밤 자리",
+     "glow": 1
+    },
+    {
+     "id": "cmp-hammock",
+     "n": "줄무늬 해먹",
+     "k": "놀이",
+     "d": "두 나무 기둥 사이에 크림·빨강 줄무늬 해먹을 밧줄로 걸었어요. 가운데가 축 처져 있어 누우면 쏙 들어가요.",
+     "px": [
+      ".kkkk....................kkkk.",
+      ".kYtk....................kYtk.",
+      ".kTtkc..................ckTtk.",
+      ".kTtk.c................c.kTtk.",
+      ".kTtk..c..............c..kTtk.",
+      ".kTtk..kWkk........kkWk..kTtk.",
+      ".kTtk..kWRRkk....kkRRWk..kTtk.",
+      ".kTtk..kwWRRWkkkkWRRWwk..kTtk.",
+      ".kTtk...kwRRWWRRWWRRwk...kTtk.",
+      ".kTtk....kwRWWRRWWRwk....kTtk.",
+      ".kTtk.....kkrrwwrrkk.....kTtk.",
+      ".kTtk.......kkkkkk.......kTtk.",
+      ".kTtk....................kTtk.",
+      ".kTtk....................kTtk.",
+      ".kTtk....................kTtk.",
+      ".kTtk....................kTtk.",
+      ".kTtk....................kTtk.",
+      ".kkkk....................kkkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "T": "#b88048",
+      "t": "#8a5a30",
+      "Y": "#e0b070",
+      "W": "#fff0d8",
+      "w": "#e0c8a0",
+      "R": "#e06a4a",
+      "L": "#f08a6a",
+      "r": "#b04a34",
+      "c": "#8a6a48"
+     },
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "해먹 가운데에 들어가 앉아 흔들흔들 낮잠을 자요",
+       "x": {
+        "at": [
+         0.5,
+         0.6
+        ],
+        "m": "ride",
+        "an": "Sleep",
+        "fx": "swing"
+       },
+       "l": [
+        "해먹에 올라타 흔들흔들 낮잠을 잤다."
+       ],
+       "li": [
+        "해먹 가운데 쏙 들어가 앉아 흔들흔들 졸았다."
+       ]
+      },
+      {
+       "w": "보통 크기 포켓몬 / 큰 포켓몬",
+       "a": "해먹에 올라타 누워 하늘을 올려다봐요",
+       "x": {
+        "at": [
+         0.5,
+         0.55
+        ],
+        "m": "ride",
+        "fx": "swing"
+       },
+       "l": [
+        "해먹에 올라타 누워 하늘을 올려다봤다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "해먹을 밀어 크게 흔들어 줘요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "해먹을 힘껏 밀어 크게 흔들어 줬다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "기둥 꼭대기로 날아올라 앉아 해먹을 내려다봐요",
+       "x": {
+        "at": [
+         0.08,
+         0.02
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "해먹 기둥 꼭대기에 날아올라 앉아 아래를 내려다봤다."
+       ]
+      }
+     ],
+     "fit": "나무 그늘, 연못 바람 부는 곳"
+    },
+    {
+     "id": "cmp-cooler",
+     "n": "캠핑 아이스박스",
+     "k": "살림",
+     "d": "파란 몸통에 흰 뚜껑, 손잡이가 달린 아이스박스예요. 뚜껑 아랫면과 몸통 오른쪽을 한 단계 어둡게 칠해 상자처럼 보여요.",
+     "px": [
+      "...kkkkkkkkkkkk...",
+      "...k..........k...",
+      ".kkkkkkkkkkkkkkkk.",
+      ".kWWWWWWWWWWWWwwk.",
+      ".kwwwwwwwwwwwwwsk.",
+      ".kkkkkkkkkkkkkkkk.",
+      ".kBBbbbbbbbbbbbdk.",
+      ".kBbbbbbbbbbbbbdk.",
+      ".kBbbbbWWWWbbbbdk.",
+      ".kBbbbbwwwwbbbbdk.",
+      ".kbbbbbbbbbbbbbdk.",
+      ".kbbbbbbbbbbbbddk.",
+      ".kddddddddddddddk.",
+      "..kkkkkkkkkkkkkk.."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "W": "#f8f8f4",
+      "w": "#d8dce4",
+      "s": "#b0b4c0",
+      "B": "#6aa8e0",
+      "b": "#4a88c8",
+      "d": "#2e5a94"
+     },
+     "acts": [
+      {
+       "w": "얼음 타입",
+       "a": "아이스박스 뚜껑 위에 올라가 시원하게 엎드려 자요",
+       "x": {
+        "at": "top",
+        "m": "climb",
+        "an": "Sleep"
+       },
+       "l": [
+        "아이스박스 뚜껑 위에 올라가 시원하게 엎드려 잤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "아이스박스를 열고 시원한 열매를 꺼내 냠냠 먹어요",
+       "x": {
+        "at": "front",
+        "an": "Eat"
+       },
+       "l": [
+        "아이스박스에서 시원한 열매를 꺼내 냠냠 먹었다.",
+        "아이스박스 앞에서 차가운 열매를 아삭 베어 물었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "아이스박스 뒤에 숨었다가 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "아이스박스 뒤에 숨었다가 옆으로 고개를 빼꼼 내밀었다."
+       ]
+      }
+     ],
+     "fit": "텐트 옆, 냄비 옆"
+    },
+    {
+     "id": "cmp-camp-chair",
+     "n": "접이식 캠핑 의자",
+     "k": "쉼터",
+     "d": "빨간 천을 씌운 접이식 캠핑 의자예요. 회색 금속 다리가 아래에서 엇갈리고, 양쪽 팔걸이가 있어요.",
+     "px": [
+      "...kkkkkkkkkk...",
+      "...kRRRRRRRrk...",
+      "...kRLRRRRRrk...",
+      "...kRRRRRRRrk...",
+      "...kRRRRRRRrk...",
+      "kkkkRRRRRRRrkkkk",
+      "kmmkrrrrrrrrkmmk",
+      ".kmkRRRRRRRRkmk.",
+      ".kmkrrrrrrrrkmk.",
+      ".kmkkkkkkkkkkmk.",
+      ".kmk........kmk.",
+      ".kmk........kmk.",
+      ".kmkk......kkmk.",
+      ".kmkmk....kmkmk.",
+      ".kmk.kmkkmk.kmk.",
+      ".kmk..kmmk..kmk.",
+      ".kmk........kmk.",
+      ".kkk........kkk."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "R": "#d85a48",
+      "L": "#f08a70",
+      "r": "#a8402e",
+      "m": "#a8acb8"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "의자에 올라가 앉아 다리를 달랑달랑 흔들어요",
+       "x": {
+        "at": [
+         0.5,
+         0.45
+        ],
+        "m": "climb"
+       },
+       "l": [
+        "캠핑 의자에 올라가 앉아 다리를 달랑달랑 흔들었다."
+       ]
+      },
+      {
+       "w": "보통 크기 포켓몬 / 큰 포켓몬",
+       "a": "의자에 앉아 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": [
+         0.5,
+         0.45
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "캠핑 의자에 앉아 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "의자 등받이 위로 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "캠핑 의자 등받이 위에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "의자 밑으로 들어가 엇갈린 다리 사이에 숨어요",
+       "x": {
+        "at": [
+         0.5,
+         1
+        ],
+        "m": "hide",
+        "back": true
+       },
+       "l": [
+        "캠핑 의자 밑 엇갈린 다리 사이에 숨었다."
+       ]
+      }
+     ],
+     "fit": "랜턴 옆, 냄비 앞"
+    },
+    {
+     "id": "cmp-tripod-pot",
+     "n": "삼발이 무쇠 솥",
+     "k": "요리",
+     "d": "나무 세 개를 묶은 삼발이에 사슬로 무쇠 솥을 매달았어요. 밑에는 장작이 엇갈려 있고 숯이 빨갛게 남아 있어요.",
+     "px": [
+      ".........kk.........",
+      "........kTtk........",
+      "........kTmk........",
+      ".......kTmktk.......",
+      ".......kTkmtk.......",
+      "......kTkmkktk......",
+      "......kTkkmktk......",
+      ".....kkTkmkktkk.....",
+      "....kIIIIIIIIIIk....",
+      ".....kIIiiiiijk.....",
+      "....kIIHiiiiiijk....",
+      "....kIIHiiiiiijk....",
+      "....kIIiiiiiiijk....",
+      "...kTIIiiiiiiijtk...",
+      "...kTkIIiiiiijktk...",
+      "...kTkkIIiiijkktk...",
+      "..kTk..kekEek..ktk..",
+      "..kTkkkeeEeeekkktk..",
+      ".kTkYLLLLLLLLLLYktk.",
+      ".kTkYllllllllllYktk.",
+      "..k.kkkkkkkkkkkk.k..",
+      "...................."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "T": "#b88048",
+      "t": "#8a5a30",
+      "m": "#9a9aa8",
+      "i": "#4a4a5a",
+      "I": "#7a7a90",
+      "j": "#30303c",
+      "H": "#c8c8d8",
+      "L": "#b07a44",
+      "l": "#7a5030",
+      "Y": "#e8c890",
+      "e": "#e05030",
+      "E": "#ffa040"
+     },
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "솥 밑 숯에 불을 훅 불어 넣어 다시 살려요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "삼발이 솥 밑 숯에 불을 훅 불어 넣었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "솥 옆에 앉아 끓는 스튜를 한 입 맛봐요",
+       "x": {
+        "at": "side",
+        "an": "Eat"
+       },
+       "l": [
+        "삼발이 솥 옆에 앉아 끓는 스튜를 한 입 맛봤다.",
+        "무쇠 솥 스튜 냄새를 맡고 와서 한 숟갈 떠먹었다."
+       ]
+      },
+      {
+       "w": "물 타입",
+       "a": "솥에 물을 뿜어 채워 줘요",
+       "x": {
+        "at": "side",
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "무쇠 솥에 물을 쭉 뿜어 가득 채워 줬다."
+       ]
+      },
+      {
+       "w": "날개 있는 포켓몬",
+       "a": "삼발이 꼭대기 매듭 위로 날아와 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "삼발이 꼭대기 매듭 위에 날아와 앉았다."
+       ]
+      }
+     ],
+     "fit": "캠핑장 가운데, 의자 앞"
+    },
+    {
+     "id": "cmp-chopping-block",
+     "n": "장작 패는 그루터기",
+     "k": "살림",
+     "d": "나이테가 보이는 그루터기에 손도끼가 콕 박혀 있고, 옆에 쪼갠 장작 두 토막이 있어요. 껍질엔 세로 결을 넣었어요.",
+     "px": [
+      "............khhk....",
+      ".....kkkk.kkhhk.....",
+      "....kWSSSkhhhk......",
+      "..kkkSSSShhkkk......",
+      ".kYYYssSShyYYYk.....",
+      ".kYYyYYyyYYyYYk.....",
+      ".kbLBbYYYYBBDDk.....",
+      ".kbLBbBBBbBBDDkkkk..",
+      ".kbLBbBBBbBBDDkYYYk.",
+      ".kbLBbBBBbBBDDkYYyk.",
+      ".kbLBbBBBbBBDDkYYYYk",
+      ".kbLBbBBBbBBDDkBLBDk",
+      ".kbLBbBBBbBBDDkBBBDk",
+      ".kbLDbDDDbDDDDkBBBDk",
+      "..kkkkkkkkkkkk.kkkk.",
+      "...................."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "B": "#9a6a3c",
+      "b": "#7a5030",
+      "D": "#5e3a22",
+      "L": "#b8824a",
+      "Y": "#f0cc88",
+      "y": "#c8a060",
+      "h": "#d8a868",
+      "S": "#b8bcc8",
+      "s": "#8a8e9c",
+      "W": "#f0f4ff"
+     },
+     "acts": [
+      {
+       "w": "격투 타입",
+       "a": "장작을 그루터기에 올리고 손날로 쩍 쪼개요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "그루터기 위 장작을 손날로 쩍 쪼갰다.",
+        "장작을 그루터기에 올려 한 번에 쩍 갈랐다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "그루터기 위에 올라가 앉아 쉬어요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "장작 그루터기 위에 올라가 앉아 쉬었다."
+       ]
+      },
+      {
+       "w": "풀·벌레 타입",
+       "a": "그루터기 나이테를 세며 냄새를 킁킁 맡아요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "그루터기 나이테에 코를 대고 킁킁 냄새를 맡았다."
+       ]
+      }
+     ],
+     "fit": "삼발이 솥 옆, 숲 가장자리"
+    },
+    {
+     "id": "cmp-sleeping-bag",
+     "n": "파란 침낭",
+     "k": "쉼터",
+     "d": "파란 누빔 침낭을 펼쳐 두었어요. 머리 쪽은 주황 안감이 접혀 보이고, 크림색 베개와 지퍼 줄이 있어요. 땅에 깔린 낮은 소품이에요.",
+     "px": [
+      "......kkkkkkkkkkkkkkk...",
+      ".kkkkkLLBBBBBBBBBBBBBkk.",
+      "kPPPPkOLBBbBBbBBbBBbBBk.",
+      "kPppPkOLBBbBBbBBbBBbBBBk",
+      "kPppPkOLBBbBBbBBbBBbBBBk",
+      "kPppPkOLBBbBBbBBbBBbBBBk",
+      "kPppPkOLBBbBBbBBbBBbBBBk",
+      "kPPPPkOLzzzzzzzzzzzzzzBk",
+      "kppppkOLbbdbbdbbdbbdbbbk",
+      ".kkkkkOLbbdbbdbbdbbdbbk.",
+      "......kkddddddddddddkk..",
+      "........kkkkkkkkkkkk...."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "P": "#fff4e0",
+      "p": "#e0ccaa",
+      "O": "#e89a50",
+      "L": "#f6c07a",
+      "B": "#6a8ad0",
+      "b": "#4a68b0",
+      "d": "#304a88",
+      "z": "#d0d4e0"
+     },
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "침낭 속에 들어가 얼굴만 내밀고 쿨쿨 자요",
+       "x": {
+        "at": [
+         0.35,
+         0.6
+        ],
+        "m": "hide",
+        "an": "Sleep",
+        "back": true
+       },
+       "l": [
+        "침낭 속에 들어가 얼굴만 내밀고 쿨쿨 잤다.",
+        "침낭 지퍼를 올리고 얼굴만 내민 채 새근새근 잠들었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "베개 위에 동그랗게 몸을 말고 누워요",
+       "x": {
+        "at": [
+         0.12,
+         0.5
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "침낭 베개 위에 동그랗게 몸을 말고 누웠다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "침낭을 탈탈 털어 다시 반듯하게 펴요",
+       "x": {
+        "at": "side",
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "침낭을 탈탈 털어 다시 반듯하게 폈다."
+       ]
+      }
+     ],
+     "fit": "텐트 앞, 랜턴 옆"
+    },
+    {
+     "id": "cmp-canoe",
+     "n": "꼬마 카누",
+     "k": "놀이",
+     "d": "양 끝이 위로 휜 빨간 나무 카누예요. 안쪽 테두리는 밝은 나무색이고, 노 하나가 카누 안에 꽂혀 있어요.",
+     "px": [
+      "..................kPPPk.......",
+      "...................kPk........",
+      ".kk................kPk.....kk.",
+      ".kRk...............kPk....kRk.",
+      ".kRRkkkkkkkkkkkkkkkkPkkkkkRRk.",
+      ".kLLGGGGGGGGGGGGGGGGGGGGGGRrk.",
+      "..kLRRRRRRRRRRRRRRRRRRRRRRrk..",
+      "..kRRRRRRRRRRRRRRRRRRRRRRRrk..",
+      "...kRRRRRRRRRRRRRRRRRRRRRrk...",
+      "...krrrrrrrrrrrrrrrrrrrrrdk...",
+      "....kddddddddddddddddddddk....",
+      ".....kkkkkkkkkkkkkkkkkkkk....."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "R": "#d0603a",
+      "L": "#f08a5a",
+      "r": "#a8442a",
+      "d": "#7a2e20",
+      "G": "#e8c080",
+      "P": "#c89050"
+     },
+     "acts": [
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "카누에 올라타 앉아 노를 저어요",
+       "x": {
+        "at": [
+         0.5,
+         0.45
+        ],
+        "m": "ride",
+        "fx": "swing"
+       },
+       "l": [
+        "카누에 올라타 앉아 영차영차 노를 저었다."
+       ],
+       "li": [
+        "카누 안에 들어가 앉아 노를 저었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "카누 안에 쏙 들어가 앉아 고개만 내밀어요",
+       "x": {
+        "at": [
+         0.5,
+         0.6
+        ],
+        "m": "ride peek",
+        "back": true
+       },
+       "l": [
+        "카누 안에 쏙 들어가 앉아 고개만 내밀었다."
+       ],
+       "li": [
+        "카누 구멍 같은 안쪽에 쏙 들어가 앉았다."
+       ]
+      },
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "카누 뾰족한 뱃머리 위로 날아와 앉아요",
+       "x": {
+        "at": [
+         0.06,
+         0.1
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "카누 뱃머리 끝에 날아와 앉았다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "카누를 밀어 앞뒤로 흔들흔들하게 해요",
+       "x": {
+        "m": "push",
+        "an": "Attack",
+        "fx": "swing"
+       },
+       "l": [
+        "카누를 영차 밀어 흔들흔들하게 만들었다."
+       ]
+      }
+     ],
+     "fit": "연못가, 낚시터 옆"
+    },
+    {
+     "id": "cmp-trail-sign",
+     "n": "등산로 이정표",
+     "k": "길잡이",
+     "d": "나무 기둥에 화살표 판 세 장이 서로 다른 쪽을 가리켜요. 판마다 빨강·파랑·노랑 등산로 표시를 칠했고, 밑동은 돌무더기로 받쳤어요.",
+     "px": [
+      "........kk........",
+      ".......kWtk.......",
+      "....kkkkTtkkkkkk..",
+      "...kWWWWWWWWWWWWk.",
+      "...kwwrrwwwwwwwwwk",
+      "...kvvvvvvvvvvvvk.",
+      "....kkkkTtkkkkkk..",
+      ".......kTtk.......",
+      "..kkkkkkTtkkkk....",
+      ".kWWWWWWWWWWWWk...",
+      "kwwwbbwwwwwwwwk...",
+      ".kvvvvvvvvvvvvk...",
+      "..kkkkkkTtkkkk....",
+      ".......kTtk.......",
+      "......kkTtkkkkk...",
+      ".....kWWWWWWWWWk..",
+      ".....kwwwwwyywwwk.",
+      ".....kvvvvvvvvvk..",
+      "......kkTtkkkkk...",
+      ".....kkkTtkkk.....",
+      "....kGGGttGGGk....",
+      "....kgggggsssk....",
+      "...kggggggssssk...",
+      "....kkkkkkkkkk...."
+     ],
+     "pal": {
+      "k": "#20202c",
+      "T": "#a87440",
+      "t": "#7a5030",
+      "W": "#f0c888",
+      "w": "#d0a060",
+      "v": "#a87a44",
+      "r": "#d84a3a",
+      "b": "#4a7ac8",
+      "y": "#f0c040",
+      "G": "#c8c4b8",
+      "g": "#9a968c",
+      "s": "#6e6a64"
+     },
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "이정표 꼭대기로 날아올라 앉아 갈 길을 살펴요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "등산로 이정표 꼭대기에 날아올라 앉아 갈 길을 살폈다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "이정표 앞에서 화살표를 올려다보며 고개를 갸웃해요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "등산로 이정표 화살표를 올려다보며 고개를 갸웃했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "이정표 기둥 뒤에 숨었다가 옆으로 빼꼼 내다봐요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "이정표 기둥 뒤에 숨었다가 옆으로 빼꼼 내다봤다."
+       ]
+      }
+     ],
+     "fit": "캠핑장 입구, 길 갈림목"
+    }
+   ]
+  },
+  {
    "at": 1798066113498,
    "theme": "숲속 꼬마 열기구 축제",
    "note": "크리스마스이브라 들뜬 마음으로 하늘을 나는 축제 마당을 꾸몄어요! 열기구와 버너가 중심이고, 모래주머니·밧줄 말뚝·천 더미는 쉬는 자리, 사다리·송풍기·깃발 줄은 오르고 날갯짓하는 놀이로 나눴어요.",
@@ -60221,948 +61093,6 @@
       "Z": "#9e9078",
       "k": "#20202c"
      }
-    }
-   ]
-  },
-  {
-   "at": 1792968636307,
-   "theme": "숲속 음악회",
-   "note": "오늘은 풀밭에 작은 음악회를 열어 봤어요! 두드리고, 누르고, 흔들고, 튕기는 악기마다 포켓몬이 직접 소리를 낼 수 있게 동작을 나눴고, 종 걸이와 풍경은 매단 부분만 따로 흔들려요.",
-   "items": [
-    {
-     "id": "big-drum",
-     "n": "빨간 큰북",
-     "k": "놀이",
-     "d": "빨간 몸통에 금색 테를 두르고 크림색 가죽을 씌운 큰북이에요. 몸통에 엮은 끈이 지그재그로 둘러져 있어요.",
-     "px": [
-      "........................",
-      ".....kkkkkkkkkkkkkk.....",
-      "...kkaaaaabbbbbbbbbkk...",
-      "..kaaaaaabbbbbbbbbbbbk..",
-      ".kaababbbbbbbbbbbbcccck.",
-      ".kbbbbbbbbbbbbbccccccck.",
-      ".kRbbbbbbbbccccccccccUk.",
-      ".kGRRbbbbbcccccccccUUJk.",
-      ".kGGGGSSSSSSSSTTTTIJJJk.",
-      ".kRcGGHHHHHHHHIIIIIJcUk.",
-      ".kRbRRHHHcHHHHIcIITUbUk.",
-      ".kRRbRSSSbSSSSTbTTTUbUk.",
-      ".kRRVRSSbSbSSSbTbTTbUUk.",
-      ".kRRVRSSbSbSSSbTbTTbUUk.",
-      ".kRRRbSbSSbSSSbTTbTbUUk.",
-      ".kRRRbSbSSSbSbTTTbbUUUk.",
-      ".kRRRRbSSSSbSbTTTTbUUUk.",
-      ".kRRRRcSSSSSbSTTTTcUUUk.",
-      ".kHHRRSSSSSScSTTTTTUIIk.",
-      ".kGGHHHHHSSSSSTIIIIIJJk.",
-      "..kkGGHHHHHHHHIIIIIJkk..",
-      "....kkkkkHHHHHIkkkkk....",
-      ".........kkkkkk........."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "R": "#e08262",
-      "S": "#b85a40",
-      "T": "#823a2c",
-      "U": "#5a2a24",
-      "V": "#f2a688",
-      "G": "#f6dc8a",
-      "H": "#e0b050",
-      "I": "#b07c30",
-      "J": "#7a5224",
-      "a": "#fbf4e2",
-      "b": "#e6d6b0",
-      "c": "#bca880"
-     },
-     "acts": [
-      {
-       "w": "격투 타입",
-       "a": "북 앞에 서서 주먹으로 둥둥 두드려요",
-       "x": {
-        "at": "front",
-        "m": "push",
-        "an": "Attack",
-        "fx": "swing"
-       }
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "북 위로 올라가 가죽 위에 동그랗게 앉아요",
-       "x": {
-        "at": "top",
-        "m": "climb"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "북 옆에 기대어 졸아요",
-       "x": {
-        "at": "under",
-        "an": "Sleep"
-       }
-      }
-     ],
-     "fit": "모닥불 근처, 넓은 풀밭",
-     "glow": 0
-    },
-    {
-     "id": "horn-gramophone",
-     "n": "나팔 축음기",
-     "k": "쉼터",
-     "d": "나무 상자 위에 까만 음반이 돌고, 커다란 놋쇠 나팔이 꽃처럼 피어 있는 옛날 축음기예요.",
-     "px": [
-      ".....kkkkkk...........",
-      "...kkGGGGGHkk.........",
-      "..kGGVGGGHHHHk........",
-      ".kGGVGIIIIHIHHk.......",
-      "kGGGGIIJJIIHHHIk......",
-      "kGGGIJJKKJJIHIIk......",
-      "kIIIIJKKKKJIIIIk......",
-      "kGGHIJJKKJJIIIIk......",
-      "kHHHHIIJJIIIIIIk......",
-      ".kHHIHIIIIIIIIk.......",
-      "..kHHHIIIIIIIk........",
-      "...kkIIIIIIIk...k.....",
-      ".....kkkkkHIk..knk....",
-      "..........kHIkknnk....",
-      "..........kHIknknk....",
-      "......kkkkkkHInknk....",
-      ".....kqqooooonoonk....",
-      "....kooooooGomoonk....",
-      "...kAAAooooooooAAAk...",
-      "...kADDDDDDDDDDDDEk...",
-      "...kAAABBBBBDDDDEEk...",
-      "...kAAEEEEEEEEEBEEk...",
-      "...kAAEDDDGHDDDBEEk...",
-      "...kAAEBBBBBBBBBEEk...",
-      "...kAAABBBBBDDDDEEk...",
-      "...kEEkkkkkkkkkkEEk...",
-      "....kk..........kk...."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "A": "#ecc48a",
-      "B": "#c08a52",
-      "D": "#8e5c32",
-      "E": "#5e3a20",
-      "G": "#f6dc8a",
-      "H": "#e0b050",
-      "I": "#b07c30",
-      "J": "#7a5224",
-      "K": "#4a3020",
-      "V": "#fff4c0",
-      "o": "#3a3440",
-      "q": "#6a6478",
-      "m": "#eef0f2",
-      "n": "#9aa2b0"
-     },
-     "acts": [
-      {
-       "w": "모든 포켓몬",
-       "a": "나팔 앞에 앉아 음악을 들으며 꾸벅꾸벅 졸아요",
-       "x": {
-        "at": "front",
-        "an": "Sleep"
-       }
-      },
-      {
-       "w": "작은 날개 있는 포켓몬",
-       "a": "서 있던 자리에서 날아올라 나팔 끝 테두리에 앉아요",
-       "x": {
-        "at": [
-         0.3,
-         0.08
-        ],
-        "m": "fly"
-       }
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "상자 옆에서 나팔 속을 빼꼼 들여다봐요",
-       "x": {
-        "at": "side",
-        "m": "speek"
-       }
-      }
-     ],
-     "fit": "벤치나 그루터기 옆, 조용한 구석",
-     "glow": 0
-    },
-    {
-     "id": "wood-xylophone",
-     "n": "나무 실로폰",
-     "k": "놀이",
-     "d": "나무 받침 위에 일곱 빛깔 건반이 길이 순서대로 놓인 실로폰이에요. 왼쪽 긴 건반은 낮은 소리, 오른쪽 짧은 건반은 높은 소리가 나요.",
-     "px": [
-      "..kk........................",
-      ".kRSkkk.kk..................",
-      ".kvSkOPkYZkkk.kk............",
-      "kDvwDOwkYZkbckfgkkk.kk......",
-      "kERSEOPDYwDbwkfgkRSkOPkkk...",
-      ".kRSkOPEYZEbcDfwDRwkOPkYZk..",
-      ".kRSkOPkYZkbcEfgERSDOwDYwkk.",
-      ".kRSkOPkYZkbckfgkRSEOPEYZDDk",
-      ".kRSkOPkYZkbckfgkRSkOPkYZDDk",
-      ".kRSkOPkYZkbckfgkRSDOwDywEEk",
-      ".kRSkOPkYZkbcDfwDTwEQQEEkkk.",
-      ".kRSkOPDYwDdwEhhEEkkkkkk....",
-      "kDRwDQwEyyEEkkkkkk..........",
-      "kETTEEkkkkkk................",
-      ".kkkkk......................"
-     ],
-     "pal": {
-      "k": "#20202c",
-      "D": "#8e5c32",
-      "E": "#5e3a20",
-      "w": "#f6dc8a",
-      "v": "#fcd2c0",
-      "R": "#e88a6a",
-      "S": "#c4624a",
-      "T": "#8e3c30",
-      "U": "#5a2a24",
-      "O": "#f0b06a",
-      "P": "#d8884a",
-      "Q": "#a05c30",
-      "X": "#6e3c22",
-      "Y": "#f4dc7c",
-      "Z": "#dcb44c",
-      "y": "#a8822e",
-      "z": "#6a5220",
-      "b": "#9ad4ee",
-      "c": "#5aa0d4",
-      "d": "#3a6aa8",
-      "e": "#24406a",
-      "f": "#c8a8e0",
-      "g": "#9a78c0",
-      "h": "#6a4c92",
-      "i": "#40305a"
-     },
-     "acts": [
-      {
-       "w": "작은 포켓몬",
-       "a": "건반 위로 올라가 끝에서 끝까지 걸으며 도레미 소리를 내요",
-       "x": {
-        "at": "top",
-        "m": "climb walk"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "실로폰 앞에 서서 건반을 톡톡 두드려요",
-       "x": {
-        "at": "front",
-        "m": "push"
-       }
-      },
-      {
-       "w": "날개 있는 포켓몬",
-       "a": "서 있던 자리에서 날아올라 건반 위에 사뿐 내려앉아요",
-       "x": {
-        "at": "top",
-        "m": "fly"
-       }
-      }
-     ],
-     "fit": "풀밭 한가운데, 무대 앞",
-     "glow": 0
-    },
-    {
-     "id": "upright-piano",
-     "n": "숲속 업라이트 피아노",
-     "k": "놀이",
-     "d": "짙은 밤색 나무로 만든 작은 업라이트 피아노예요. 악보가 펼쳐져 있고 상아색 건반 사이로 까만 건반이 보여요.",
-     "px": [
-      "..........................",
-      ".kkkkkkkkkkkkkkkkkkkkkkkk.",
-      "kLLLLLLLLLLLLLLLLLLLLLLLPk",
-      "kPPPPPPPPPPPPPPPPPPPPPPPQk",
-      ".kLVLLPPPPPPPPPQQQQQZZZZk.",
-      ".kLVLLPPPmmmmqmmmQQQZZZZk.",
-      ".kLLLQQQQssqqssstQQQQZZZk.",
-      ".kLLLQLLLsqssssqtLLLQZZZk.",
-      ".kLLLQPPPsssssqstPPPQZZZk.",
-      ".kLLLQPPPssssssstPPPQZZZk.",
-      ".kLLLQQQQQQQQQQQQQQQQZZZk.",
-      ".kQQQQQQQQQQQQQQQQQQQQQQk.",
-      "kLLLLLLLLLLLLLLLLLLLLLLLLk",
-      ".kLwqmwqmwmmwqmwqmwmmwqZk.",
-      ".kLwqmwqmwmmwqmwqmwmmwqZk.",
-      ".kLtwwtwwtwwtwwtwwtwwtwZk.",
-      ".kZZZZZZZZZZZZZZZZZZZZZZk.",
-      ".kLLLQQQQQQQQQQQQQQQQZZZk.",
-      ".kLLLQLLLLLLLLLLLLLLQZZZk.",
-      ".kLLLQPPPPPPPPPPPPPPQZZZk.",
-      ".kLLLQQQQQQQQQQQQQQQQZZZk.",
-      ".kLLLLPPPPPGHPGQQQQQZZZZk.",
-      ".kPQQkkkkkkkkkkkkkkkkZZZk.",
-      ".kQQQk..............kZZZk.",
-      "..kkk................kkk.."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "L": "#c88660",
-      "P": "#9a5a3a",
-      "Q": "#6e3a28",
-      "Z": "#4a2620",
-      "V": "#ecb08a",
-      "s": "#f4ead2",
-      "m": "#f8f4ea",
-      "w": "#d8d0c0",
-      "t": "#b0a690",
-      "q": "#2e2a30",
-      "G": "#f6dc8a",
-      "H": "#b07c30"
-     },
-     "acts": [
-      {
-       "w": "작은 포켓몬",
-       "a": "피아노 뚜껑 위로 올라가 앉아 발을 달랑거려요",
-       "x": {
-        "at": "top",
-        "m": "climb"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "건반 앞에 서서 건반을 꾹꾹 눌러 소리를 내요",
-       "x": {
-        "at": "front",
-        "m": "push"
-       }
-      },
-      {
-       "w": "큰 포켓몬",
-       "a": "피아노 옆에 기대어 쉬어요",
-       "x": {
-        "at": "under",
-        "an": "Sleep"
-       }
-      }
-     ],
-     "fit": "벤치 맞은편, 무대 가운데",
-     "glow": 0
-    },
-    {
-     "id": "music-stand",
-     "n": "은빛 악보대",
-     "k": "장식",
-     "d": "가느다란 은빛 다리 세 개 위에 악보 한 장을 펼쳐 둔 악보대예요. 음표가 콩콩 찍혀 있어요.",
-     "px": [
-      "..............",
-      ".kkkkkkkkkkkk.",
-      "kmmmmmqmmmmmmk",
-      "ksssqqsssssstk",
-      "ksuquuuuuuqutk",
-      "ksssssssqqsstk",
-      "ksuuuuuquuuutk",
-      "kssssqsssssqtk",
-      "ksuuquuuuuqutk",
-      "kssssssssssstk",
-      "kmnnnnnnnnnnnk",
-      "kooooooooooook",
-      ".kkkkknokkkkk.",
-      ".....knok.....",
-      ".....knok.....",
-      ".....kmok.....",
-      "....kooook....",
-      ".....knok.....",
-      ".....knok.....",
-      ".....knok.....",
-      ".....knok.....",
-      "...kknnookk...",
-      "..knnknokook..",
-      ".knkk.kk.kkok.",
-      "..k........k.."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "s": "#f4ead2",
-      "m": "#fbf8f0",
-      "t": "#c8bc9c",
-      "u": "#b0a690",
-      "q": "#2e2a30",
-      "n": "#b0b8c4",
-      "o": "#747c8a"
-     },
-     "acts": [
-      {
-       "w": "작은 날개 있는 포켓몬",
-       "a": "서 있던 자리에서 날아올라 악보대 꼭대기에 앉아요",
-       "x": {
-        "at": "top",
-        "m": "fly"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "악보대 앞에 서서 악보를 올려다보며 고개를 갸웃해요",
-       "x": {
-        "at": "front",
-        "m": "peek"
-       }
-      },
-      {
-       "w": "에스퍼 타입",
-       "a": "악보대 옆에서 염력으로 악보를 넘기는 기술을 써요",
-       "x": {
-        "m": "skill",
-        "fx": "glow"
-       }
-      }
-     ],
-     "fit": "피아노·실로폰 옆",
-     "glow": 0
-    },
-    {
-     "id": "bell-arch",
-     "n": "청동 종 걸이",
-     "k": "놀이",
-     "d": "작은 기와지붕 아래 나무 기둥 두 개에 청동 종을 매단 종 걸이예요. 바람이 불거나 누가 건드리면 종이 흔들리며 댕댕 울려요.",
-     "px": [
-      "........kkkkkkkk........",
-      "......kkRRSSVTTTkk......",
-      "...kkkRRSSSVSTTTTTkkk...",
-      ".kkSSSSSSSSSSSSSSSSSSkk.",
-      "kRRRRSSSSSSSSSTTTTTTTTTk",
-      "kTTTTTTTTTTTTTTTTTTTTTTk",
-      "kAAAAAAAAAAAAAAAAAAAAABk",
-      "kDDDDDDDDDDDDDDDDDDDDDDk",
-      ".kkABkkkkkkutkkkkkkBDkk.",
-      "..kABk....kutk....kBDk..",
-      "..kABk...kabcdk...kBDk..",
-      "..kAEk..kaebccdk..kBEk..",
-      "..kABk..kebbccdk..kBDk..",
-      "..kABk..kebbccdk..kBDk..",
-      "..kABk.kaabbbcddk.kBDk..",
-      "..kABk.kaabbbcddk.kBDk..",
-      "..kABk.kaabbbcddk.kBDk..",
-      "..kAEk.kaabbbcddk.kBEk..",
-      "..kABkkabbbbbbbbbkkBDk..",
-      "..kABkkcccccccccckkBDk..",
-      "..kABk.kkkddddkkk.kBDk..",
-      "..kABk....kcdk....kBDk..",
-      "..kAEk.....kk.....kBEk..",
-      "..kABk............kBDk..",
-      "..kABk............kBDk..",
-      "..kABk............kBDk..",
-      ".kBBBBk..........kBBBBk.",
-      ".kDDDDk..........kDDDDk.",
-      "..kkkk............kkkk.."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "R": "#e08262",
-      "S": "#b85a40",
-      "T": "#823a2c",
-      "V": "#f2a688",
-      "A": "#ecc48a",
-      "B": "#c08a52",
-      "D": "#8e5c32",
-      "E": "#5e3a20",
-      "a": "#f0c870",
-      "b": "#d09a40",
-      "c": "#9a6a2c",
-      "d": "#6a4420",
-      "e": "#fff0b8",
-      "u": "#d4c49a",
-      "t": "#a89670"
-     },
-     "mv": {
-      "st": [
-       "........kkkkkkkk........",
-       "......kkRRSSVTTTkk......",
-       "...kkkRRSSSVSTTTTTkkk...",
-       ".kkSSSSSSSSSSSSSSSSSSkk.",
-       "kRRRRSSSSSSSSSTTTTTTTTTk",
-       "kTTTTTTTTTTTTTTTTTTTTTTk",
-       "kAAAAAAAAAAAAAAAAAAAAABk",
-       "kDDDDDDDDDDDDDDDDDDDDDDk",
-       ".kkABkkkkkk..kkkkkkBDkk.",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kAEk............kBEk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kAEk............kBEk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kAEk............kBEk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       "..kABk............kBDk..",
-       ".kBBBBk..........kBBBBk.",
-       ".kDDDDk..........kDDDDk.",
-       "..kkkk............kkkk.."
-      ],
-      "mp": [
-       "........................",
-       "........................",
-       "........................",
-       "........................",
-       "........................",
-       "........................",
-       "........................",
-       "........................",
-       "...........ut...........",
-       "..........kutk..........",
-       ".........kabcdk.........",
-       "........kaebccdk........",
-       "........kebbccdk........",
-       "........kebbccdk........",
-       ".......kaabbbcddk.......",
-       ".......kaabbbcddk.......",
-       ".......kaabbbcddk.......",
-       ".......kaabbbcddk.......",
-       "......kabbbbbbbbbk......",
-       "......kcccccccccck......",
-       ".......kkkddddkkk.......",
-       "..........kcdk..........",
-       "...........kk...........",
-       "........................",
-       "........................",
-       "........................",
-       "........................",
-       "........................",
-       "........................"
-      ],
-      "o": [
-       12,
-       8
-      ],
-      "k": "swing",
-      "amp": 2
-     },
-     "acts": [
-      {
-       "w": "격투 타입",
-       "a": "종 앞에 서서 종을 힘껏 밀어 댕댕 울려요",
-       "x": {
-        "at": "front",
-        "m": "push",
-        "fx": "swing"
-       }
-      },
-      {
-       "w": "날개 있는 포켓몬",
-       "a": "서 있던 자리에서 날아올라 지붕 꼭대기에 앉아요",
-       "x": {
-        "at": "top",
-        "m": "fly"
-       }
-      },
-      {
-       "w": "강철 타입",
-       "a": "종 옆에서 종소리에 맞춰 몸을 울리는 기술을 써요",
-       "x": {
-        "m": "skill",
-        "fx": "swing"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "종 걸이 기둥에 기대어 졸아요",
-       "x": {
-        "at": "under",
-        "an": "Sleep"
-       }
-      }
-     ],
-     "fit": "길 입구, 언덕 위",
-     "glow": 0
-    },
-    {
-     "id": "golden-harp",
-     "n": "금빛 하프",
-     "k": "장식",
-     "d": "금빛 기둥과 나무 울림통 사이에 가는 줄을 여러 가닥 맨 하프예요. 줄 사이로 풀밭이 비쳐 보여요.",
-     "px": [
-      "..kk...............",
-      ".kGHk..............",
-      "kGHHHkkkk..........",
-      "kHHHHGGGGkk........",
-      ".kGHHHHHHGGkk...k..",
-      ".kGHIIIIIHHGGkkkAk.",
-      ".kGHIskskIIHHGGkBk.",
-      ".kGHIs.s.skIIHHGGGk",
-      ".kJJJs.s.s.skIIHHHk",
-      ".kGHIs.s.s.s.sBIIk.",
-      ".kVHIs.s.s.skADEk..",
-      ".kVHIs.s.s.skBEEk..",
-      ".kGHIs.s.s.sADEk...",
-      ".kGHIs.s.skABEk....",
-      ".kJJJs.s.skBDEk....",
-      ".kGHIs.s.sADEk.....",
-      ".kGHIs.s.sBEEk.....",
-      ".kGHIs.skADEk......",
-      ".kGHIs.skBEk.......",
-      ".kGHIs.sADEk.......",
-      ".kJJJs.sBEk........",
-      ".kGHIskADEk........",
-      ".kGHIsABEk.........",
-      ".kGHIsBDEk.........",
-      ".kGHIADEk..........",
-      ".kGHIBEEkk.........",
-      "kABBBBBBBBk........",
-      "kDDDDDDDDDk........",
-      ".kkkDEkkkk........."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "A": "#ecc48a",
-      "B": "#c08a52",
-      "D": "#8e5c32",
-      "E": "#5e3a20",
-      "G": "#f6dc8a",
-      "H": "#e0b050",
-      "I": "#b07c30",
-      "J": "#7a5224",
-      "V": "#fff4c0",
-      "s": "#f4ead2"
-     },
-     "acts": [
-      {
-       "w": "작은 포켓몬",
-       "a": "하프 앞에 서서 줄을 하나씩 튕겨 소리를 내요",
-       "x": {
-        "at": "front",
-        "m": "push"
-       }
-      },
-      {
-       "w": "날개 있는 포켓몬",
-       "a": "서 있던 자리에서 날아올라 하프 꼭대기 곡선에 앉아요",
-       "x": {
-        "at": [
-         0.5,
-         0.12
-        ],
-        "m": "fly"
-       }
-      },
-      {
-       "w": "페어리·에스퍼 타입",
-       "a": "하프 옆에서 반짝이는 기술로 줄을 울려요",
-       "x": {
-        "m": "skill",
-        "fx": "glow"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "하프 옆에 앉아 소리를 들으며 졸아요",
-       "x": {
-        "an": "Sleep"
-       }
-      }
-     ],
-     "fit": "연못가, 꽃밭 옆",
-     "glow": 0
-    },
-    {
-     "id": "music-box",
-     "n": "분홍 인형 오르골",
-     "k": "장식",
-     "d": "뚜껑 안쪽에 빨간 천을 댄 나무 오르골이에요. 위에 분홍 동그란 인형이 서 있고, 옆 손잡이를 돌리면 인형이 돌며 노래가 나와요.",
-     "px": [
-      "....................",
-      "..kkkkkkkkkkkkkk....",
-      ".kAAABBBBBDDDDEEk...",
-      ".kAASSSSSSSSSSEEk...",
-      ".kAASRRRPpPRRREEk...",
-      ".kAASRRppPPRRREEk...",
-      ".kAASRRpqPqRRREEk...",
-      ".kAAABBPPPQDDDEEk...",
-      ".kEEEEEEPQEEEEEEk.k.",
-      ".kTTTTTTTnTTTTTTkkBk",
-      ".kHAAAAAAAAAAAAHkoDk",
-      ".kAAABBBBBDDDDEEkok.",
-      ".kABBBBBBBBBBBBEnok.",
-      ".kADDDDDDDDDDDDEkk..",
-      ".kAAABBBGqGDDDEEk...",
-      ".kAAABBBBGDDDDEEk...",
-      ".kHAABBBBBDDDDEHk...",
-      "..kEEEEEEEEEEEEk....",
-      "...kkkkkkkkkkkk.....",
-      "...................."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "A": "#ecc48a",
-      "B": "#c08a52",
-      "D": "#8e5c32",
-      "E": "#5e3a20",
-      "R": "#e08262",
-      "S": "#b85a40",
-      "T": "#3a2a2c",
-      "G": "#f6dc8a",
-      "H": "#e0b050",
-      "p": "#ffd2e0",
-      "P": "#f4a0bc",
-      "Q": "#c8708e",
-      "q": "#2e2a30",
-      "n": "#b0b8c4",
-      "o": "#747c8a"
-     },
-     "acts": [
-      {
-       "w": "작은 포켓몬",
-       "a": "상자 위로 올라가 인형 옆에서 빙글빙글 돌아요",
-       "x": {
-        "at": "top",
-        "m": "climb",
-        "an": "Rotate"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "오르골 옆에 서서 손잡이를 밀어 돌려요",
-       "x": {
-        "at": "side",
-        "m": "push"
-       }
-      },
-      {
-       "w": "페어리 타입",
-       "a": "오르골 둘레를 노래에 맞춰 빙빙 돌며 춤춰요",
-       "x": {
-        "m": "circ"
-       }
-      }
-     ],
-     "fit": "벤치 위 옆자리, 꽃밭 옆",
-     "glow": 0
-    },
-    {
-     "id": "wind-chime",
-     "n": "나무 풍경 걸이",
-     "k": "장식",
-     "d": "나무 기둥 팔에 은빛 대롱 네 개를 매단 풍경이에요. 아래 크림색 바람판이 바람을 받으면 대롱끼리 부딪혀 맑은 소리가 나요.",
-     "px": [
-      ".................",
-      ".................",
-      "..kkkkkkkkkkkkk..",
-      ".kBAAAAAAAAAAABk.",
-      ".kDDDDDDDDDDDDDk.",
-      "..kADkkkkkkukkk..",
-      "..kADk.kkBBBBkk..",
-      "..kADkkBBBBBBBBk.",
-      "..kADk.kDDDDDDk..",
-      "..kAEk.kmkmkmkmk.",
-      "..kADk.kmkmkmkmk.",
-      "..kADk.kmkmumkmk.",
-      "..kADk.kmkmumkmk.",
-      "..kADk.kmkmumkok.",
-      "..kADk.kmkmumkk..",
-      "..kAEk.kokmumk...",
-      "..kADk..kkmuok...",
-      "..kADk...kmuk....",
-      "..kADk...kouk....",
-      "..kADk....kuk....",
-      "..kADk...kDDDk...",
-      "..kAEk....kuk....",
-      "..kADk...kssrk...",
-      "..kADk...kssrk...",
-      "..kADk...kssrk...",
-      ".kkADkk...kkk....",
-      "kBBBBBBk.........",
-      "kDDDDDDk.........",
-      ".kkkkkk.........."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "A": "#ecc48a",
-      "B": "#c08a52",
-      "D": "#8e5c32",
-      "E": "#5e3a20",
-      "m": "#eef0f2",
-      "o": "#9aa2b0",
-      "u": "#d4c49a",
-      "t": "#a89670",
-      "s": "#f4ead2",
-      "r": "#c8bc9c"
-     },
-     "mv": {
-      "st": [
-       ".................",
-       ".................",
-       "..kkkkkkkkkkkkk..",
-       ".kBAAAAAAAAAAABk.",
-       ".kDDDDDDDDDDDDDk.",
-       "..kADkkkkkk.kkk..",
-       "..kADk...........",
-       "..kADkk..........",
-       "..kADk...........",
-       "..kAEk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kAEk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kAEk...........",
-       "..kADk...........",
-       "..kADk...........",
-       "..kADk...........",
-       ".kkADkk..........",
-       "kBBBBBBk.........",
-       "kDDDDDDk.........",
-       ".kkkkkk.........."
-      ],
-      "mp": [
-       ".................",
-       ".................",
-       ".................",
-       ".................",
-       ".................",
-       "...........u.....",
-       ".......kkBBBBkk..",
-       ".......BBBBBBBBk.",
-       ".......kDDDDDDk..",
-       ".......kmkmkmkmk.",
-       ".......kmkmkmkmk.",
-       ".......kmkmumkmk.",
-       ".......kmkmumkmk.",
-       ".......kmkmumkok.",
-       ".......kmkmumkk..",
-       ".......kokmumk...",
-       "........kkmuok...",
-       ".........kmuk....",
-       ".........kouk....",
-       "..........kuk....",
-       ".........kDDDk...",
-       "..........kuk....",
-       ".........kssrk...",
-       ".........kssrk...",
-       ".........kssrk...",
-       "..........kkk....",
-       ".................",
-       ".................",
-       "................."
-      ],
-      "o": [
-       11,
-       5
-      ],
-      "k": "swing",
-      "amp": 2.4
-     },
-     "acts": [
-      {
-       "w": "날갯짓하는 포켓몬",
-       "a": "풍경 옆에 떠서 날갯짓으로 바람을 일으켜 풍경을 흔들어요",
-       "x": {
-        "m": "flap",
-        "fx": "swing"
-       }
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "풍경 아래로 가서 뛰어올라 바람판을 툭 건드려요",
-       "x": {
-        "at": "under",
-        "m": "push",
-        "fx": "swing"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "기둥 옆에 앉아 풍경 소리를 들으며 졸아요",
-       "x": {
-        "an": "Sleep"
-       }
-      }
-     ],
-     "fit": "나무 그늘, 길가",
-     "glow": 0
-    },
-    {
-     "id": "log-drums",
-     "n": "통나무 북 셋",
-     "k": "놀이",
-     "d": "높이가 다른 통나무 세 개에 가죽을 씌우고 끈으로 묶은 북이에요. 높은 통은 낮은 소리, 낮은 통은 높은 소리가 나요.",
-     "px": [
-      "...........................",
-      "....kk.....................",
-      ".kkkaakkk..................",
-      "kaaabbbbbk.................",
-      "kbbbbbccck..kk.............",
-      "kAABccDEEkkkaakkk..........",
-      "kJJJJJJJJaaabbbbbk.........",
-      "kJDJBJDJEbbbbbccck...kk....",
-      "kADBBDDEEAABccDEEkkkkaakkk.",
-      "kADBBDDEEJJJJJJJJkaaabbbbbk",
-      "kADBBDDEEJDJBJDJEkbbbbbccck",
-      "kADBBDDEEADBBDDEEkAABccDEEk",
-      "kADBBDDEEADBBDDEEkJJJJJJJJk",
-      "kADBBDDEEADBBDDEEkJDJBJDJEk",
-      "kADBBDDEEADBBDDEEkADBBDDEEk",
-      "kEEEEEEEEEEEEEEEEkEEEEEEEEk",
-      ".kkkkkkkkkkkkkkkk.kkkkkkkk."
-     ],
-     "pal": {
-      "k": "#20202c",
-      "A": "#ecc48a",
-      "B": "#c08a52",
-      "D": "#8e5c32",
-      "E": "#5e3a20",
-      "a": "#fbf4e2",
-      "b": "#e6d6b0",
-      "c": "#bca880",
-      "J": "#6e4a30"
-     },
-     "acts": [
-      {
-       "w": "작은 포켓몬",
-       "a": "제일 낮은 통 위로 올라가 앉아요",
-       "x": {
-        "at": [
-         0.83,
-         0.42
-        ],
-        "m": "climb"
-       }
-      },
-      {
-       "w": "격투·땅 타입",
-       "a": "통 앞에 서서 차례로 두드려 쿵쿵 장단을 맞춰요",
-       "x": {
-        "at": "front",
-        "m": "push",
-        "an": "Attack"
-       }
-      },
-      {
-       "w": "날개 있는 포켓몬",
-       "a": "서 있던 자리에서 날아올라 제일 높은 통 위에 앉아요",
-       "x": {
-        "at": [
-         0.17,
-         0.2
-        ],
-        "m": "fly"
-       }
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "통 옆에 기대어 졸아요",
-       "x": {
-        "at": "under",
-        "an": "Sleep"
-       }
-      }
-     ],
-     "fit": "모닥불 둘레, 넓은 풀밭",
-     "glow": 0
     }
    ]
   }
