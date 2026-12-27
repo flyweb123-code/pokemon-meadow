@@ -8385,7 +8385,7 @@ function shakeTree(m, ti = -1) {
 // 날씨: 실제 날씨(realWx) 우선. 없으면 3시간 단위로 정해진다 (맑음 50% · 흐림 30% · 비 20%). S.wxT 가 있으면 그걸로 (테스트)
 // v4.30 경완: 실제 날씨 — 현재 위치(권한 거절·실패하면 서울)의 Open-Meteo 날씨를 30분마다 받는다. 3시간 넘게 못 받으면 예전처럼 정해진 날씨
 const WX_SEOUL = [37.5665, 126.978]; let realWx = null; try { realWx = JSON.parse(localStorage.getItem('pk-wx') || 'null'); } catch (e) {}
-const wxOfCode = (c, pr) => pr > 0.05 || (c >= 51 && c <= 67) || (c >= 80 && c <= 82) || c >= 95 ? 'rain' : c >= 2 ? 'cloud' : 'clear';   // 눈(71~77·85·86)은 흐림으로
+const wxOfCode = (c, pr) => (c >= 71 && c <= 77) || c === 85 || c === 86 ? 'cloud' : pr > 0.05 || (c >= 51 && c <= 67) || (c >= 80 && c <= 82) || c >= 95 ? 'rain' : c >= 2 ? 'cloud' : 'clear';   /* 눈(71~77·85·86)은 흐림으로 — v29.40 경완 '실제 날씨 눈 오는데': 눈이 조금 세게 오면(강수 0.05mm 넘게) 비로 잡혀 빗줄기가 눈과 같이 내리던 것, 눈 코드를 먼저 봄 */
 let wxBusy = false;
 /* v4.33 경완: 앱 켤 때 날씨가 더 빨리 맞게 — 지난번 위치(pk-wx-ll)로 바로 받고, 위치 확인은 동시에. 위치가 크게 바뀌었으면 한 번 더 받는다. 켤 때는 10분 지난 날씨면 새로 */
 let wxLL = null; try { wxLL = JSON.parse(localStorage.getItem('pk-wx-ll') || 'null'); } catch (e) {}
@@ -8419,7 +8419,10 @@ async function permPaint() { if (!locH) return; const sec = $('#permSec'); if (!
 if (locH) { document.addEventListener('visibilitychange', () => { if (!document.hidden) permPaint(); }); window.pokeLoc = () => permPaint(); addEventListener('DOMContentLoaded', permPaint); setTimeout(permPaint, 1500); }
 function wxGeo() { return new Promise(res => { if (!navigator.geolocation || localStorage.getItem('pk-wx-geo') === 'no' || !locOk) return res(null);
   navigator.geolocation.getCurrentPosition(p => { wxAcc = +p.coords.accuracy || 0; res([p.coords.latitude, p.coords.longitude]); }, e => { if (e.code === 1) try { localStorage.setItem('pk-wx-geo', 'no'); } catch (x) {} res(null); }, { timeout: 8000, maximumAge: 10 * 60e3, enableHighAccuracy: false }); }); }
+/* v29.40 경완 '지금 실제 날씨 눈 오는데 왜 게임에 적용 안되지?' → '국내 날씨 받아올 순 없나?': Open-Meteo 기본 예보가 석촌동 눈을 30분 넘게 '흐림'으로 줌 → 국내면 친구 서버 op 'wx'(기상청 초단기실황·초단기예보, server/src/wx.js)를 먼저 묻고, 앱이 아니거나·서버 열쇠가 없거나·국내 밖이거나·실패하면 예전처럼 Open-Meteo */
+const wxKma = async (la, lo) => { const h = VISIT ? null : window.webkit?.messageHandlers?.friends; if (!h || !(la > 32 && la < 39.5 && lo > 124 && lo < 132)) return null; try { const o = await Promise.race([h.postMessage({ op: 'wx', la: +la.toFixed(3), lo: +lo.toFixed(3) }), new Promise(r => setTimeout(() => r(null), 6000))]); return o && Number.isFinite(+o.code) ? o : null; } catch (e) { return null; } };
 async function wxGet(la, lo, here) {
+  const k = await wxKma(la, lo); if (k) { const w = wxOfCode(+k.code, 0), ch = !realWx || realWx.w !== w || realWx.code !== +k.code || Date.now() - realWx.at >= 3 * 3600e3; realWx = { w, at: Date.now(), here, code: +k.code, src: 'kma', pty: k.pty, t: k.t1h }; try { localStorage.setItem('pk-wx', JSON.stringify(realWx)); } catch (e) {} if (ch) { skyKey = ''; sky(); } return; }
   const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${la.toFixed(2)}&longitude=${lo.toFixed(2)}&current=weather_code,precipitation&timezone=auto`, { cache: 'no-store' }); if (!r.ok) throw 0;
   const c = (await r.json()).current || {}; const w = wxOfCode(+c.weather_code || 0, +c.precipitation || 0);
   const ch = !realWx || realWx.w !== w || Date.now() - realWx.at >= 3 * 3600e3; realWx = { w, at: Date.now(), here, code: c.weather_code }; try { localStorage.setItem('pk-wx', JSON.stringify(realWx)); } catch (e) {}

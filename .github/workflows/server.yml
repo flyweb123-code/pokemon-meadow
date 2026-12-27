@@ -23,6 +23,8 @@ jobs:
       APNS_KEY_ID: ${{ secrets.APNS_KEY_ID }}
       APNS_TEAM_ID: ${{ secrets.APNS_TEAM_ID }}
       FCM_SA: ${{ secrets.FCM_SA }}
+      # 국내 실제 날씨 (기상청 단기예보 조회서비스, 공공데이터포털 '일반 인증키(Decoding)'). 없으면 게임이 Open-Meteo 로
+      KMA_KEY: ${{ secrets.KMA_KEY }}
     defaults:
       run:
         working-directory: server
@@ -58,7 +60,7 @@ jobs:
       - name: Push secrets
         if: env.CLOUDFLARE_API_TOKEN != ''
         run: |
-          for k in APNS_KEY APNS_KEY_ID APNS_TEAM_ID FCM_SA; do
+          for k in APNS_KEY APNS_KEY_ID APNS_TEAM_ID FCM_SA KMA_KEY; do
             if [ -n "${!k}" ]; then printf '%s' "${!k}" | npx wrangler secret put "$k"; else echo "$k 없음 (건너뜀)"; fi
           done
       - name: Deploy
