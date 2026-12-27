@@ -18,6 +18,7 @@
 export { FieldRoom } from './room.js';
 import { maskNick, maskRows } from './nick.js';
 import { pedCron, attCron } from './push.js';
+import { kmaWx } from './wx.js';
 
 const ABC = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const PART = 600_000;   // 저장 조각 크기 (글자). 한글이 섞여도 D1 한 칸 한도(2MB) 안 넘게
@@ -270,6 +271,8 @@ async function handle(env, b) {
       await db.prepare('INSERT INTO kv (k, v) VALUES (?1, ?2) ON CONFLICT(k) DO UPDATE SET v = ?2').bind(k, String(now)).run();
       return { now, prev: +row?.v || 0 };
     }
+    case 'wx': return await kmaWx(env, b.la, b.lo);   // v29.40 국내 실제 날씨 (기상청 초단기실황·초단기예보, src/wx.js). 열쇠 없거나 국내 밖이면 null
+
     case 'attSt': {   // v29.13 출석 알림 (경완 '하루 지나가기 전까지 출석체크 안했으면 푸시 알림'): {d: 마지막 출석 날 YYYY-MM-DD, n: 이번 달 출석 수, nx: 다음 보상 글, on}
       const d = /^\d{4}-\d\d-\d\d$/.test(b.d || '') ? b.d : '', n = Math.max(0, Math.min(31, Math.floor(+b.n || 0))), nx = String(b.nx || '').replace(/[<>]/g, '').slice(0, 24), on = b.on === false ? 0 : 1;
       await db.prepare('INSERT INTO kv (k, v) VALUES (?1, ?2) ON CONFLICT(k) DO UPDATE SET v = ?2').bind('att:' + me, JSON.stringify({ d, n, nx, on, at: now })).run();
