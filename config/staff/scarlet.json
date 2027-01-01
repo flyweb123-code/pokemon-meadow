@@ -1,6 +1,948 @@
 {
  "days": [
   {
+   "at": 1798843707417,
+   "theme": "숲속 꼬마 빙어 축제",
+   "note": "한겨울 얼음 호수에서 열리는 빙어 축제장을 꾸며 봤어요. 얼음 구멍·텐트·양동이·튀김 난로로 낚시에서 먹기까지 흐름을 잇고, 축제 문·등불 장대·조각상으로 입구를 살렸어요. 숨기·타기·오르기·기대 자기 동작을 고르게 넣었어요.",
+   "items": [
+    {
+     "id": "smf-ice-hole",
+     "n": "빙어 얼음 구멍",
+     "k": "놀이",
+     "d": "꽁꽁 언 얼음판에 동그랗게 뚫은 낚시 구멍이에요. 꽂아 둔 작은 낚싯대 줄 끝에 빨간 찌가 동동 떠 있어요.",
+     "px": [
+      "......................k.....",
+      ".....................kSk....",
+      "........kkkkkkkkkkkkkmmk....",
+      ".....kkkaaaaaaaaabbbmBk.....",
+      "...kkaaaaaaaaaaaammmbBbkk...",
+      "..kbbbbbbbbbbbbbmbbbbBbbbk..",
+      ".kbbbbbvvvvrvmmmbbbaBbbbbbk.",
+      "kbbbbbwwuuwwmwwwbbbBbbbbbbbk",
+      "kbbbbbwwwwwwwwwwbbbBbbbbbbbk",
+      "kebbbbbwwwwwwuwbbbbbbbbabbek",
+      ".keccacccccccccccccccccccek.",
+      "..keecccccccccccccacccceek..",
+      "...keeeecccccccccccceeeek...",
+      "....kkkeeeeeeeeeeeeeekkk....",
+      ".......kkkkkkkkkkkkkk......."
+     ],
+     "pal": {
+      "a": "#f4fbff",
+      "b": "#d2ebf6",
+      "c": "#a2cbe2",
+      "e": "#6f9fc2",
+      "w": "#23406a",
+      "v": "#3c6c9c",
+      "u": "#6ea0c8",
+      "B": "#9a6634",
+      "S": "#5e3a1c",
+      "m": "#c8ccd6",
+      "r": "#e04838",
+      "k": "#20202c"
+     },
+     "fit": "연못 옆, 겨울",
+     "acts": [
+      {
+       "w": "물 타입 / 헤엄치는 포켓몬",
+       "a": "얼음 구멍 안으로 쏙 들어가 얼굴만 내밀고 두리번거려요",
+       "x": {
+        "at": "in",
+        "m": "hide peek"
+       },
+       "l": [
+        "빙어 얼음 구멍 속에 쏙 들어가 얼굴만 빼꼼 내밀었다.",
+        "빙어 얼음 구멍에서 얼굴을 내밀었다가 찌를 입에 물었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "구멍 옆에 앉아 찌를 가만히 내려다보다 꾸벅 졸아요",
+       "x": {
+        "at": "side",
+        "an": "Sleep"
+       },
+       "l": [
+        "빙어 얼음 구멍 옆에 앉아 찌만 바라보다 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "구멍 둘레에 얼음 숨을 불어 살얼음을 반짝이게 다져요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "빙어 얼음 구멍 둘레에 차가운 숨을 불어 얼음을 반짝반짝 다졌다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "얼음판 끝에서 끝까지 미끄러지듯 종종걸음으로 건너가요",
+       "x": {
+        "m": "walk"
+       },
+       "l": [
+        "빙어 얼음 구멍 얼음판 위를 미끄러질 듯 종종걸음으로 건너갔다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-ice-tent",
+     "n": "얼음낚시 텐트",
+     "k": "쉼터",
+     "d": "빙판 위에 펼쳐 두는 빨간 육각 텐트예요. 입구 덮개를 노란 끈으로 말아 올려 두어서 안이 살짝 보여요.",
+     "px": [
+      "............kkk...........",
+      "...........kmmmk..........",
+      "..........knmmmmk.........",
+      ".......kkkkmmmmnkkk.......",
+      "......kaabbbbccccddk......",
+      "......kaabbbbccccddk......",
+      ".....kaaabbbbcccccddk.....",
+      ".....kaaawbbbcccccddk.....",
+      ".....kaawwbbbcccccddk.....",
+      "....kaaawwbbbcccccdddk....",
+      "....kaaabbbbbcccccdddk....",
+      "....kaaabbbbbcccccdddk....",
+      "....kaaabbbbbcccccdddk....",
+      "...kaaaabbyyyyyyyccdddk...",
+      "...kaaaabbyDDDDDyccdddk...",
+      "...kaaaabbDDDDDDDccdddk...",
+      "..kaaaabbbDSSDDDDcccdddk..",
+      "..kaaaabbbDSSDDDDcccdddk..",
+      "..kaaaabbbDSSDDDDcccdddk..",
+      "..kaaaabbbDSSDDDDcccdddk..",
+      ".kaaaabbbbDSSDDDDcccddddk.",
+      ".kaaaabbbbDSSDDDDcccddddk.",
+      ".kaaaabbbbDSSDDDDcccddddk.",
+      "kaaaaabdddDDDDDDDddccddddk",
+      ".kkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "a": "#f59070",
+      "b": "#d8523c",
+      "c": "#a8382c",
+      "d": "#6e2420",
+      "D": "#2c1c22",
+      "S": "#4a2c30",
+      "y": "#f0c858",
+      "m": "#9ca2b2",
+      "n": "#5a6072",
+      "w": "#c9e4f2",
+      "k": "#20202c"
+     },
+     "fit": "얼음 구멍 옆, 겨울",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "텐트 입구로 쏙 들어가 숨었다가 고개만 살짝 내밀어요",
+       "x": {
+        "at": "in",
+        "m": "hide peek"
+       },
+       "l": [
+        "얼음낚시 텐트 안으로 쏙 숨었다가 입구로 고개만 내밀었다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "텐트 옆에 등을 기대고 바람을 피해 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "얼음낚시 텐트에 등을 기대고 찬 바람을 피해 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "서 있던 자리에서 날아올라 텐트 꼭대기 환기 뚜껑 위에 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "얼음낚시 텐트 꼭대기 뚜껑 위에 날아와 앉아 빙판을 내려다봤다."
+       ]
+      },
+      {
+       "w": "고스트 타입",
+       "a": "텐트 뒤로 스르르 사라졌다가 입구 안에서 불쑥 나타나요",
+       "x": {
+        "m": "blink",
+        "back": true
+       },
+       "l": [
+        "얼음낚시 텐트 뒤로 스르르 사라졌다가 입구 안에서 불쑥 나타났다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-smelt-bucket",
+     "n": "빙어 양동이",
+     "k": "먹이",
+     "d": "갓 낚은 빙어가 가득 든 양철 양동이예요. 물 위로 빙어 머리와 꼬리가 퐁퐁 튀어나와 있어요.",
+     "px": [
+      ".....k.k........",
+      "....kfkfk.......",
+      ".....kfk..k.....",
+      ".....ksgkkgk....",
+      "..kkkkfgbbfkkk..",
+      ".kbbwwfgwwfgbbk.",
+      ".kbbwwwwwwwwbbk.",
+      "kccabbbbbbccdcck",
+      "kccabbbbccccdcck",
+      ".kkaabbbcccddkk.",
+      "..kcccccccccck..",
+      "..kddddddddddk..",
+      "..kaabbbcccddk..",
+      "..kaabbbcccddk..",
+      "...kaabbccddk...",
+      "...kaabbccddk...",
+      "....kkkkkkkk...."
+     ],
+     "pal": {
+      "a": "#f0f2f6",
+      "b": "#b6bcca",
+      "c": "#838aa0",
+      "d": "#545a70",
+      "w": "#3c6c9c",
+      "f": "#e4eef8",
+      "g": "#9eb2c8",
+      "s": "#15151c",
+      "k": "#20202c"
+     },
+     "fit": "얼음 구멍·텐트 옆",
+     "acts": [
+      {
+       "w": "물·얼음 타입",
+       "a": "양동이 가장자리에 입을 대고 빙어를 한 마리 꺼내 먹어요",
+       "x": {
+        "at": "side",
+        "an": "Eat"
+       },
+       "l": [
+        "빙어 양동이에서 빙어를 한 마리 꺼내 오물오물 먹었다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "양동이 옆에 서서 안을 들여다보며 고개를 쭉 빼요",
+       "x": {
+        "at": "side",
+        "m": "peek"
+       },
+       "l": [
+        "빙어 양동이 안을 들여다보다 튀어 오른 빙어에 깜짝 놀랐다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "양동이를 툭 밀어 물이 찰랑이게 만들어요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "빙어 양동이를 툭 밀었다가 찰랑 튄 물에 얼굴이 젖었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-smelt-fryer",
+     "n": "빙어 튀김 난로",
+     "k": "불",
+     "glow": 1,
+     "d": "무쇠 난로 위에 기름 솥을 올려 빙어를 바삭하게 튀기는 곳이에요. 난로 창 안에서 불이 따뜻하게 일렁이고, 굴뚝이 옆으로 길게 솟아 있어요.",
+     "px": [
+      "..............kkkk.",
+      ".............kcccck",
+      ".............kcccck",
+      ".........k.k..kbck.",
+      "....k.k.kfkfk.kbck.",
+      "...kfkfk.kfk..kbck.",
+      "....kfk..kfk..kbck.",
+      "..kkkfkkkfkkkkkbck.",
+      ".kMqqqqqqqqqqMkbck.",
+      ".kkMMMmmmmnnnkkbck.",
+      "knkMMMmmmmnnnknbck.",
+      ".kkMMMmmmmnnnkkbck.",
+      ".kkMMMmmmmnnnkkbck.",
+      "kbbbbbbbbbbbbbbbck.",
+      ".kaaaaaaaaaaaakbck.",
+      ".kaaabbbbbbccckbck.",
+      ".kaaabbbbbbccckbck.",
+      ".kaaaccccccccckbck.",
+      ".kaaaooooooccckbck.",
+      ".kaaaoyYyyoccckbck.",
+      ".kaaaoyyyyocccccck.",
+      ".kaaaoooooocccccck.",
+      ".kaaabbbbbbccckbck.",
+      ".kcccccccccccckkk..",
+      ".kaaabbbbbbccck....",
+      ".kaaabbbbbbccck....",
+      ".kcckkkkkkkkcck....",
+      ".kcck......kcck....",
+      "..kk........kk....."
+     ],
+     "pal": {
+      "a": "#6a6e80",
+      "b": "#4a4e60",
+      "c": "#32364a",
+      "o": "#e06a30",
+      "y": "#f8c850",
+      "Y": "#fff0b0",
+      "m": "#c2c6d0",
+      "M": "#e8eaf0",
+      "n": "#7e8498",
+      "q": "#d8c070",
+      "f": "#b8c8da",
+      "k": "#20202c"
+     },
+     "fit": "텐트 앞, 겨울 밤",
+     "acts": [
+      {
+       "w": "불꽃 타입",
+       "a": "난로 앞에 붙어 서서 불을 쬐며 창 속 불꽃을 키워요",
+       "x": {
+        "at": "front",
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "빙어 튀김 난로 창에 불꽃을 불어 넣어 기름이 지글지글 끓게 했다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "난로 옆에 앉아 손을 녹이며 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": "side",
+        "an": "Sleep"
+       },
+       "l": [
+        "빙어 튀김 난로 옆에 앉아 몸을 녹이다 꾸벅꾸벅 졸았다.",
+        "빙어 튀김 난로 곁에서 따끈한 김을 쐬며 눈을 스르르 감았다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "솥 옆에 다가가 갓 튀긴 빙어를 하나 집어 먹어요",
+       "x": {
+        "at": "side",
+        "an": "Eat"
+       },
+       "l": [
+        "빙어 튀김 난로 솥에서 갓 튀긴 빙어를 하나 집어 바삭바삭 먹었다."
+       ]
+      },
+      {
+       "w": "얼음 타입",
+       "a": "난로에 다가왔다가 뜨거운 김에 놀라 얼른 피해 가요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "빙어 튀김 난로에 다가갔다가 뜨거운 김에 화들짝 놀라 물러났다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-festival-gate",
+     "n": "빙어 축제 문",
+     "k": "장식",
+     "d": "통나무 기둥 두 개에 파란 현수막을 건 축제 입구예요. 현수막 가운데 은빛 빙어가 헤엄치고, 지붕 위엔 눈이 소복이 쌓였어요.",
+     "px": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaak",
+      "kaLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLak",
+      ".kBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBk.",
+      "kSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSk",
+      ".kkkLBSkkkkkkkkkkkkkkkkkkkkkLBSkkkk.",
+      "...kLBNNNNNNNNNNNNNNNNNNNNNNNNSk....",
+      "...kLBNNNNNNNNNNNNNNNNNNNNNNNNSk....",
+      "...kLSnnnngnnnnnfffnnnnnnannnnSk....",
+      "...kLBnnnnngnnfffffffsnnnnannnSk....",
+      "...kLBnnnnnngggggggggggnnnnnnnSk....",
+      "...kLBnnnnngnnhhhhhhhnnnannnnnSk....",
+      "...kLSmmmmgmmmmmhhhmmmmmmmmmmmSk....",
+      "...kLBmmammmmmmmmmmmmmmmmmmammSk....",
+      "...kLBmmmmmmmmmmmmmmmmmmmmmmmmSk....",
+      "...kLBmmmmmmmmmmmmmmmmmmmmmmmmSk....",
+      "...kLSrykrykrykrykrykrykrykrySSk....",
+      "...kLBSk.kk.kk.kk.kk.kk.kk.kLBSk....",
+      "...kLBSk...................kLBSk....",
+      "...kLBSk...................kLBSk....",
+      "...kLSSk...................kLSSk....",
+      "...kLBSk...................kLBSk....",
+      "...kLBSk...................kLBSk....",
+      "...kLBSk...................kLBSk....",
+      "...kLSSk...................kLSSk....",
+      "...kLBSk...................kLBSk....",
+      "...kLBSk...................kLBSk....",
+      "..kDDDDDk.................kDDDDDk...",
+      "..kDDDDDk.................kDDDDDk...",
+      "...kkkkk...................kkkkk...."
+     ],
+     "pal": {
+      "L": "#e6b070",
+      "B": "#b77c42",
+      "S": "#7e522a",
+      "D": "#4e3119",
+      "a": "#f6fbff",
+      "n": "#3f78b8",
+      "N": "#5a96d0",
+      "m": "#2a5488",
+      "r": "#e0503c",
+      "y": "#f0c858",
+      "f": "#eef4fb",
+      "g": "#b4c4d8",
+      "h": "#7c90aa",
+      "s": "#15151c",
+      "k": "#20202c"
+     },
+     "fit": "필드 입구, 길 위",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "문 아래로 걸어 들어가 현수막 밑을 지나 반대쪽으로 나가요",
+       "x": {
+        "m": "through"
+       },
+       "l": [
+        "빙어 축제 문 아래를 신나게 지나 축제장으로 들어갔다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "서 있던 자리에서 날아올라 눈 쌓인 지붕 가운데에 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "빙어 축제 문 지붕 위에 날아와 앉아 눈을 톡톡 털어 냈다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "문 앞에 서서 현수막의 빙어 그림을 올려다봐요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "빙어 축제 문 앞에 서서 현수막 속 빙어를 올려다봤다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "기둥 밑에 등을 기대고 앉아 꾸벅 졸아요",
+       "x": {
+        "at": [
+         0.12,
+         1
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "빙어 축제 문 기둥에 기대앉아 꾸벅꾸벅 졸았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-ice-smelt-statue",
+     "n": "얼음 빙어 조각상",
+     "k": "장식",
+     "d": "커다란 얼음 덩어리를 깎아 만든, 하늘로 뛰어오르는 빙어 조각상이에요. 비늘 결마다 빛이 반사돼 반짝여요.",
+     "px": [
+      ".......kkkk.......",
+      "......kbbebk......",
+      ".....kaeebbck.....",
+      "....kaebbbbcck....",
+      "....kaabsbscck....",
+      "...kaaaebbbecck...",
+      "...kaaabbbbccck...",
+      "...kawabeeeccck...",
+      "...kawabbbbccckk..",
+      "..kkaaabbbbccccck.",
+      ".kaaaaabbbbcccccck",
+      "kaaaaaaeeeeccccck.",
+      ".kaaaaabbbbccckk..",
+      "..kkaaabbbbccck...",
+      "...kaaaeeeeccck...",
+      "....kaabbbbcck....",
+      "....kaabbbbcck....",
+      ".....kaeeeeck.....",
+      "....kkkbbbbk.kk...",
+      "...kbbkccccckcck..",
+      ".kkkkbbccccccckkk.",
+      "kaaaaaaaaaaaaaaaak",
+      "kaaaaaaaaaaaaaaaak",
+      "kbbwwbbbbcccceeeek",
+      "kbbbbbbbbcccceeeek",
+      "kbbbbbbbbcccceeeek",
+      "keeeeeeeeeeeeeeeek",
+      ".kkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "a": "#f4fbff",
+      "b": "#cbe6f4",
+      "c": "#98c2dc",
+      "e": "#6a98bc",
+      "s": "#3a5c80",
+      "w": "#ffffff",
+      "k": "#20202c"
+     },
+     "fit": "축제 문 안쪽, 가운데",
+     "acts": [
+      {
+       "w": "얼음 타입",
+       "a": "조각상 받침에 등을 기대고 시원하게 낮잠을 자요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "얼음 빙어 조각상에 등을 붙이고 시원하게 낮잠을 잤다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "조각상 둘레를 천천히 한 바퀴 돌며 구경해요",
+       "x": {
+        "m": "circ"
+       },
+       "l": [
+        "얼음 빙어 조각상 둘레를 한 바퀴 돌며 비늘 무늬를 구경했다."
+       ]
+      },
+      {
+       "w": "불꽃 타입",
+       "a": "조각상에 다가왔다가 녹일까 봐 얼른 뒤로 물러나요",
+       "x": {
+        "m": "avoid"
+       },
+       "l": [
+        "얼음 빙어 조각상에 다가갔다가 녹을까 봐 살금살금 물러났다."
+       ]
+      },
+      {
+       "w": "얼음·물 타입",
+       "a": "조각상에 차가운 숨을 불어 얼음을 더 반짝이게 다듬어요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "얼음 빙어 조각상에 차가운 숨을 불어 반짝반짝 새로 다듬었다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-sled-chair",
+     "n": "얼음 썰매 의자",
+     "k": "놀이",
+     "d": "나무 의자 밑에 쇠 날을 달아 빙판을 미끄러지는 썰매 의자예요. 빨간 방석이 깔려 있고, 앞 날 끝이 동그랗게 말려 있어요.",
+     "px": [
+      "..kaaak.................",
+      ".kLLLLLk................",
+      "..kLBSk.................",
+      "..kLBSk.................",
+      "..kLSSkk................",
+      "..kLSSrrk...............",
+      "..kLSSrrk...............",
+      "..kLSSkk................",
+      "..kLSSkkkkkkkkkkkkk.....",
+      "..kLSSRRRRRRRRRRRRRk....",
+      "..kLSSrrrrrrrrrrrrqk....",
+      "..kLSLLLLLLLLLLLLLLLk...",
+      "..kLBBBBBBBBBBBBBBBBk...",
+      "..kLBSSSSSSSSSSSSSSSk.k.",
+      "...kkkSSkkkSSkkkkSSk.knk",
+      ".....kSSk.kSSk..kSSk.kmk",
+      ".kkkkkSSkkkSSkkkkSSkkmk.",
+      "knmmmmmmmmmmmmmmmmmmmmk.",
+      ".knnnnnnnnnnnnnnnnnnkk..",
+      "..kkkkkkkkkkkkkkkkkk...."
+     ],
+     "pal": {
+      "L": "#e6b070",
+      "B": "#b77c42",
+      "S": "#7e522a",
+      "r": "#d8503e",
+      "R": "#f07a5c",
+      "q": "#9a3028",
+      "m": "#c8ccd8",
+      "n": "#7c8296",
+      "a": "#f6fbff",
+      "k": "#20202c"
+     },
+     "fit": "빙판, 얼음 구멍 사이",
+     "acts": [
+      {
+       "w": "작은 포켓몬",
+       "a": "썰매 의자에 올라타 앉아 빙판 위를 살살 흔들리며 미끄러져요",
+       "x": {
+        "at": [
+         0.5,
+         0.45
+        ],
+        "m": "ride"
+       },
+       "l": [
+        "얼음 썰매 의자에 올라타 빙판 위를 스르르 미끄러졌다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "누가 탄 썰매 의자 등받이를 힘껏 밀어 줘요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "얼음 썰매 의자 등받이를 힘껏 밀어 빙판 끝까지 보내 줬다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "썰매 의자 방석에 앉아 꾸벅꾸벅 졸아요",
+       "x": {
+        "at": [
+         0.5,
+         0.45
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "얼음 썰매 의자 빨간 방석에 앉아 꾸벅꾸벅 졸았다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "서 있던 자리에서 날아올라 등받이 꼭대기에 앉아요",
+       "x": {
+        "at": [
+         0.2,
+         0
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "얼음 썰매 의자 등받이 꼭대기에 날아와 앉았다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-fish-lantern",
+     "n": "빙어 등불 장대",
+     "k": "조명",
+     "glow": 1,
+     "d": "나무 장대 끝에 빨간 물고기 모양 등불을 매단 축제 조명이에요. 밤이 되면 물고기 배 속이 노랗게 환히 빛나요.",
+     "px": [
+      ".kkkk......kkkk..",
+      "kaaaakkkkkkaaaak.",
+      ".kLLLLLLLLLLLLLk.",
+      ".kBBBBBBBBBBBBBk.",
+      ".kLBkkkkkkkkSkk..",
+      ".kLBk....kkkSkkk.",
+      ".kLSk...kmmmmmmmk",
+      ".kLBk...kRrrrrqk.",
+      ".kLBk..kRRrrrrqqk",
+      ".kLBk..kRRyyyysqk",
+      ".kLBk..krryYyyqqk",
+      ".kLSk..krryyYyqqk",
+      ".kLBk..krrrrrrqqk",
+      ".kLBk...krrrrrqk.",
+      ".kLBk....kkrrkkk.",
+      ".kLBk...kqqqqqqqk",
+      ".kLSk....kqqqqqk.",
+      ".kLBk.....kqqqk..",
+      ".kLBk.....krkrk..",
+      ".kLBk....krk.krk.",
+      ".kLBk.....k...k..",
+      ".kLSk............",
+      ".kLBk............",
+      ".kLBk............",
+      ".kLBk............",
+      ".kLBk............",
+      ".kLSk............",
+      ".kLBk............",
+      ".kLBk............",
+      ".kLBk............",
+      "kDDDDk...........",
+      "kDDDDk...........",
+      ".kkkk............"
+     ],
+     "pal": {
+      "L": "#e6b070",
+      "B": "#b77c42",
+      "S": "#7e522a",
+      "D": "#4e3119",
+      "a": "#f6fbff",
+      "r": "#d8503e",
+      "R": "#f07a5c",
+      "q": "#9a3028",
+      "y": "#f8d868",
+      "Y": "#fff4c0",
+      "m": "#c8a050",
+      "s": "#15151c",
+      "k": "#20202c"
+     },
+     "fit": "축제 문 양옆, 길가",
+     "acts": [
+      {
+       "w": "날갯짓하는 포켓몬",
+       "a": "등불 높이까지 날아올라 등불 둘레를 빙빙 돌아요",
+       "x": {
+        "at": [
+         0.65,
+         0.35
+        ],
+        "m": "flap circ"
+       },
+       "l": [
+        "빙어 등불 장대 불빛 둘레를 날갯짓하며 빙빙 돌았다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "장대 밑에 기대앉아 흔들리는 등불을 올려다보다 잠들어요",
+       "x": {
+        "at": [
+         0.2,
+         1
+        ],
+        "an": "Sleep"
+       },
+       "l": [
+        "빙어 등불 장대 밑에 기대앉아 흔들리는 등불을 보다 잠들었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "서 있던 자리에서 날아올라 장대 가로대 위에 앉아요",
+       "x": {
+        "at": [
+         0.35,
+         0.05
+        ],
+        "m": "fly"
+       },
+       "l": [
+        "빙어 등불 장대 가로대 위에 날아와 앉아 등불 옆에서 몸을 녹였다."
+       ]
+      },
+      {
+       "w": "전기 타입",
+       "a": "장대 옆에서 전기를 살짝 흘려 등불을 반짝 켜요",
+       "x": {
+        "m": "skill",
+        "fx": "glow"
+       },
+       "l": [
+        "빙어 등불 장대에 찌릿 전기를 보내 등불을 반짝 밝혔다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-catch-board",
+     "n": "빙어 조과 기록판",
+     "k": "장식",
+     "d": "누가 빙어를 몇 마리 낚았는지 빗금으로 세어 적는 나무 기록판이에요. 맨 아래 줄은 다섯 마리를 채워 빨간 줄이 그어졌어요.",
+     "px": [
+      "..kkkkkkkkkkkkkkkkkk..",
+      ".kaaaaaaaaaaaaaaaaaak.",
+      "kaaaaaaaaaaaaaaaaaaaak",
+      "kaDDDDaDDDDDDaDDDDDDak",
+      "kDPgPffffPPsPsPsPsPPDk",
+      "kDPPggggsgPsPsPsPsPPDk",
+      "kDPgPhhhhPPsPsPsPsPPDk",
+      "kDBBBBBBBBBBBBBBBBBBDk",
+      "kDLgLffffLLsLsLsLLLLDk",
+      "kDLLggggsgLsLsLsLLLLDk",
+      "kDLgLhhhhLLsLsLsLLLLDk",
+      "kDBBBBBBBBBBBBBBBBBBDk",
+      "kDLgLffffLLsLsLsrrrLDk",
+      "kDBBggggsgBsBrrrBsBBDk",
+      "kDBgBhhhhBrrrsBsBsBBDk",
+      "kDBBBBBBBBBBBBBBBBBBDk",
+      "kDBBBBBBBBBBBBBBBBBBDk",
+      "kDDDDDDDDDSSDDDDDDDDDk",
+      ".kkBSkkkkkSSkkkkkBSkk.",
+      "..kBSk....kk....kBSk..",
+      "..kBSk..........kBSk..",
+      "..kBSk..........kBSk..",
+      "..kBSk..........kBSk..",
+      "..kBSk..........kBSk..",
+      "..kBSk..........kBSk..",
+      "..kBSk..........kBSk..",
+      "...kk............kk..."
+     ],
+     "pal": {
+      "L": "#e6b070",
+      "B": "#b77c42",
+      "P": "#f2cc90",
+      "S": "#7e522a",
+      "D": "#4e3119",
+      "a": "#f6fbff",
+      "f": "#eef4fb",
+      "g": "#b4c4d8",
+      "h": "#7c90aa",
+      "s": "#2a2a38",
+      "r": "#d8503e",
+      "k": "#20202c"
+     },
+     "fit": "텐트 옆, 축제 문 안쪽",
+     "acts": [
+      {
+       "w": "모든 포켓몬",
+       "a": "기록판 앞에 서서 빗금을 하나씩 세듯 고개를 끄덕여요",
+       "x": {
+        "at": "front",
+        "m": "peek"
+       },
+       "l": [
+        "빙어 조과 기록판 빗금을 하나씩 세며 고개를 끄덕였다.",
+        "빙어 조과 기록판 앞에서 맨 아래 줄 기록에 감탄했다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "기록판 다리 뒤에 숨었다가 옆으로 고개를 내밀어요",
+       "x": {
+        "m": "hide speek",
+        "back": true
+       },
+       "l": [
+        "빙어 조과 기록판 뒤에 숨었다가 옆으로 빼꼼 고개를 내밀었다."
+       ]
+      },
+      {
+       "w": "작은 날개 있는 포켓몬",
+       "a": "서 있던 자리에서 날아올라 눈 쌓인 판 꼭대기에 앉아요",
+       "x": {
+        "at": "top",
+        "m": "fly"
+       },
+       "l": [
+        "빙어 조과 기록판 꼭대기에 날아와 앉아 쌓인 눈을 밟았다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "기록판을 손바닥으로 툭 쳐서 쌓인 눈을 털어 내요",
+       "x": {
+        "m": "push",
+        "an": "Attack"
+       },
+       "l": [
+        "빙어 조과 기록판을 툭 쳐서 위에 쌓인 눈을 후두둑 털어 냈다."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smf-ice-block-pile",
+     "n": "얼음 블록 더미",
+     "k": "놀이",
+     "d": "빙판에서 잘라 낸 네모난 얼음 블록을 피라미드처럼 쌓아 둔 더미예요. 블록마다 금이 살짝 가 있고 모서리가 반짝여요.",
+     "px": [
+      ".........kkkkkkkkk..........",
+      "........kaaaaaaaaek.........",
+      "........kaaaaaaaaek.........",
+      "........kbbwbcceeek.........",
+      "........kbwbbcceeek.........",
+      "........kbbbccceeek.........",
+      "........kbbcbcceeek.........",
+      ".....kkkkeeeeeeeeekkkkk.....",
+      "....kaaaaaaaaeaaaaaaaaek....",
+      "....kaaaaaaaaeaaaaaaaaek....",
+      "....kbbwbcceeebbwbcceeek....",
+      "....kbwbbcceeebwbbcceeek....",
+      "....kbbbccceeebbbccceeek....",
+      "....kbbcbcceeebbcbcceeek....",
+      ".kkkkeeeeeeeeeeeeeeeeeekkkk.",
+      "kaaaaaaaaeaaaaaaaaeaaaaaaaek",
+      "kaaaaaaaaeaaaaaaaaeaaaaaaaek",
+      "kbbwbcceeebbwbcceeebbwbcceek",
+      "kbwbbcceeebwbbcceeebwbbcceek",
+      "kbbbccceeebbbccceeebbbccceek",
+      "kbbcbcceeebbcbcceeebbcbcceek",
+      "keeeeeeeeeeeeeeeeeeeeeeeeeek",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "pal": {
+      "a": "#f4fbff",
+      "b": "#cbe6f4",
+      "c": "#98c2dc",
+      "e": "#6a98bc",
+      "w": "#ffffff",
+      "k": "#20202c"
+     },
+     "fit": "빙판 가장자리, 조각상 옆",
+     "acts": [
+      {
+       "w": "얼음·바위 타입",
+       "a": "블록을 한 칸씩 밟고 꼭대기까지 올라가요",
+       "x": {
+        "at": "top",
+        "m": "climb"
+       },
+       "l": [
+        "얼음 블록 더미를 한 칸씩 밟고 꼭대기까지 올라갔다."
+       ]
+      },
+      {
+       "w": "작은 포켓몬",
+       "a": "블록 더미 뒤에 숨었다가 위로 고개를 쏙 내밀어요",
+       "x": {
+        "m": "hide peek",
+        "back": true
+       },
+       "l": [
+        "얼음 블록 더미 뒤에 숨었다가 위로 고개를 쏙 내밀었다."
+       ]
+      },
+      {
+       "w": "격투 타입",
+       "a": "맨 아래 블록에 기술을 써서 얼음 조각을 튀겨요",
+       "x": {
+        "m": "skill",
+        "an": "Attack"
+       },
+       "l": [
+        "얼음 블록 더미 아래 칸에 기술을 써서 얼음 가루를 튀겼다."
+       ]
+      },
+      {
+       "w": "모든 포켓몬",
+       "a": "블록 더미에 기대 시원하게 쉬다 잠들어요",
+       "x": {
+        "at": "under",
+        "an": "Sleep"
+       },
+       "l": [
+        "얼음 블록 더미에 기대 시원한 바람을 맞으며 잠들었다."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": 1798757284893,
    "theme": "숲속 꼬마 정글 탐험대",
    "note": "새해 첫 모험으로 정글 탐험대 캠프를 꾸며 봤어요. 오두막·지프·배낭으로 캠프를 만들고, 토템·유적 문·황금 석상으로 길 끝의 보물 찾기 흐름을 이었어요. 그네처럼 흔들리는 소품은 오늘 빼고, 걷기·숨기·타기 동작을 고르게 넣었어요.",
@@ -58732,931 +59674,6 @@
       }
      ],
      "fit": "단상 옆, 천막 입구",
-     "glow": 0
-    }
-   ]
-  },
-  {
-   "at": 1793659786141,
-   "theme": "산속 노천 온천",
-   "note": "오늘은 김이 모락모락 나는 산속 노천 온천 마당이에요. 나무 욕조·족욕탕처럼 쉬는 소품과 물 방아·탁구대처럼 노는 소품을 섞었고, 물·불꽃·얼음 타입 반응이 서로 다르게 나오게 했어요.",
-   "items": [
-    {
-     "id": "hot-spring-tub",
-     "n": "노천 나무 욕조",
-     "k": "쉼터",
-     "d": "편백 판자를 둘러 쇠테로 묶은 동그란 노천 욕조예요. 늘 따뜻한 물이 찰랑이고 위로 김이 피어올라요.",
-     "px": [
-      ".........k...kvk............",
-      "........kvk..kVvk....k......",
-      ".......kvVk..kVvk...kvk.....",
-      ".......kvVk...kVvk.kvVk.....",
-      "......kvVk....kVvk.kvVk.....",
-      "......kvVk...kVvk.kvVk......",
-      ".......kvVk.kVvk..kvVk......",
-      "......kkkvVkkkvkkkkkvVk.....",
-      "...kkkaaaaaaaaaaaabbbbVkk...",
-      "..kaaaaazzzzzzzzzzzzbbbbbk..",
-      ".kaaxxxxxxxxxxxxxxxyyyyybbk.",
-      ".kaawwwwwwwxxxxxxxxyyyyybbk.",
-      ".kaaawwwwwwxxxxxxxxyyyybbdk.",
-      ".kaabaaaaaaxxxxxxabbbbddddk.",
-      ".kaabaacbbcbbcbbdccdccddddk.",
-      ".kIIIIIIIIIIIIIIjjjjjjiiiik.",
-      ".kaabaacbbcbbcbbdccdccddddk.",
-      ".kaabaacbbcbbcbbdccdccddddk.",
-      "..kabaabbbcbbcbbdccdccdddk..",
-      "..kabaabbbcbbcbbdccdccdddk..",
-      "..kabaabbbcbbcbbdccdccdddk..",
-      "..kIIIIIIIIIIIIIjjjjjjiiik..",
-      "..kabaabbbcbbcbbdccdccdddk..",
-      "..kabaabbbcbbcbbdccdccdddk..",
-      "..kabaabbbcbbcbbdccdccdddk..",
-      "...kkaabbbcbbcbbdccdccdkk...",
-      ".....kkkkkkkkkkkkkkkkkk....."
-     ],
-     "pal": {
-      "a": "#ecc48e",
-      "b": "#d0a066",
-      "c": "#a87544",
-      "d": "#7a5030",
-      "i": "#4e5464",
-      "I": "#a4adbe",
-      "j": "#6c7384",
-      "w": "#c8eef0",
-      "x": "#8fd2dc",
-      "y": "#5ea9bc",
-      "z": "#3f7e96",
-      "v": "#f6f8fa",
-      "V": "#d2dbe4",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "물·불꽃 타입",
-       "a": "욕조 안에 몸을 담그고 눈을 지그시 감아요",
-       "x": {
-        "at": "in",
-        "an": "Sleep"
-       },
-       "l": [
-        "노천 욕조에 몸을 담그고 눈을 지그시 감았다.",
-        "김 나는 욕조 속에 어깨까지 푹 잠겨 있다."
-       ]
-      },
-      {
-       "w": "작은 날개 있는 포켓몬",
-       "a": "욕조 가장자리에 날아와 앉아 따뜻한 김을 쐬어요",
-       "x": {
-        "at": "top",
-        "m": "fly"
-       },
-       "l": [
-        "노천 욕조 가장자리에 날아와 앉아 김을 쐬었다.",
-        "욕조 테두리에 앉아 깃털을 보송보송 말린다."
-       ]
-      },
-      {
-       "w": "얼음 타입",
-       "a": "뜨거운 김에 다가갔다가 깜짝 놀라 물러나요",
-       "x": {
-        "m": "avoid"
-       },
-       "l": [
-        "노천 욕조의 뜨거운 김에 놀라 얼른 물러났다.",
-        "욕조 쪽으로 가다가 김을 보고 발길을 돌렸다."
-       ]
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "욕조 앞에 서서 물 온도를 살펴봐요",
-       "x": {
-        "at": "front",
-        "m": "peek"
-       },
-       "l": [
-        "노천 욕조 앞에서 까치발로 물속을 들여다봤다.",
-        "욕조에 손끝을 살짝 대 보고 뜨끈함에 놀랐다."
-       ]
-      }
-     ],
-     "fit": "연못 근처, 쌀쌀한 날",
-     "glow": 0
-    },
-    {
-     "id": "bamboo-water-knocker",
-     "n": "대나무 물 방아",
-     "k": "장식",
-     "d": "대롱에서 떨어진 물이 차면 대나무 통이 기울어 돌을 \"딱\" 하고 치는 물 방아예요. 조용한 온천 마당에 일정한 소리를 내요.",
-     "px": [
-      "..........................",
-      "..........................",
-      "...kkkkkkkk...............",
-      "..kgGhgggggk..............",
-      "..kgGhGGGGGHk.............",
-      "..kgGhkkhhhHk.............",
-      "..kgGkHgkkkwk.............",
-      "..kgGkHGggkkk.............",
-      "..khhkhhGGghkk............",
-      "..kgGhkkhhGhggkk..........",
-      "..kgGhk.kkhHiGggkkk.......",
-      "..kgGhk...kkhhGGghgkk.....",
-      "..kgGhk....kkkhhGhGggk....",
-      "..kgGhk....kbckkhHhGGgk...",
-      "..khhHk....kbck.kkkhhGk...",
-      "..kgGhk....kbckkkkkkkhkk..",
-      "..kgGhk....kbcksssssskssk.",
-      "..kgGhk....kbctywxxxxxxytk",
-      ".ksssssk...kbctttttttttuqk",
-      ".kttttuk...kbcttttuttttuqk",
-      ".kttttuk..kcbcdtsttutttuqk",
-      ".kuuuuuk..kdddduuuuuuuuuuk"
-     ],
-     "pal": {
-      "g": "#c4d68a",
-      "G": "#93b257",
-      "h": "#6b8a3c",
-      "H": "#4d6a2e",
-      "s": "#d6d0c2",
-      "t": "#aaa496",
-      "u": "#827d72",
-      "q": "#5e5a53",
-      "b": "#d0a066",
-      "c": "#a87544",
-      "d": "#7a5030",
-      "w": "#c8eef0",
-      "x": "#8fd2dc",
-      "y": "#5ea9bc",
-      "i": "#4e5464",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "모든 포켓몬",
-       "a": "대나무 통이 \"딱\" 하고 돌을 칠 때마다 귀를 쫑긋 세워요",
-       "x": {
-        "at": "front",
-        "m": "peek",
-        "fx": "swing"
-       },
-       "l": [
-        "대나무 물 방아가 \"딱\" 하고 울릴 때마다 귀를 쫑긋 세웠다.",
-        "물 방아 앞에 앉아 대나무 통이 기우는 순간을 기다린다."
-       ]
-      },
-      {
-       "w": "작은 물 타입",
-       "a": "돌 물받이 옆에서 떨어지는 물방울을 머리로 받아요",
-       "x": {
-        "at": [
-         0.74,
-         0.85
-        ],
-        "fx": "swing"
-       },
-       "l": [
-        "돌 물받이 옆에서 떨어지는 물방울을 머리로 받았다.",
-        "물 방아에서 튄 물을 맞고 기분 좋게 몸을 털었다."
-       ]
-      },
-      {
-       "w": "작은 날개 있는 포켓몬",
-       "a": "물 대롱 위에 날아와 앉아 흐르는 물을 마셔요",
-       "x": {
-        "at": [
-         0.2,
-         0.15
-        ],
-        "m": "fly"
-       },
-       "l": [
-        "물 대롱 위에 날아와 앉아 흐르는 물을 콕콕 마셨다.",
-        "대나무 대롱 끝에 앉아 졸졸 흐르는 물을 구경한다."
-       ]
-      },
-      {
-       "w": "격투 타입",
-       "a": "대나무 통 끝을 꾹 눌러 \"딱\" 소리를 내 줘요",
-       "x": {
-        "m": "push",
-        "fx": "swing"
-       },
-       "l": [
-        "대나무 통 끝을 꾹 눌러 \"딱\" 소리를 냈다.",
-        "물 방아를 몇 번이고 눌러 돌 치는 소리를 즐겼다."
-       ]
-      }
-     ],
-     "fit": "돌 족욕탕 옆, 정원 구석",
-     "glow": 0,
-     "mv": {
-      "st": [
-       "..........................",
-       "..........................",
-       "...kkkkkkkk...............",
-       "..kgGhgggggk..............",
-       "..kgGhGGGGGHk.............",
-       "..kgGh..hhhHk.............",
-       "..kgG.....kwk.............",
-       "..kgG.......k.............",
-       "..khh.....................",
-       "..kgGh....................",
-       "..kgGhk...................",
-       "..kgGhk...................",
-       "..kgGhk....k..............",
-       "..kgGhk....kbc............",
-       "..khhHk....kbck...........",
-       "..kgGhk....kbckkkkk....k..",
-       "..kgGhk....kbckssssss.ssk.",
-       "..kgGhk....kbctywxxxxxxytk",
-       ".ksssssk...kbctttttttttuqk",
-       ".kttttuk...kbcttttuttttuqk",
-       ".kttttuk..kcbcdtsttutttuqk",
-       ".kuuuuuk..kdddduuuuuuuuuuk"
-      ],
-      "mp": [
-       "..........................",
-       "..........................",
-       "..........................",
-       "..........................",
-       "..........................",
-       "......kk..................",
-       ".....kHgkk................",
-       ".....kHGggkk..............",
-       ".....khhGGghkk............",
-       "......kkhhGhggkk..........",
-       "........kkhHiGggkkk.......",
-       "..........kkhhGGghgkk.....",
-       "............kkhhGhGggk....",
-       "..............kkhHhGGgk...",
-       "................kkkhhGk...",
-       "...................kkhk...",
-       ".....................k....",
-       "..........................",
-       "..........................",
-       "..........................",
-       "..........................",
-       ".........................."
-      ],
-      "o": [
-       12,
-       10
-      ],
-      "k": "swing",
-      "amp": 2.4
-     }
-    },
-    {
-     "id": "onsen-egg-basket",
-     "n": "온천 달걀 바구니",
-     "k": "먹이",
-     "d": "온천 김에 천천히 익힌 달걀을 대바구니에 소복이 담았어요. 껍질은 살짝 누렇고 아직 따끈해요.",
-     "px": [
-      "............kvk.....",
-      "............kVvk....",
-      "............kVvk....",
-      ".............kVvk...",
-      ".....kk..kk..kVvk...",
-      "....keEkkeEkkeEk....",
-      "...keeEfeeEfeeEfk...",
-      "...keeEeEeEeEeEfk...",
-      "...keeeeEfeeEfEfk...",
-      "..kkEEeeEfeeEfEfkk..",
-      ".kaaaaaabbbbbbcccck.",
-      ".kcccccccccccccccck.",
-      ".kbabacbcbcbdcdcddk.",
-      "..kbabbcbcbccdcddk..",
-      "...kbabbcbcbdcddk...",
-      "....kkkkkkkkkkkk...."
-     ],
-     "pal": {
-      "a": "#ecc48e",
-      "b": "#d0a066",
-      "c": "#a87544",
-      "d": "#7a5030",
-      "e": "#f8f0e0",
-      "E": "#e4d4b4",
-      "f": "#bfa47c",
-      "v": "#f6f8fa",
-      "V": "#d2dbe4",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "모든 포켓몬",
-       "a": "온천 달걀을 하나 집어 맛있게 먹어요",
-       "x": {
-        "at": "front",
-        "an": "Eat"
-       },
-       "l": [
-        "온천 달걀을 하나 집어 맛있게 먹었다.",
-        "따끈한 온천 달걀을 호호 불며 먹는다."
-       ]
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "바구니 옆에서 달걀을 몰래 들여다봐요",
-       "x": {
-        "at": "side",
-        "m": "speek"
-       },
-       "l": [
-        "바구니 옆에서 온천 달걀을 몰래 들여다봤다.",
-        "달걀 바구니 옆에 숨어 몇 개 남았는지 세어 본다."
-       ]
-      },
-      {
-       "w": "불꽃 타입",
-       "a": "따뜻한 숨을 불어 식은 달걀을 데워 줘요",
-       "x": {
-        "m": "skill"
-       },
-       "l": [
-        "식어 가는 온천 달걀에 따뜻한 숨을 불어 데웠다.",
-        "달걀 바구니를 불꽃으로 살살 데워 주고 있다."
-       ]
-      }
-     ],
-     "fit": "노천 욕조 옆, 평상 근처",
-     "glow": 0
-    },
-    {
-     "id": "wooden-bath-pail",
-     "n": "나무 들통과 바가지",
-     "k": "놀이",
-     "d": "구리 테를 두른 작은 나무 들통에 물이 가득하고, 긴 대나무 바가지가 꽂혀 있어요. 욕조에 들어가기 전에 몸을 헹구는 통이에요.",
-     "px": [
-      ".............kack.",
-      ".............kack.",
-      "............kack..",
-      "............kack..",
-      "...........kack...",
-      "...........kck....",
-      "......kkkkkack....",
-      "..kkkkzzzzzckkk...",
-      ".kzzzzzzzaczzzzk..",
-      ".kwwwwwxxddyyyydk.",
-      ".kaabbwxxxxccdddk.",
-      ".khhhhhhhhHHHHHHk.",
-      "..kababcbbdccddk..",
-      "..kababcbbdccddk..",
-      "..kababcbbdccddk..",
-      "..kababcbbdccddk..",
-      "...khhhhhHHHHHk...",
-      "...kaabcbbdcddk...",
-      "...kaabcbbdcddk...",
-      "....kkkkkkkkkk...."
-     ],
-     "pal": {
-      "a": "#ecc48e",
-      "b": "#d0a066",
-      "c": "#a87544",
-      "d": "#7a5030",
-      "w": "#c8eef0",
-      "x": "#8fd2dc",
-      "y": "#5ea9bc",
-      "z": "#3f7e96",
-      "h": "#d89058",
-      "H": "#a05e30",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "작은 물 타입",
-       "a": "들통 속에서 고개만 쏙 내밀어요",
-       "x": {
-        "at": "in",
-        "m": "peek"
-       },
-       "l": [
-        "나무 들통 속에서 고개만 쏙 내밀었다.",
-        "들통 물속에 쏙 잠겨 눈만 동그랗게 뜨고 있다."
-       ]
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "들통에 고개를 넣고 물을 할짝할짝 마셔요",
-       "x": {
-        "at": "side",
-        "an": "Eat"
-       },
-       "l": [
-        "나무 들통에 고개를 넣고 물을 할짝할짝 마셨다.",
-        "들통 물을 마시다 바가지에 코를 부딪쳤다."
-       ]
-      },
-      {
-       "w": "물 타입",
-       "a": "물대포를 쏘아 들통을 가득 채워 줘요",
-       "x": {
-        "m": "skill"
-       },
-       "l": [
-        "물을 뿜어 나무 들통을 찰랑찰랑 채웠다.",
-        "바닥난 들통에 물을 쏘아 가득 채워 줬다."
-       ]
-      }
-     ],
-     "fit": "노천 욕조 앞",
-     "glow": 0
-    },
-    {
-     "id": "towel-rack",
-     "n": "온천 수건 걸이",
-     "k": "장식",
-     "d": "나무 틀에 빨간 줄무늬 수건과 파란 수건을 널어 말리는 수건 걸이예요. 바람이 불면 수건 끝이 살랑거려요.",
-     "px": [
-      "kkkkkkkkkkkkkkkkkkkkkkkk",
-      "baaaaaaaaaaaaaaaaaaaaaad",
-      "cccccccccccccccccccccccd",
-      "kkbckRRRRRRkkNNNNNNkbckk",
-      ".kbckeeeeEEkknnnNNNkbck.",
-      ".kbckeeeeEEkknnnNNNkbck.",
-      ".kbckrrrrRRkknnnNNNkbck.",
-      ".kbckrrrrRRkknnnNNNkbck.",
-      ".kbckrrrrRRkkmmmmmmkbck.",
-      ".kbckrrrrRRkknnnNNNkbck.",
-      ".kbckeeeeEEkknnnNNNkbck.",
-      ".kbckeeeeEEkknnnNNNkbck.",
-      ".kbckrrrrRRkkNkNkNmkbck.",
-      ".kbccrrrrRRcccccccccbck.",
-      ".kbckrrrrRRkkkkkkkkkbck.",
-      ".kbckrrrrRRk.......kbck.",
-      ".kbckeeeeEEk.......kbck.",
-      ".kbckRkRkRRk.......kbck.",
-      ".kbckk.k.kk........kbck.",
-      ".kbck..............kbck.",
-      ".kbck..............kbck.",
-      "kkbckk............kkbckk",
-      "bbbbbbk..........kbbbbbb",
-      "ddddddk..........kdddddd"
-     ],
-     "pal": {
-      "a": "#ecc48e",
-      "b": "#d0a066",
-      "c": "#a87544",
-      "d": "#7a5030",
-      "r": "#e2766a",
-      "R": "#b84c46",
-      "e": "#f6efe4",
-      "E": "#d8cbb8",
-      "n": "#7aa6d0",
-      "N": "#4f78a6",
-      "m": "#36557e",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "날개 있는 포켓몬",
-       "a": "위 가로대에 날아와 앉아 젖은 날개를 말려요",
-       "x": {
-        "at": "top",
-        "m": "fly"
-       },
-       "l": [
-        "수건 걸이 가로대에 날아와 앉아 날개를 말렸다.",
-        "수건 걸이 위에서 날개를 활짝 펴고 바람을 쐰다."
-       ]
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "줄무늬 수건 뒤에 숨었다가 빼꼼 고개를 내밀어요",
-       "x": {
-        "at": "front",
-        "m": "hide speek",
-        "back": true
-       },
-       "l": [
-        "줄무늬 수건 뒤에 숨었다가 빼꼼 고개를 내밀었다.",
-        "수건 걸이 뒤에서 숨바꼭질을 하고 있다."
-       ]
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "수건에 몸을 비벼 물기를 닦아요",
-       "x": {
-        "at": "front",
-        "m": "push",
-        "fx": "swing"
-       },
-       "l": [
-        "보송한 수건에 몸을 비벼 물기를 닦았다.",
-        "수건 걸이에 기대 수건으로 얼굴을 쓱쓱 문질렀다."
-       ]
-      }
-     ],
-     "fit": "온천 입구 옆",
-     "glow": 0
-    },
-    {
-     "id": "onsen-noren-gate",
-     "n": "온천 입구 포렴",
-     "k": "놀이",
-     "d": "나무 문틀에 온천 표시가 찍힌 남색 포렴을 세 폭으로 늘어뜨렸어요. 머리로 젖히고 지나가면 온천 마당이에요.",
-     "px": [
-      "kbbbbbbbbbbbbbbbbbbbbbbbbbbk",
-      "aaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-      "bbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-      "cccccccccccccccccccccccccccc",
-      "kkbcmmmmmmmmmmmmmmmmmmmmbckk",
-      ".kbconnnnnNonnnnnNonnnnNbck.",
-      ".kbconnnnnNonnnnnNonnnnNbck.",
-      ".kbconnnnnNonnnnnNonnnnNbck.",
-      ".kbconnnnnNonnnnnNonnnnNbck.",
-      ".kbconnnnnkonnnnnkonnnnNbck.",
-      ".kbconnnnnkoennenkonnnnNbck.",
-      ".kbconnnnnkonennekonnnnNbck.",
-      ".kbconnnnnkoennenkonnnnNbck.",
-      ".kbconnnnnkennnnekonnnnNbck.",
-      ".kbconnnnnkoeeeenkonnnnNbck.",
-      ".kbconnnnnkonnnnnkonnnnNbck.",
-      ".kbconnnnnkonnnnnkonnnnNbck.",
-      ".kbconnnnnkonnnnnkonnnnNbck.",
-      ".kbconnnnnkonnnnnkonnnnNbck.",
-      ".kbckkkkkk.kkkkkk.kkkkkkbck.",
-      ".kbck..................kbck.",
-      ".kbck..................kbck.",
-      ".kbck..................kbck.",
-      ".kbck..................kbck.",
-      ".kbck..................kbck.",
-      ".kbck..................kbck.",
-      ".kbck..................kbck.",
-      ".kbck..................kbck."
-     ],
-     "pal": {
-      "a": "#ecc48e",
-      "b": "#d0a066",
-      "c": "#a87544",
-      "n": "#5a6c9c",
-      "N": "#3e4d7a",
-      "m": "#2c375c",
-      "o": "#7f92c0",
-      "e": "#f6efe4",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "모든 포켓몬",
-       "a": "포렴을 머리로 젖히고 문 아래를 지나가요",
-       "x": {
-        "m": "through",
-        "fx": "swing"
-       },
-       "l": [
-        "남색 포렴을 머리로 젖히고 온천 문을 지나갔다.",
-        "포렴 사이로 들어갔다 나왔다 하며 논다."
-       ]
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "포렴 틈으로 얼굴만 빼꼼 내밀어요",
-       "x": {
-        "at": [
-         0.5,
-         0.6
-        ],
-        "m": "win"
-       },
-       "l": [
-        "포렴 틈으로 얼굴만 빼꼼 내밀었다.",
-        "온천 포렴 사이로 바깥을 살짝 엿본다."
-       ]
-      },
-      {
-       "w": "날개 있는 포켓몬",
-       "a": "문 위 가로대에 날아와 앉아요",
-       "x": {
-        "at": "top",
-        "m": "fly"
-       },
-       "l": [
-        "온천 문 가로대에 날아와 앉아 마당을 내려다봤다.",
-        "포렴 위 가로대에 앉아 깃털을 고른다."
-       ]
-      }
-     ],
-     "fit": "온천 마당 들어가는 길",
-     "glow": 0
-    },
-    {
-     "id": "stone-foot-bath",
-     "n": "돌 족욕탕",
-     "k": "쉼터",
-     "d": "둥근 돌을 둘러 쌓은 낮고 긴 족욕탕이에요. 얕은 온천물이 찰랑여서 걸터앉아 발만 담그기 좋아요.",
-     "px": [
-      "..kkk.kkk.kkk.kkk.kkk.kkk.kk..",
-      ".kssskssskssskssskssskssskssk.",
-      "ksssstssstssstssstssstssstssuk",
-      "kssszzzzzzzzzzzzzzzzzzzzzztuuk",
-      "ksssyyyyyyyyyyyyyyyyyyyyyytuuk",
-      "ksssxwwxxwwxxwwxxwwxxwwxxxtuuk",
-      "ksssxxxxxxxxxxxxxxxxxxxxxxtuuk",
-      "ksssxxxxxxxxxxxxxxxxxxxxxxtuuk",
-      "ksttuuuuuuuuuuuuuuuuuuuuuuttuk",
-      "kutsttutsttutsttutsttutsttutsk",
-      "kuttttuttttuttttuttttuttttuttk",
-      ".kuuuuuuuuuuuuuuuuuuuuuuuuuuk.",
-      "..kkkkkkkkkkkkkkkkkkkkkkkkkk.."
-     ],
-     "pal": {
-      "s": "#d6d0c2",
-      "t": "#aaa496",
-      "u": "#827d72",
-      "w": "#c8eef0",
-      "x": "#8fd2dc",
-      "y": "#5ea9bc",
-      "z": "#3f7e96",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "모든 포켓몬",
-       "a": "돌 가장자리에 앉아 발을 담그고 꾸벅꾸벅 졸아요",
-       "x": {
-        "at": "front",
-        "an": "Sleep"
-       },
-       "l": [
-        "돌 족욕탕에 발을 담그고 꾸벅꾸벅 졸았다.",
-        "족욕탕 가장자리에 앉아 발끝을 꼼지락거린다."
-       ]
-      },
-      {
-       "w": "헤엄치는 포켓몬",
-       "a": "얕은 족욕탕 물을 끝에서 끝까지 헤엄쳐요",
-       "x": {
-        "at": "in",
-        "m": "walk"
-       },
-       "l": [
-        "얕은 족욕탕을 끝에서 끝까지 헤엄쳤다.",
-        "족욕탕 물속을 빙글빙글 맴돌며 논다."
-       ]
-      },
-      {
-       "w": "물 타입",
-       "a": "물을 뿜어 족욕탕을 새 물로 채워 줘요",
-       "x": {
-        "m": "skill"
-       },
-       "l": [
-        "물을 뿜어 족욕탕을 새 물로 채웠다.",
-        "족욕탕에 물을 뿌려 찰랑찰랑하게 만들었다."
-       ]
-      }
-     ],
-     "fit": "연못 근처 평평한 곳",
-     "glow": 0
-    },
-    {
-     "id": "onsen-pingpong-table",
-     "n": "온천 탁구대",
-     "k": "놀이",
-     "d": "온천 휴게실에서 꺼내 온 초록 탁구대예요. 가운데 네트가 있고 빨간 라켓과 공이 올려져 있어요.",
-     "px": [
-      "...............k................",
-      "..............kMk...............",
-      "..............keek..............",
-      "..............kMEk..............",
-      "...kkkkkkkkkkkkMEkkkkkkkkkkkk...",
-      "..keeeeeeeeeeeeMEeeeeeeeeeeeek..",
-      "..kegggrrgggGGGMEGGGGvGGGGhhek..",
-      ".kegggrrrRggGGGMEGGGGGGGGGhhhek.",
-      ".keggggrrgbcGGGMEGGGGGGGGGhhhek.",
-      "keggggggggggGGGMEGGGGGGGGGhhhhek",
-      "keeeeeeeeeeeeeeMEeeeeeeeeeeeeeek",
-      "kccccccccccccccMccccccccccccccck",
-      "kdddmMddddddddddddddddddddmMdddk",
-      ".kkkmMkkkkkkkkkkkkkkkkkkkkmMkkk.",
-      "...kmMk..................kmMk...",
-      "...kmMk..................kmMk...",
-      "...kmMk..................kmMk...",
-      "...kmMk..................kmMk...",
-      "..kMMMMk................kMMMMk.."
-     ],
-     "pal": {
-      "g": "#4f8f6a",
-      "G": "#3b7055",
-      "h": "#2b5442",
-      "e": "#eef0ea",
-      "r": "#d0504a",
-      "R": "#962f30",
-      "m": "#8a8f9a",
-      "M": "#5c616c",
-      "b": "#d0a066",
-      "c": "#a87544",
-      "d": "#7a5030",
-      "E": "#c8ccd0",
-      "v": "#fff6d8",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "모든 포켓몬",
-       "a": "탁구대 끝에 서서 공을 톡톡 쳐요",
-       "x": {
-        "m": "push",
-        "two": true
-       },
-       "l": [
-        "탁구대 앞에서 혼자 벽치기 하듯 공을 톡톡 쳤다.",
-        "탁구 라켓을 들고 공을 튕기며 연습한다."
-       ],
-       "l2": [
-        "탁구대 양쪽에 서서 공을 똑딱똑딱 주고받는다.",
-        "탁구대를 사이에 두고 한 점 한 점 승부를 겨룬다."
-       ]
-      },
-      {
-       "w": "전기 타입",
-       "a": "번쩍이는 스매시로 공을 세게 내리쳐요",
-       "x": {
-        "m": "skill"
-       },
-       "l": [
-        "번쩍이는 스매시로 탁구공을 세게 내리쳤다.",
-        "탁구대 위로 전기 스매시를 꽂아 넣었다."
-       ]
-      },
-      {
-       "w": "작은 날개 있는 포켓몬",
-       "a": "네트 기둥 위에 날아와 앉아 심판을 봐요",
-       "x": {
-        "at": [
-         0.5,
-         0.1
-        ],
-        "m": "fly"
-       },
-       "l": [
-        "탁구 네트 기둥에 날아와 앉아 심판을 봤다.",
-        "네트 위에 앉아 공을 따라 고개를 좌우로 돌린다."
-       ]
-      }
-     ],
-     "fit": "평평한 풀밭 가운데",
-     "glow": 0
-    },
-    {
-     "id": "steaming-lava-rocks",
-     "n": "김 나는 화산석",
-     "k": "쉼터",
-     "d": "땅속 열기가 올라오는 화산석 무더기예요. 갈라진 틈이 붉게 달아 있고 사이사이로 김이 피어올라요.",
-     "px": [
-      ".........kvk...k........",
-      "........kvVk..kvk.......",
-      "........kvVk..kVvk......",
-      ".......kvVk...kVvk......",
-      ".......kvVk....kVvk.....",
-      "........kvVk...kVvk.....",
-      ".........kvVkkkVvk......",
-      "........kPPrrrRvk.......",
-      ".....kkkPPPrrrRRk.......",
-      "...kkPrPPPPorrRRRk......",
-      "..kPPPrPPPPrOrRRRrkkk...",
-      ".kPPPPrrrrrrorRRRrrRRk..",
-      ".kPPPRrrrrrrroRRrrrRRRk.",
-      ".krrrrrrrrrrrrRrrrrRRRRk",
-      ".krrrrorrrRrrrrrrroRRRRk",
-      ".krrrrrOrrRrrrrrrrrORRRk",
-      ".krrRrrorrRrrrrrrroRRRRk",
-      "..krrrrrrRQQrrrrRrrRRRk.",
-      "...kkrrrrrQkkrrrrrrQQk..",
-      ".....kkkkkk..kkkrrkkk..."
-     ],
-     "pal": {
-      "P": "#a39689",
-      "r": "#7d736a",
-      "R": "#5f5750",
-      "Q": "#45403b",
-      "o": "#b8503a",
-      "O": "#d9824a",
-      "v": "#f6f8fa",
-      "V": "#d2dbe4",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "불꽃·바위·땅 타입",
-       "a": "따뜻한 돌에 기대 몸을 녹이며 졸아요",
-       "x": {
-        "at": "under",
-        "an": "Sleep"
-       },
-       "l": [
-        "따뜻한 화산석에 기대 몸을 녹이며 졸았다.",
-        "김 나는 돌 옆에 몸을 붙이고 뜨끈함을 즐긴다."
-       ]
-      },
-      {
-       "w": "얼음 타입",
-       "a": "뜨거운 김에 다가갔다가 피해 돌아가요",
-       "x": {
-        "m": "avoid"
-       },
-       "l": [
-        "화산석의 뜨거운 김을 피해 빙 돌아갔다.",
-        "김 나는 돌 앞에서 움찔하고 물러났다."
-       ]
-      },
-      {
-       "w": "작은 포켓몬",
-       "a": "돌 꼭대기에 올라가 김을 쐬어요",
-       "x": {
-        "at": "top",
-        "m": "climb"
-       },
-       "l": [
-        "화산석 꼭대기에 올라가 따뜻한 김을 쐬었다.",
-        "화산석 위에 올라앉아 몸을 데운다."
-       ]
-      }
-     ],
-     "fit": "온천 마당 가장자리, 추운 날",
-     "glow": 0
-    },
-    {
-     "id": "geta-shoe-rack",
-     "n": "나막신 신발장",
-     "k": "장식",
-     "d": "온천 입구에 두는 세 칸 나무 신발장이에요. 칸마다 빨간 끈을 단 나막신이 두 켤레씩 가지런히 놓여 있어요.",
-     "px": [
-      "kaaaaaaaaaaaaaaaaaaaak",
-      "bbbbbbbbbbbbbbbbbbbbbb",
-      "kbcddddddddddddddddbdk",
-      "kbcddddddddddddddddbdk",
-      "kbcddrddrdddrddrdddbdk",
-      "kbcdaaaaaadaaaaaaddbdk",
-      "kbcdbbbbbbdbbbbbbddbdk",
-      "kbcdcdccdcdcdccdcddbdk",
-      "kbcaaaaaaaaaaaaaaaabdk",
-      "kbcddddddddddddddddbdk",
-      "kbcddddddddddddddddbdk",
-      "kbcddrddrdddrddrdddbdk",
-      "kbcdaaaaaadaaaaaaddbdk",
-      "kbcdbbbbbbdbbbbbbddbdk",
-      "kbcdcdccdcdcdccdcddbdk",
-      "kbcaaaaaaaaaaaaaaaabdk",
-      "kbcddddddddddddddddbdk",
-      "kbcddddddddddddddddbdk",
-      "kbcddrddrdddrddrdddbdk",
-      "kbcdaaaaaadaaaaaaddbdk",
-      "kbcdbbbbbbdbbbbbbddbdk",
-      "kbcdcdccdcdcdccdcddbdk",
-      "kbcaaaaaaaaaaaaaaaabdk",
-      "kbcccccccccccccccccbdk"
-     ],
-     "pal": {
-      "a": "#ecc48e",
-      "b": "#d0a066",
-      "c": "#a87544",
-      "d": "#7a5030",
-      "r": "#d0504a",
-      "k": "#20202c"
-     },
-     "acts": [
-      {
-       "w": "작은 포켓몬",
-       "a": "신발장 칸에 쏙 숨어 고개만 내밀어요",
-       "x": {
-        "at": [
-         0.5,
-         0.6
-        ],
-        "m": "hide peek"
-       },
-       "l": [
-        "나막신 신발장 칸에 쏙 숨어 고개만 내밀었다.",
-        "신발장 칸 안에서 나막신 사이에 끼어 놀고 있다."
-       ]
-      },
-      {
-       "w": "날개 있는 포켓몬",
-       "a": "신발장 지붕에 날아와 앉아요",
-       "x": {
-        "at": "top",
-        "m": "fly"
-       },
-       "l": [
-        "나막신 신발장 지붕에 날아와 앉았다.",
-        "신발장 위에 앉아 들어오는 포켓몬을 구경한다."
-       ]
-      },
-      {
-       "w": "모든 포켓몬",
-       "a": "나막신을 들여다보며 고개를 갸웃해요",
-       "x": {
-        "at": "front",
-        "m": "peek"
-       },
-       "l": [
-        "나막신을 한참 들여다보며 고개를 갸웃했다.",
-        "신발장 앞에서 나막신 끈을 코로 툭툭 건드린다."
-       ]
-      }
-     ],
-     "fit": "온천 입구 포렴 옆",
      "glow": 0
     }
    ]
